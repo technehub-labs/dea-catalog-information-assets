@@ -13,18 +13,19 @@
 
 ## Status
 
-**Populated.** Foundation `CR-IA-CAT-01` (2026-10-29); schema `CR-IA-CAT-02`; method + record standard `CR-IA-CAT-03`; initial population `CR-IA-CAT-04`; process-IO bridge `CR-IA-CAT-05` + domain batch `CR-IA-CAT-06` (25 canonical).
+**Populated.** Foundation `CR-IA-CAT-01` (2026-10-29); schema `CR-IA-CAT-02`; method + record standard `CR-IA-CAT-03`; initial population `CR-IA-CAT-04`; process-IO bridge `CR-IA-CAT-05` + domain batch `CR-IA-CAT-06` (25 canonical); ABE-derived population `CR-IA-CAT-07` (56 canonical).
 
 This catalogue is the named unblock for the capabilities catalogue's U-2 residual ("information: no owning catalog exists — an org-level creation decision"): it is the owning catalog for information assets, the objects that Information Class records classify.
 
 | Item | State |
 |---|---|
-| Repository | populated: seven records admitted under CR-IA-CAT-04 |
+| Repository | populated: seven records under CR-IA-CAT-04, 18 under CR-IA-CAT-05/06, 31 ABE-derived under CR-IA-CAT-07 |
 | Metamodel pointer | pinned to OpenDEAM v0.8.0 (the `dea:entity-information-asset` allocation enters the root model at v0.6.0) |
 | Dependency manifest | `dependencies.yaml`: metamodel 1.0.0, root model v0.8.0, metaframework v2.6.0, information-classes and business-capabilities catalogs |
 | Schema projection | landed (`CR-IA-CAT-02`) |
 | Record documentation standard | landed (`CR-IA-CAT-03`) |
 | Population | landed (`CR-IA-CAT-04`): seven records, each with a `dea:maps-to` classification binding |
+| ABE-derived population | landed (`CR-IA-CAT-07`): 31 records gated from the ABE-to-Entity mapping (31 qualify / 5 review / 59 defer / 254 reject / 8 dup), each with a `dea:maps-to` classification binding |
 | Cross-catalogue integration | landed (`CR-IA-CAT-04` + Gate 7): the first bound objects for the 8 live Information Classes; IC-side inbox coordination is `CR-IA-CAT-05` |
 | Generated index | `CATALOG.yaml`, regenerator + strict gate in CI (never hand-edited) |
 

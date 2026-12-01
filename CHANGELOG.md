@@ -5,6 +5,11 @@ All notable changes to this catalog are documented here. Format follows
 
 ## [Unreleased]
 
+### `CR-IA-CAT-07` — ABE-derived population (31 gated candidates)
+
+31 canonical InformationAsset records admitted from the ABE-to-Entity mapping document after entry-by-entry gating against FOUNDATIONS admission rules (357 ABEs: 31 qualify / 5 review / 59 defer / 254 reject / 8 duplicates). 28 report-form and 3 document-form assets (bills), each with a maps-to classification binding (internal/pii/pci/confidential, kind related per CR-IA-CAT-02 D-6) and evidence citing the mapping document plus business-objects cross-references. IA catalog 25 -> 56 canonical.
+
+
 ### `CR-IA-CAT-06` — process-IO bridge batch (domain deliverables)
 
 14 domain-level deliverable assets derived from the complete L2 IO backfill (CR-BP-220): 60 information-typed outputs deduplicated by (ECF domain, output type) into 14 aggregate assets, each carrying produces edges from its producing process records. IA catalog 11 -> 25 canonical. Dedup rule recorded; refinement tranches can split aggregates into finer-grained named assets.
