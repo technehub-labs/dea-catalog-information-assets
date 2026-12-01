@@ -2,8 +2,8 @@ catalog:
   abbreviation: IA
   counts:
     candidates: 0
-    canonical: 56
-    entities: 56
+    canonical: 58
+    entities: 58
     open_change_requests: 0
     research_files: 0
     retired: 0
@@ -362,6 +362,17 @@ catalog:
     version: 1.0.0
   - candidate_count: 0
     canonical_count: 1
+    id: dea:information-asset-market-domain-market-forecast
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-market-domain-market-forecast/dea:information-asset-market-domain-market-forecast.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:information-asset-market-domain-market-statistics
     last_modified: '2026-12-01'
     lifecycle_status: active
@@ -593,6 +604,17 @@ catalog:
     version: 1.0.0
   - candidate_count: 0
     canonical_count: 1
+    id: dea:information-asset-sales-domain-sales-forecast
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-sales-domain-sales-forecast/dea:information-asset-sales-domain-sales-forecast.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:information-asset-sd-document-deliverable
     last_modified: '2026-11-02'
     lifecycle_status: active
@@ -734,6 +756,9 @@ catalog:
   - entity_id: dea:information-asset-market-domain-competitor
     files: []
     path: entities/v1-alpha/dea:information-asset-market-domain-competitor/research/
+  - entity_id: dea:information-asset-market-domain-market-forecast
+    files: []
+    path: entities/v1-alpha/dea:information-asset-market-domain-market-forecast/research/
   - entity_id: dea:information-asset-market-domain-market-statistics
     files: []
     path: entities/v1-alpha/dea:information-asset-market-domain-market-statistics/research/
@@ -797,6 +822,9 @@ catalog:
   - entity_id: dea:information-asset-revenue-assurance-abe-ra-key-performance-indicator
     files: []
     path: entities/v1-alpha/dea:information-asset-revenue-assurance-abe-ra-key-performance-indicator/research/
+  - entity_id: dea:information-asset-sales-domain-sales-forecast
+    files: []
+    path: entities/v1-alpha/dea:information-asset-sales-domain-sales-forecast/research/
   - entity_id: dea:information-asset-sd-document-deliverable
     files: []
     path: entities/v1-alpha/dea:information-asset-sd-document-deliverable/research/
