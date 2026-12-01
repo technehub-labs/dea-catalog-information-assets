@@ -72,6 +72,7 @@ Evidence ladder (asserted in `provenance.ladder_passage`):
 | Schema | CR-IA-CAT-02 | Landed |
 | Record standard (this CR) | CR-IA-CAT-03 | This PR |
 | Population | CR-IA-CAT-04 | This PR |
+| ABE-derived population | CR-IA-CAT-07 | This PR |
 | Cross-catalogue coordination | CR-IA-CAT-05 | Planned |
 | Metamodel lifecycle backfill | CR-MET-014 (dea-metamodel) | Planned |
 | Governance portfolio registration | CR-013 (dea-governance) | Planned |

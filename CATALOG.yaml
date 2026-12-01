@@ -2,8 +2,8 @@ catalog:
   abbreviation: IA
   counts:
     candidates: 0
-    canonical: 25
-    entities: 25
+    canonical: 56
+    entities: 56
     open_change_requests: 0
     research_files: 0
     retired: 0
@@ -43,6 +43,17 @@ catalog:
     version: 1.0.0
   - candidate_count: 0
     canonical_count: 1
+    id: dea:information-asset-anomaly-abe-anomaly-entity
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-anomaly-abe-anomaly-entity/dea:information-asset-anomaly-abe-anomaly-entity.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:information-asset-ao-document-deliverable
     last_modified: '2026-11-02'
     lifecycle_status: active
@@ -58,6 +69,39 @@ catalog:
     last_modified: '2026-11-02'
     lifecycle_status: active
     path: entities/v1-alpha/dea:information-asset-ao-information-deliverable/dea:information-asset-ao-information-deliverable.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-business-partner-domain-business-partner-bill
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-business-partner-domain-business-partner-bill/dea:information-asset-business-partner-domain-business-partner-bill.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-business-partner-domain-business-partner-problem
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-business-partner-domain-business-partner-problem/dea:information-asset-business-partner-domain-business-partner-problem.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-business-partner-domain-business-partner-statistic
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-business-partner-domain-business-partner-statistic/dea:information-asset-business-partner-domain-business-partner-statistic.yaml
     research_count: 0
     retired_count: 0
     state: canonical
@@ -113,6 +157,50 @@ catalog:
     last_modified: '2026-10-29'
     lifecycle_status: active
     path: entities/v1-alpha/dea:information-asset-capability-submittal-review-a001/dea:information-asset-capability-submittal-review-a001.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-competitor-abe-competitor-intelligence
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-competitor-abe-competitor-intelligence/dea:information-asset-competitor-abe-competitor-intelligence.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-customer-bill-abe-customer-billing-statistic
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-customer-bill-abe-customer-billing-statistic/dea:information-asset-customer-bill-abe-customer-billing-statistic.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-customer-domain-customer-bill
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-customer-domain-customer-bill/dea:information-asset-customer-domain-customer-bill.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-customer-domain-customer-statistic
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-customer-domain-customer-statistic/dea:information-asset-customer-domain-customer-statistic.yaml
     research_count: 0
     retired_count: 0
     state: canonical
@@ -208,6 +296,94 @@ catalog:
     version: 1.0.0
   - candidate_count: 0
     canonical_count: 1
+    id: dea:information-asset-logical-resource-abe-ai-model
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-logical-resource-abe-ai-model/dea:information-asset-logical-resource-abe-ai-model.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-logical-resource-abe-statistics
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-logical-resource-abe-statistics/dea:information-asset-logical-resource-abe-statistics.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-management-information-abe-performance-info
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-management-information-abe-performance-info/dea:information-asset-management-information-abe-performance-info.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-management-information-abe-resource-statistical
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-management-information-abe-resource-statistical/dea:information-asset-management-information-abe-resource-statistical.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-management-information-abe-service-statistical-info
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-management-information-abe-service-statistical-info/dea:information-asset-management-information-abe-service-statistical-info.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-market-domain-competitor
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-market-domain-competitor/dea:information-asset-market-domain-competitor.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-market-domain-market-statistics
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-market-domain-market-statistics/dea:information-asset-market-domain-market-statistics.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-market-domain-marketing-performance
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-market-domain-marketing-performance/dea:information-asset-market-domain-marketing-performance.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:information-asset-metamodel-conformance-report
     last_modified: '2026-10-29'
     lifecycle_status: active
@@ -223,6 +399,116 @@ catalog:
     last_modified: '2026-10-29'
     lifecycle_status: active
     path: entities/v1-alpha/dea:information-asset-metamodel-explorer-graph/dea:information-asset-metamodel-explorer-graph.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-metric-abe-metric-measure
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-metric-abe-metric-measure/dea:information-asset-metric-abe-metric-measure.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-party-abe-party-demographic
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-party-abe-party-demographic/dea:information-asset-party-abe-party-demographic.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-party-bill-abe-party-billing-statistic
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-party-bill-abe-party-billing-statistic/dea:information-asset-party-bill-abe-party-billing-statistic.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-patterns-domain-performance
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-patterns-domain-performance/dea:information-asset-patterns-domain-performance.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-patterns-domain-trouble-ticket
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-patterns-domain-trouble-ticket/dea:information-asset-patterns-domain-trouble-ticket.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-performance-abe-performance-category
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-performance-abe-performance-category/dea:information-asset-performance-abe-performance-category.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-performance-abe-performance-monitoring
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-performance-abe-performance-monitoring/dea:information-asset-performance-abe-performance-monitoring.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-performance-abe-performance-threshold
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-performance-abe-performance-threshold/dea:information-asset-performance-abe-performance-threshold.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-performance-monitoring-abe-performance-collection
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-performance-monitoring-abe-performance-collection/dea:information-asset-performance-monitoring-abe-performance-collection.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-performance-monitoring-abe-performance-production
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-performance-monitoring-abe-performance-production/dea:information-asset-performance-monitoring-abe-performance-production.yaml
     research_count: 0
     retired_count: 0
     state: canonical
@@ -274,6 +560,39 @@ catalog:
     version: 1.0.0
   - candidate_count: 0
     canonical_count: 1
+    id: dea:information-asset-resource-domain-resource-performance
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-resource-domain-resource-performance/dea:information-asset-resource-domain-resource-performance.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-revenue-assurance-abe-ra-assessment
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-revenue-assurance-abe-ra-assessment/dea:information-asset-revenue-assurance-abe-ra-assessment.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-revenue-assurance-abe-ra-key-performance-indicator
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-revenue-assurance-abe-ra-key-performance-indicator/dea:information-asset-revenue-assurance-abe-ra-key-performance-indicator.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:information-asset-sd-document-deliverable
     last_modified: '2026-11-02'
     lifecycle_status: active
@@ -294,6 +613,28 @@ catalog:
     state: canonical
     type: InformationAsset
     version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-service-domain-service-performance
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-service-domain-service-performance/dea:information-asset-service-domain-service-performance.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-shared-domain-party-bill
+    last_modified: '2026-12-01'
+    lifecycle_status: active
+    path: entities/v1-alpha/dea:information-asset-shared-domain-party-bill/dea:information-asset-shared-domain-party-bill.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
   id: dea:catalog-information-assets
   metamodel_version: 1.0.0
   name: Information Asset
@@ -306,12 +647,24 @@ catalog:
   - entity_id: dea:information-asset-acquisition-requirements-baseline
     files: []
     path: entities/v1-alpha/dea:information-asset-acquisition-requirements-baseline/research/
+  - entity_id: dea:information-asset-anomaly-abe-anomaly-entity
+    files: []
+    path: entities/v1-alpha/dea:information-asset-anomaly-abe-anomaly-entity/research/
   - entity_id: dea:information-asset-ao-document-deliverable
     files: []
     path: entities/v1-alpha/dea:information-asset-ao-document-deliverable/research/
   - entity_id: dea:information-asset-ao-information-deliverable
     files: []
     path: entities/v1-alpha/dea:information-asset-ao-information-deliverable/research/
+  - entity_id: dea:information-asset-business-partner-domain-business-partner-bill
+    files: []
+    path: entities/v1-alpha/dea:information-asset-business-partner-domain-business-partner-bill/research/
+  - entity_id: dea:information-asset-business-partner-domain-business-partner-problem
+    files: []
+    path: entities/v1-alpha/dea:information-asset-business-partner-domain-business-partner-problem/research/
+  - entity_id: dea:information-asset-business-partner-domain-business-partner-statistic
+    files: []
+    path: entities/v1-alpha/dea:information-asset-business-partner-domain-business-partner-statistic/research/
   - entity_id: dea:information-asset-capability-catalog-integrity-report
     files: []
     path: entities/v1-alpha/dea:information-asset-capability-catalog-integrity-report/research/
@@ -327,6 +680,18 @@ catalog:
   - entity_id: dea:information-asset-capability-submittal-review-a001
     files: []
     path: entities/v1-alpha/dea:information-asset-capability-submittal-review-a001/research/
+  - entity_id: dea:information-asset-competitor-abe-competitor-intelligence
+    files: []
+    path: entities/v1-alpha/dea:information-asset-competitor-abe-competitor-intelligence/research/
+  - entity_id: dea:information-asset-customer-bill-abe-customer-billing-statistic
+    files: []
+    path: entities/v1-alpha/dea:information-asset-customer-bill-abe-customer-billing-statistic/research/
+  - entity_id: dea:information-asset-customer-domain-customer-bill
+    files: []
+    path: entities/v1-alpha/dea:information-asset-customer-domain-customer-bill/research/
+  - entity_id: dea:information-asset-customer-domain-customer-statistic
+    files: []
+    path: entities/v1-alpha/dea:information-asset-customer-domain-customer-statistic/research/
   - entity_id: dea:information-asset-customer-profile-history
     files: []
     path: entities/v1-alpha/dea:information-asset-customer-profile-history/research/
@@ -351,12 +716,66 @@ catalog:
   - entity_id: dea:information-asset-ge-information-deliverable
     files: []
     path: entities/v1-alpha/dea:information-asset-ge-information-deliverable/research/
+  - entity_id: dea:information-asset-logical-resource-abe-ai-model
+    files: []
+    path: entities/v1-alpha/dea:information-asset-logical-resource-abe-ai-model/research/
+  - entity_id: dea:information-asset-logical-resource-abe-statistics
+    files: []
+    path: entities/v1-alpha/dea:information-asset-logical-resource-abe-statistics/research/
+  - entity_id: dea:information-asset-management-information-abe-performance-info
+    files: []
+    path: entities/v1-alpha/dea:information-asset-management-information-abe-performance-info/research/
+  - entity_id: dea:information-asset-management-information-abe-resource-statistical
+    files: []
+    path: entities/v1-alpha/dea:information-asset-management-information-abe-resource-statistical/research/
+  - entity_id: dea:information-asset-management-information-abe-service-statistical-info
+    files: []
+    path: entities/v1-alpha/dea:information-asset-management-information-abe-service-statistical-info/research/
+  - entity_id: dea:information-asset-market-domain-competitor
+    files: []
+    path: entities/v1-alpha/dea:information-asset-market-domain-competitor/research/
+  - entity_id: dea:information-asset-market-domain-market-statistics
+    files: []
+    path: entities/v1-alpha/dea:information-asset-market-domain-market-statistics/research/
+  - entity_id: dea:information-asset-market-domain-marketing-performance
+    files: []
+    path: entities/v1-alpha/dea:information-asset-market-domain-marketing-performance/research/
   - entity_id: dea:information-asset-metamodel-conformance-report
     files: []
     path: entities/v1-alpha/dea:information-asset-metamodel-conformance-report/research/
   - entity_id: dea:information-asset-metamodel-explorer-graph
     files: []
     path: entities/v1-alpha/dea:information-asset-metamodel-explorer-graph/research/
+  - entity_id: dea:information-asset-metric-abe-metric-measure
+    files: []
+    path: entities/v1-alpha/dea:information-asset-metric-abe-metric-measure/research/
+  - entity_id: dea:information-asset-party-abe-party-demographic
+    files: []
+    path: entities/v1-alpha/dea:information-asset-party-abe-party-demographic/research/
+  - entity_id: dea:information-asset-party-bill-abe-party-billing-statistic
+    files: []
+    path: entities/v1-alpha/dea:information-asset-party-bill-abe-party-billing-statistic/research/
+  - entity_id: dea:information-asset-patterns-domain-performance
+    files: []
+    path: entities/v1-alpha/dea:information-asset-patterns-domain-performance/research/
+  - entity_id: dea:information-asset-patterns-domain-trouble-ticket
+    files: []
+    path: entities/v1-alpha/dea:information-asset-patterns-domain-trouble-ticket/research/
+  - entity_id: dea:information-asset-performance-abe-performance-category
+    files: []
+    path: entities/v1-alpha/dea:information-asset-performance-abe-performance-category/research/
+  - entity_id: dea:information-asset-performance-abe-performance-monitoring
+    files: []
+    path: entities/v1-alpha/dea:information-asset-performance-abe-performance-monitoring/research/
+  - entity_id: dea:information-asset-performance-abe-performance-threshold
+    files: []
+    path: entities/v1-alpha/dea:information-asset-performance-abe-performance-threshold/research/
+  - entity_id: dea:information-asset-performance-monitoring-abe-performance-collection
+    files: []
+    path: entities/v1-alpha/dea:information-asset-performance-monitoring-abe-performance-collection/research/
+  - entity_id: dea:information-asset-performance-monitoring-abe-performance-production
+    files: []
+    path: entities/v1-alpha/dea:information-asset-performance-monitoring-abe-performance-production/research/
   - entity_id: dea:information-asset-pr-document-deliverable
     files: []
     path: entities/v1-alpha/dea:information-asset-pr-document-deliverable/research/
@@ -369,11 +788,26 @@ catalog:
   - entity_id: dea:information-asset-pv-information-deliverable
     files: []
     path: entities/v1-alpha/dea:information-asset-pv-information-deliverable/research/
+  - entity_id: dea:information-asset-resource-domain-resource-performance
+    files: []
+    path: entities/v1-alpha/dea:information-asset-resource-domain-resource-performance/research/
+  - entity_id: dea:information-asset-revenue-assurance-abe-ra-assessment
+    files: []
+    path: entities/v1-alpha/dea:information-asset-revenue-assurance-abe-ra-assessment/research/
+  - entity_id: dea:information-asset-revenue-assurance-abe-ra-key-performance-indicator
+    files: []
+    path: entities/v1-alpha/dea:information-asset-revenue-assurance-abe-ra-key-performance-indicator/research/
   - entity_id: dea:information-asset-sd-document-deliverable
     files: []
     path: entities/v1-alpha/dea:information-asset-sd-document-deliverable/research/
   - entity_id: dea:information-asset-sd-information-deliverable
     files: []
     path: entities/v1-alpha/dea:information-asset-sd-information-deliverable/research/
+  - entity_id: dea:information-asset-service-domain-service-performance
+    files: []
+    path: entities/v1-alpha/dea:information-asset-service-domain-service-performance/research/
+  - entity_id: dea:information-asset-shared-domain-party-bill
+    files: []
+    path: entities/v1-alpha/dea:information-asset-shared-domain-party-bill/research/
   status: active
   version: 0.1.0
