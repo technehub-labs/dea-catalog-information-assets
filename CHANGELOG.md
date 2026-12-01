@@ -5,6 +5,11 @@ All notable changes to this catalog are documented here. Format follows
 
 ## [Unreleased]
 
+### `CR-IA-CAT-08` — ABE recheck (2 forecasts admitted)
+
+Rechecked the 5 REVIEW and 59 DEFER entries left by CR-IA-CAT-07 against the live org catalogues: 2 qualify (Market Forecast, Sales Forecast — report form, evidenced by the canonical Forecast business object `objects:object-forecast-um3az3`), 13 remain deferred (no org-verifiable producing artifact, D-9), 49 rejected (specifications and structural containers). IA catalog 56 -> 58 canonical.
+
+
 ### `CR-IA-CAT-07` — ABE-derived population (31 gated candidates)
 
 31 canonical InformationAsset records admitted from the ABE-to-Entity mapping document after entry-by-entry gating against FOUNDATIONS admission rules (357 ABEs: 31 qualify / 5 review / 59 defer / 254 reject / 8 duplicates). 28 report-form and 3 document-form assets (bills), each with a maps-to classification binding (internal/pii/pci/confidential, kind related per CR-IA-CAT-02 D-6) and evidence citing the mapping document plus business-objects cross-references. IA catalog 25 -> 56 canonical.

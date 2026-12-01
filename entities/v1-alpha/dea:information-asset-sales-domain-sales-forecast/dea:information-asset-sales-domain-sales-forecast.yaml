@@ -1,0 +1,61 @@
+consumption_form: report
+description: Sales forecasts built from the opportunity pipeline, consumed as a report by sales leadership and finance to
+  plan revenue and quotas; need-to-know due to pipeline sensitivity.
+evidence:
+  rationale: ABE 15 ("Sales Forecast") is documented in the ABE-to-Entity mapping and corresponds to the canonical Forecast
+    business object in dea-catalog-business-objects; corroborated at admission per FOUNDATIONS D-9 during the CR-IA-CAT-08
+    recheck of deferred entries.
+  sources:
+  - kind: published-document
+    reference: ABE_to_Entity_Mapping.md (abe_id 15)
+  - kind: repository-path
+    reference: technehub-labs/dea-catalog-business-objects:entities/v1-alpha/forecast-um3az3/objects-object-forecast-um3az3.yaml
+governance:
+  approval_status: approved
+  functional_owner: Emmanuel A. Otchere
+  review_date: '2026-12-01'
+  source_and_evidence: ABE recheck CR-IA-CAT-08; ABE_to_Entity_Mapping.md abe_id 15
+  steward: Emmanuel A. Otchere
+id: dea:information-asset-sales-domain-sales-forecast
+lifecycle_status: active
+metadata:
+  created_at: '2026-12-01'
+  created_by: Emmanuel A. Otchere
+  status: active
+  updated_at: '2026-12-01'
+name: Sales Forecast
+provenance:
+  ladder_passage:
+  - actor: Emmanuel A. Otchere
+    date: '2026-12-01'
+    stage: candidate
+  - actor: Emmanuel A. Otchere
+    date: '2026-12-01'
+    stage: corroborated
+  - actor: Emmanuel A. Otchere
+    date: '2026-12-01'
+    stage: reviewed
+  - actor: Emmanuel A. Otchere
+    date: '2026-12-01'
+    stage: canonical
+relationships:
+- direction: source-to-target
+  id: dea:relationship-sales-domain-sales-forecast-classification
+  mapping:
+    kind: related
+  provenance:
+    asserted_at: '2026-12-01'
+    asserted_by: Emmanuel A. Otchere
+    type: manual
+    verification_status: verified
+  rationale: 'Classification binding: proposed dea:information-class-confidential per CR-IA-CAT-08 recheck (sales forecast
+    carries pipeline sensitivity -> confidential; market forecast -> internal). Recorded as kind related pending a metamodel
+    classification mapping kind (CR-IA-CAT-02 §2).'
+  relationship_type: maps-to
+  source_id: dea:information-asset-sales-domain-sales-forecast
+  target_id: dea:information-class-confidential
+tags:
+- abe-derived
+- cr-ia-cat-08
+type: InformationAsset
+version: 1.0.0
