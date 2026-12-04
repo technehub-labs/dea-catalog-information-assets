@@ -1,0 +1,16 @@
+# Evidence: Secure Facility Sites — process deliverable
+
+Canonical entity: `dea:information-asset-process-deliverable-eo-build-neek9x`. This package is navigational; the canonical YAML record and `CATALOG.yaml` remain authoritative.
+
+## Evidence sources (from the canonical record)
+- repository-path: technehub-labs/dea-catalog-business-processes:entities/v1-alpha/eo-build/Operations-and-Enablement-Build/Provision-Facilities/Secure-Facility-Sites/processes-activity-eo-build-neek9x.yaml
+
+Rationale: Producing source is the declaring process record processes:activity-eo-build-neek9x in technehub-labs/dea-catalog-business-processes (processes:activity-eo-build-neek9x (entities/v1-alpha/eo-build/Operations-and-Enablement-Build/Provision-Facilities/Secure-Facility-Sites/processes-activity-eo-build-neek9x.yaml)); corroborated against the CR-IA-CAT-09 discovery queue entry.
+
+## Evidence register
+
+Not retained as a separate register: the canonical record carries the evidence sources, rationale, and verification status; per CR-IA-CAT-14 §13.4 a standalone register is required only where evidence complexity justifies one.
+
+## Retained source material
+
+None retained locally (no `evidence/sources/`); evidence is cited by repository-path reference, per the record standard.

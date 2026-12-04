@@ -1,0 +1,72 @@
+id: dea:information-asset-process-deliverable-eo-design-confirm-g7x7pf
+type: InformationAsset
+name: Select Transport Modes Confirmation — process deliverable
+description: 'The process deliverable produced by processes:task-eo-design-confirm-g7x7pf (processes:task-eo-design-confirm-g7x7pf
+  (entities/v1-alpha/eo-design/Process-and-Enablement-Design/Design-Logistics-and-Routing/Select-Transport-Modes/Select-Transport-Modes-Confirmation/processes-task-eo-design-confirm-g7x7pf.yaml)):
+  a report giving context and form to the process''s output for its consuming purpose, admitted from the CR-IA-CAT-09 discovery
+  queue.'
+version: 1.0.0
+lifecycle_status: active
+consumption_form: report
+tags:
+- process-deliverable
+- cr-ia-cat-30
+- tranche-16-eo
+evidence:
+  sources:
+  - kind: repository-path
+    reference: technehub-labs/dea-catalog-business-processes:entities/v1-alpha/eo-design/Process-and-Enablement-Design/Design-Logistics-and-Routing/Select-Transport-Modes/Select-Transport-Modes-Confirmation/processes-task-eo-design-confirm-g7x7pf.yaml
+  rationale: Producing source is the declaring process record processes:task-eo-design-confirm-g7x7pf in technehub-labs/dea-catalog-business-processes
+    (processes:task-eo-design-confirm-g7x7pf (entities/v1-alpha/eo-design/Process-and-Enablement-Design/Design-Logistics-and-Routing/Select-Transport-Modes/Select-Transport-Modes-Confirmation/processes-task-eo-design-confirm-g7x7pf.yaml));
+    corroborated against the CR-IA-CAT-09 discovery queue entry.
+provenance:
+  ladder_passage:
+  - stage: candidate
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: corroborated
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: reviewed
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: canonical
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+governance:
+  functional_owner: Emmanuel A. Otchere
+  steward: Emmanuel A. Otchere
+  approval_status: approved
+  review_date: '2026-12-04'
+  source_and_evidence: CR-IA-CAT-30 tranche-16-eo (process-deliverable, eo-design); CR-IA-CAT-09 queue entry cited under evidence.
+relationships:
+- id: dea:relationship-process-deliverable-eo-design-confirm-g7x7pf-produced-by
+  source_id: processes:task-eo-design-confirm-g7x7pf
+  target_id: dea:information-asset-process-deliverable-eo-design-confirm-g7x7pf
+  relationship_type: produces
+  direction: source-to-target
+  rationale: Produced by the declaring process record processes:task-eo-design-confirm-g7x7pf.
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+- id: dea:relationship-process-deliverable-eo-design-confirm-g7x7pf-classification
+  source_id: dea:information-asset-process-deliverable-eo-design-confirm-g7x7pf
+  target_id: dea:information-class-internal
+  relationship_type: maps-to
+  direction: source-to-target
+  mapping:
+    kind: related
+  rationale: Classification binding per CR-IA-CAT-07 gating rule; recorded as kind related pending a metamodel classification
+    mapping kind (CR-IA-CAT-02 §2).
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+metadata:
+  created_at: '2026-12-04'
+  created_by: Emmanuel A. Otchere
+  status: active
+  updated_at: '2026-12-04'
