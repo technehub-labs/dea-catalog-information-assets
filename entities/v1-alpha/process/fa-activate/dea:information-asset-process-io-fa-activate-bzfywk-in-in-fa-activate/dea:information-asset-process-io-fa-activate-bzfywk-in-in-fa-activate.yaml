@@ -1,0 +1,72 @@
+id: dea:information-asset-process-io-fa-activate-bzfywk-in-in-fa-activate
+type: InformationAsset
+name: 'Activate Billing Capability: working inputs (information)'
+description: 'Activate Billing Capability: working inputs (information) — a report derived from the CR-IA-CAT-09 discovery
+  queue entry (origin process-io-information; source processes:process-fa-activate-bzfywk (entities/v1-alpha/fa-activate/Regulated-Billing-Activation/Activate-Billing-Capability/processes-process-fa-activate-bzfywk.yaml)
+  #inputs/in-fa-activate-).'
+version: 1.0.0
+lifecycle_status: active
+consumption_form: report
+tags:
+- process-io-information
+- cr-ia-cat-35
+- tranche-21-mixed
+evidence:
+  sources:
+  - kind: repository-path
+    reference: technehub-labs/dea-catalog-business-processes:entities/v1-alpha/fa-activate/Regulated-Billing-Activation/Activate-Billing-Capability/processes-process-fa-activate-bzfywk.yaml
+  rationale: 'Source cited by the CR-IA-CAT-09 discovery queue entry (processes:process-fa-activate-bzfywk (entities/v1-alpha/fa-activate/Regulated-Billing-Activation/Activate-Billing-Capability/processes-process-fa-activate-bzfywk.yaml)
+    #inputs/in-fa-activate-); corroborated at triage per CR-IA-CAT-10.'
+provenance:
+  ladder_passage:
+  - stage: candidate
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: corroborated
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: reviewed
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: canonical
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+governance:
+  functional_owner: Emmanuel A. Otchere
+  steward: Emmanuel A. Otchere
+  approval_status: approved
+  review_date: '2026-12-04'
+  source_and_evidence: CR-IA-CAT-35 tranche-21-mixed (process-io-information); CR-IA-CAT-09 queue entry cited under evidence.
+relationships:
+- id: dea:relationship-process-io-fa-activate-bzfywk-in-in-fa-activate-io
+  source_id: processes:process-fa-activate-bzfywk
+  target_id: dea:information-asset-process-io-fa-activate-bzfywk-in-in-fa-activate
+  relationship_type: consumes
+  direction: source-to-target
+  rationale: 'Process IO binding: processes:process-fa-activate-bzfywk consumes this asset (processes:process-fa-activate-bzfywk
+    (entities/v1-alpha/fa-activate/Regulated-Billing-Activation/Activate-Billing-Capability/processes-process-fa-activate-bzfywk.yaml)
+    #inputs/in-fa-activate-).'
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+- id: dea:relationship-process-io-fa-activate-bzfywk-in-in-fa-activate-classification
+  source_id: dea:information-asset-process-io-fa-activate-bzfywk-in-in-fa-activate
+  target_id: dea:information-class-pci
+  relationship_type: maps-to
+  direction: source-to-target
+  mapping:
+    kind: related
+  rationale: Classification binding per CR-IA-CAT-07 gating rule; kind related pending a metamodel classification mapping
+    kind (CR-IA-CAT-02 §2).
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+metadata:
+  created_at: '2026-12-04'
+  created_by: Emmanuel A. Otchere
+  status: active
+  updated_at: '2026-12-04'

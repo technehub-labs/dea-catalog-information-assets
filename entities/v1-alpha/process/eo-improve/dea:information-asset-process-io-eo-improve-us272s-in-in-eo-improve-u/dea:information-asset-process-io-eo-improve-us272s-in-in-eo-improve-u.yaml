@@ -1,0 +1,72 @@
+id: dea:information-asset-process-io-eo-improve-us272s-in-in-eo-improve-u
+type: InformationAsset
+name: 'Conduct Lean Six Sigma Programme: working inputs (information)'
+description: 'Conduct Lean Six Sigma Programme: working inputs (information) — a report derived from the CR-IA-CAT-09 discovery
+  queue entry (origin process-io-information; source processes:process-eo-improve-us272s (entities/v1-alpha/eo-improve/Operations-and-Enablement-Improvement/Conduct-Lean-Six-Sigma-Programme/processes-process-eo-improve-us272s.yaml)
+  #inputs/in-eo-improve-u).'
+version: 1.0.0
+lifecycle_status: active
+consumption_form: report
+tags:
+- process-io-information
+- cr-ia-cat-35
+- tranche-21-mixed
+evidence:
+  sources:
+  - kind: repository-path
+    reference: technehub-labs/dea-catalog-business-processes:entities/v1-alpha/eo-improve/Operations-and-Enablement-Improvement/Conduct-Lean-Six-Sigma-Programme/processes-process-eo-improve-us272s.yaml
+  rationale: 'Source cited by the CR-IA-CAT-09 discovery queue entry (processes:process-eo-improve-us272s (entities/v1-alpha/eo-improve/Operations-and-Enablement-Improvement/Conduct-Lean-Six-Sigma-Programme/processes-process-eo-improve-us272s.yaml)
+    #inputs/in-eo-improve-u); corroborated at triage per CR-IA-CAT-10.'
+provenance:
+  ladder_passage:
+  - stage: candidate
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: corroborated
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: reviewed
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: canonical
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+governance:
+  functional_owner: Emmanuel A. Otchere
+  steward: Emmanuel A. Otchere
+  approval_status: approved
+  review_date: '2026-12-04'
+  source_and_evidence: CR-IA-CAT-35 tranche-21-mixed (process-io-information); CR-IA-CAT-09 queue entry cited under evidence.
+relationships:
+- id: dea:relationship-process-io-eo-improve-us272s-in-in-eo-improve-u-io
+  source_id: processes:process-eo-improve-us272s
+  target_id: dea:information-asset-process-io-eo-improve-us272s-in-in-eo-improve-u
+  relationship_type: consumes
+  direction: source-to-target
+  rationale: 'Process IO binding: processes:process-eo-improve-us272s consumes this asset (processes:process-eo-improve-us272s
+    (entities/v1-alpha/eo-improve/Operations-and-Enablement-Improvement/Conduct-Lean-Six-Sigma-Programme/processes-process-eo-improve-us272s.yaml)
+    #inputs/in-eo-improve-u).'
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+- id: dea:relationship-process-io-eo-improve-us272s-in-in-eo-improve-u-classification
+  source_id: dea:information-asset-process-io-eo-improve-us272s-in-in-eo-improve-u
+  target_id: dea:information-class-internal
+  relationship_type: maps-to
+  direction: source-to-target
+  mapping:
+    kind: related
+  rationale: Classification binding per CR-IA-CAT-07 gating rule; kind related pending a metamodel classification mapping
+    kind (CR-IA-CAT-02 §2).
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+metadata:
+  created_at: '2026-12-04'
+  created_by: Emmanuel A. Otchere
+  status: active
+  updated_at: '2026-12-04'

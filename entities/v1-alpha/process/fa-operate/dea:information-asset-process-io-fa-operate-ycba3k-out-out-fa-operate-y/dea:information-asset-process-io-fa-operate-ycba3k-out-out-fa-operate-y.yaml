@@ -1,0 +1,72 @@
+id: dea:information-asset-process-io-fa-operate-ycba3k-out-out-fa-operate-y
+type: InformationAsset
+name: 'Operate Financial Reporting and Disclosure: information result'
+description: 'Operate Financial Reporting and Disclosure: information result — a report derived from the CR-IA-CAT-09 discovery
+  queue entry (origin process-io-information; source processes:process-fa-operate-ycba3k (entities/v1-alpha/fa-operate/Financial-Operate/Operate-Financial-Reporting-and-Disclosure/processes-process-fa-operate-ycba3k.yaml)
+  #outputs/out-fa-operate-y).'
+version: 1.0.0
+lifecycle_status: active
+consumption_form: report
+tags:
+- process-io-information
+- cr-ia-cat-35
+- tranche-21-mixed
+evidence:
+  sources:
+  - kind: repository-path
+    reference: technehub-labs/dea-catalog-business-processes:entities/v1-alpha/fa-operate/Financial-Operate/Operate-Financial-Reporting-and-Disclosure/processes-process-fa-operate-ycba3k.yaml
+  rationale: 'Source cited by the CR-IA-CAT-09 discovery queue entry (processes:process-fa-operate-ycba3k (entities/v1-alpha/fa-operate/Financial-Operate/Operate-Financial-Reporting-and-Disclosure/processes-process-fa-operate-ycba3k.yaml)
+    #outputs/out-fa-operate-y); corroborated at triage per CR-IA-CAT-10.'
+provenance:
+  ladder_passage:
+  - stage: candidate
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: corroborated
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: reviewed
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: canonical
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+governance:
+  functional_owner: Emmanuel A. Otchere
+  steward: Emmanuel A. Otchere
+  approval_status: approved
+  review_date: '2026-12-04'
+  source_and_evidence: CR-IA-CAT-35 tranche-21-mixed (process-io-information); CR-IA-CAT-09 queue entry cited under evidence.
+relationships:
+- id: dea:relationship-process-io-fa-operate-ycba3k-out-out-fa-operate-y-io
+  source_id: processes:process-fa-operate-ycba3k
+  target_id: dea:information-asset-process-io-fa-operate-ycba3k-out-out-fa-operate-y
+  relationship_type: produces
+  direction: source-to-target
+  rationale: 'Process IO binding: processes:process-fa-operate-ycba3k produces this asset (processes:process-fa-operate-ycba3k
+    (entities/v1-alpha/fa-operate/Financial-Operate/Operate-Financial-Reporting-and-Disclosure/processes-process-fa-operate-ycba3k.yaml)
+    #outputs/out-fa-operate-y).'
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+- id: dea:relationship-process-io-fa-operate-ycba3k-out-out-fa-operate-y-classification
+  source_id: dea:information-asset-process-io-fa-operate-ycba3k-out-out-fa-operate-y
+  target_id: dea:information-class-internal
+  relationship_type: maps-to
+  direction: source-to-target
+  mapping:
+    kind: related
+  rationale: Classification binding per CR-IA-CAT-07 gating rule; kind related pending a metamodel classification mapping
+    kind (CR-IA-CAT-02 §2).
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+metadata:
+  created_at: '2026-12-04'
+  created_by: Emmanuel A. Otchere
+  status: active
+  updated_at: '2026-12-04'

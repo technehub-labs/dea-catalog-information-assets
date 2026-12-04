@@ -1,0 +1,72 @@
+id: dea:information-asset-process-io-fa-design-uun4ja-out-out-fa-design-uu
+type: InformationAsset
+name: 'Design Financial Controls and Policies: document result'
+description: 'Design Financial Controls and Policies: document result — a document derived from the CR-IA-CAT-09 discovery
+  queue entry (origin process-io-document; source processes:process-fa-design-uun4ja (entities/v1-alpha/fa-design/Financial-Design/Design-Financial-Controls-and-Policies/processes-process-fa-design-uun4ja.yaml)
+  #outputs/out-fa-design-uu).'
+version: 1.0.0
+lifecycle_status: active
+consumption_form: document
+tags:
+- process-io-document
+- cr-ia-cat-35
+- tranche-21-mixed
+evidence:
+  sources:
+  - kind: repository-path
+    reference: technehub-labs/dea-catalog-business-processes:entities/v1-alpha/fa-design/Financial-Design/Design-Financial-Controls-and-Policies/processes-process-fa-design-uun4ja.yaml
+  rationale: 'Source cited by the CR-IA-CAT-09 discovery queue entry (processes:process-fa-design-uun4ja (entities/v1-alpha/fa-design/Financial-Design/Design-Financial-Controls-and-Policies/processes-process-fa-design-uun4ja.yaml)
+    #outputs/out-fa-design-uu); corroborated at triage per CR-IA-CAT-10.'
+provenance:
+  ladder_passage:
+  - stage: candidate
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: corroborated
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: reviewed
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: canonical
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+governance:
+  functional_owner: Emmanuel A. Otchere
+  steward: Emmanuel A. Otchere
+  approval_status: approved
+  review_date: '2026-12-04'
+  source_and_evidence: CR-IA-CAT-35 tranche-21-mixed (process-io-document); CR-IA-CAT-09 queue entry cited under evidence.
+relationships:
+- id: dea:relationship-process-io-fa-design-uun4ja-out-out-fa-design-uu-io
+  source_id: processes:process-fa-design-uun4ja
+  target_id: dea:information-asset-process-io-fa-design-uun4ja-out-out-fa-design-uu
+  relationship_type: produces
+  direction: source-to-target
+  rationale: 'Process IO binding: processes:process-fa-design-uun4ja produces this asset (processes:process-fa-design-uun4ja
+    (entities/v1-alpha/fa-design/Financial-Design/Design-Financial-Controls-and-Policies/processes-process-fa-design-uun4ja.yaml)
+    #outputs/out-fa-design-uu).'
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+- id: dea:relationship-process-io-fa-design-uun4ja-out-out-fa-design-uu-classification
+  source_id: dea:information-asset-process-io-fa-design-uun4ja-out-out-fa-design-uu
+  target_id: dea:information-class-internal
+  relationship_type: maps-to
+  direction: source-to-target
+  mapping:
+    kind: related
+  rationale: Classification binding per CR-IA-CAT-07 gating rule; kind related pending a metamodel classification mapping
+    kind (CR-IA-CAT-02 §2).
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+metadata:
+  created_at: '2026-12-04'
+  created_by: Emmanuel A. Otchere
+  status: active
+  updated_at: '2026-12-04'
