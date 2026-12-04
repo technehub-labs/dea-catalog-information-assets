@@ -26,8 +26,8 @@ All 64 outstanding entries were rechecked. Outcome: **2 qualify** (the two forec
 
 | Record id | Name | consumption_form | maps-to class | Evidence |
 |---|---|---|---|---|
-| `dea:information-asset-market-domain-market-forecast` | Market Forecast | report | `dea:information-class-internal` | abe_id 9 mapping row + `objects:object-forecast-um3az3` |
-| `dea:information-asset-sales-domain-sales-forecast` | Sales Forecast | report | `dea:information-class-confidential` | abe_id 15 mapping row + `objects:object-forecast-um3az3` |
+| `dea:information-asset-market-forecast` | Market Forecast | report | `dea:information-class-internal` | abe_id 9 mapping row + `objects:object-forecast-um3az3` |
+| `dea:information-asset-sales-forecast` | Sales Forecast | report | `dea:information-class-confidential` | abe_id 15 mapping row + `objects:object-forecast-um3az3` |
 
 ## 4. Rejected in this recheck
 

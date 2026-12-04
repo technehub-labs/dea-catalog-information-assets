@@ -1,0 +1,34 @@
+# Business Partner Statistic
+
+> Business Partner Statistic ABE represents the analysis of Business Partner relationships such as the number and total amount of invoices or the number of payments.
+
+## Identity
+
+| Field | Value |
+|---|---|
+| Id | `dea:information-asset-business-partner-statistic` |
+| Type | InformationAsset |
+| Consumption form | report |
+| Version | 1.0.0 |
+| Lifecycle status | active |
+
+## Evidence
+
+- published-document: `ABE_to_Entity_Mapping.md` (abe_id 190)
+
+ABE 190 ("Business Partner Statistic") is mapped to entity entry(ies) in the ABE-to-Entity mapping document; producing source corroborated at admission per FOUNDATIONS D-9. Gated through the CR-IA-CAT-07 admission analysis.
+
+## Classification
+
+- `dea:information-class-pci` (kind `related`) — proposed by CR-IA-CAT-07 gating; steward-confirmed. Pending a metamodel `classification` mapping kind (CR-IA-CAT-02 §2).
+
+## Provenance
+
+candidate → corroborated → reviewed → canonical, all 2026-12-01, actor Emmanuel A. Otchere (see record `provenance.ladder_passage`).
+
+## Governance
+
+- functional_owner: Emmanuel A. Otchere
+- steward: Emmanuel A. Otchere
+- approval_status: approved (review_date 2026-12-01)
+- established_by: CR-IA-CAT-07

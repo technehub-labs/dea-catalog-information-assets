@@ -1,0 +1,58 @@
+consumption_form: report
+description: Competitor Intelligence ABE contains facts gathered about a Competitor's plans and activities. These facts can
+  be used to perform Competitor SWOT analysis in order to better understand a Competitor.
+evidence:
+  rationale: ABE 4 ("Competitor Intelligence") is mapped to entity entry(ies) in the ABE-to-Entity mapping document; producing
+    source corroborated at admission per FOUNDATIONS D-9. Gated through the CR-IA-CAT-07 admission analysis.
+  sources:
+  - kind: published-document
+    reference: ABE_to_Entity_Mapping.md (abe_id 4)
+governance:
+  approval_status: approved
+  functional_owner: Emmanuel A. Otchere
+  review_date: '2026-12-01'
+  source_and_evidence: ABE-derived population CR-IA-CAT-07; ABE_to_Entity_Mapping.md abe_id 4
+  steward: Emmanuel A. Otchere
+id: dea:information-asset-competitor-intelligence
+lifecycle_status: active
+metadata:
+  created_at: '2026-12-01'
+  created_by: Emmanuel A. Otchere
+  status: active
+  updated_at: '2026-12-01'
+name: Competitor Intelligence
+provenance:
+  ladder_passage:
+  - actor: Emmanuel A. Otchere
+    date: '2026-12-01'
+    stage: candidate
+  - actor: Emmanuel A. Otchere
+    date: '2026-12-01'
+    stage: corroborated
+  - actor: Emmanuel A. Otchere
+    date: '2026-12-01'
+    stage: reviewed
+  - actor: Emmanuel A. Otchere
+    date: '2026-12-01'
+    stage: canonical
+relationships:
+- direction: source-to-target
+  id: dea:relationship-competitor-intelligence-classification
+  mapping:
+    kind: related
+  provenance:
+    asserted_at: '2026-12-01'
+    asserted_by: Emmanuel A. Otchere
+    type: manual
+    verification_status: verified
+  rationale: 'Classification binding: proposed dea:information-class-confidential per CR-IA-CAT-07 gating (party/customer-derived
+    -> pii, billing/payment-derived -> pci, competitor/security intelligence -> confidential, else internal). Recorded as
+    kind related pending a metamodel classification mapping kind (CR-IA-CAT-02 §2).'
+  relationship_type: maps-to
+  source_id: dea:information-asset-competitor-intelligence
+  target_id: dea:information-class-confidential
+tags:
+- abe-derived
+- cr-ia-cat-07
+type: InformationAsset
+version: 1.0.0

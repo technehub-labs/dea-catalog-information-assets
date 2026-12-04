@@ -37,37 +37,37 @@ All records land under `entities/v1-alpha/<id>/<id>.yaml` + per-record `README.m
 
 | Record id | Name | consumption_form | maps-to class | Evidence |
 |---|---|---|---|---|
-| `dea:information-asset-market-domain-competitor` | Competitor | report | `dea:information-class-confidential` | abe_id 3; mapping doc |
-| `dea:information-asset-competitor-abe-competitor-intelligence` | Competitor Intelligence | report | `dea:information-class-confidential` | abe_id 4; mapping doc |
-| `dea:information-asset-market-domain-marketing-performance` | Marketing Performance | report | `dea:information-class-internal` | abe_id 8; mapping doc |
-| `dea:information-asset-market-domain-market-statistics` | Market Statistics | report | `dea:information-class-internal` | abe_id 10; mapping doc |
-| `dea:information-asset-customer-domain-customer-bill` | Customer Bill | document | `dea:information-class-pii` | abe_id 25; mapping doc |
-| `dea:information-asset-customer-bill-abe-customer-billing-statistic` | Customer Billing Statistic | report | `dea:information-class-pci` | abe_id 26; mapping doc |
-| `dea:information-asset-customer-domain-customer-statistic` | Customer Statistic | report | `dea:information-class-pii` | abe_id 33; mapping doc |
-| `dea:information-asset-service-domain-service-performance` | Service Performance | report | `dea:information-class-internal` | abe_id 91; mapping doc |
-| `dea:information-asset-logical-resource-abe-ai-model` | AI Model | report | `dea:information-class-confidential` | abe_id 115; mapping doc |
-| `dea:information-asset-management-information-abe-performance-info` | Performance Info | report | `dea:information-class-internal` | abe_id 121; mapping doc |
-| `dea:information-asset-management-information-abe-resource-statistical` | Resource Statistical | report | `dea:information-class-internal` | abe_id 123; mapping doc |
-| `dea:information-asset-management-information-abe-service-statistical-info` | Service Statistical Info | report | `dea:information-class-internal` | abe_id 126; mapping doc |
-| `dea:information-asset-logical-resource-abe-statistics` | Statistics | report | `dea:information-class-internal` | abe_id 137; mapping doc |
-| `dea:information-asset-resource-domain-resource-performance` | Resource Performance | report | `dea:information-class-internal` | abe_id 161; mapping doc |
-| `dea:information-asset-business-partner-domain-business-partner-bill` | Business Partner Bill | document | `dea:information-class-pci` | abe_id 182; mapping doc |
-| `dea:information-asset-business-partner-domain-business-partner-problem` | Business Partner Problem | report | `dea:information-class-internal` | abe_id 187; mapping doc |
-| `dea:information-asset-business-partner-domain-business-partner-statistic` | Business Partner Statistic | report | `dea:information-class-pci` | abe_id 190; mapping doc |
-| `dea:information-asset-revenue-assurance-abe-ra-assessment` | RA Assessment | report | `dea:information-class-internal` | abe_id 202; mapping doc |
-| `dea:information-asset-revenue-assurance-abe-ra-key-performance-indicator` | RA Key Performance Indicator | report | `dea:information-class-pii` | abe_id 204; mapping doc |
-| `dea:information-asset-anomaly-abe-anomaly-entity` | Anomaly Entity | report | `dea:information-class-internal` | abe_id 242; mapping doc |
-| `dea:information-asset-patterns-domain-trouble-ticket` | Trouble Ticket | report | `dea:information-class-internal` | abe_id 252; mapping doc |
-| `dea:information-asset-patterns-domain-performance` | Performance | report | `dea:information-class-internal` | abe_id 290; mapping doc |
-| `dea:information-asset-performance-abe-performance-monitoring` | Performance Monitoring | report | `dea:information-class-internal` | abe_id 291; mapping doc |
-| `dea:information-asset-performance-monitoring-abe-performance-collection` | Performance Collection | report | `dea:information-class-internal` | abe_id 292; mapping doc |
-| `dea:information-asset-performance-monitoring-abe-performance-production` | Performance Production | report | `dea:information-class-internal` | abe_id 293; mapping doc |
-| `dea:information-asset-performance-abe-performance-threshold` | Performance Threshold | report | `dea:information-class-internal` | abe_id 294; mapping doc |
-| `dea:information-asset-performance-abe-performance-category` | Performance Category | report | `dea:information-class-internal` | abe_id 296; mapping doc |
-| `dea:information-asset-metric-abe-metric-measure` | Metric Measure | report | `dea:information-class-internal` | abe_id 305; mapping doc |
-| `dea:information-asset-party-abe-party-demographic` | Party Demographic | report | `dea:information-class-pii` | abe_id 326; mapping doc |
-| `dea:information-asset-shared-domain-party-bill` | Party Bill | document | `dea:information-class-pii` | abe_id 333; mapping doc |
-| `dea:information-asset-party-bill-abe-party-billing-statistic` | Party Billing Statistic | report | `dea:information-class-pci` | abe_id 334; mapping doc |
+| `dea:information-asset-competitor` | Competitor | report | `dea:information-class-confidential` | abe_id 3; mapping doc |
+| `dea:information-asset-competitor-intelligence` | Competitor Intelligence | report | `dea:information-class-confidential` | abe_id 4; mapping doc |
+| `dea:information-asset-marketing-performance` | Marketing Performance | report | `dea:information-class-internal` | abe_id 8; mapping doc |
+| `dea:information-asset-market-statistics` | Market Statistics | report | `dea:information-class-internal` | abe_id 10; mapping doc |
+| `dea:information-asset-customer-bill` | Customer Bill | document | `dea:information-class-pii` | abe_id 25; mapping doc |
+| `dea:information-asset-customer-billing-statistic` | Customer Billing Statistic | report | `dea:information-class-pci` | abe_id 26; mapping doc |
+| `dea:information-asset-customer-statistic` | Customer Statistic | report | `dea:information-class-pii` | abe_id 33; mapping doc |
+| `dea:information-asset-service-performance` | Service Performance | report | `dea:information-class-internal` | abe_id 91; mapping doc |
+| `dea:information-asset-ai-model` | AI Model | report | `dea:information-class-confidential` | abe_id 115; mapping doc |
+| `dea:information-asset-performance-info` | Performance Info | report | `dea:information-class-internal` | abe_id 121; mapping doc |
+| `dea:information-asset-resource-statistical` | Resource Statistical | report | `dea:information-class-internal` | abe_id 123; mapping doc |
+| `dea:information-asset-service-statistical-info` | Service Statistical Info | report | `dea:information-class-internal` | abe_id 126; mapping doc |
+| `dea:information-asset-statistics` | Statistics | report | `dea:information-class-internal` | abe_id 137; mapping doc |
+| `dea:information-asset-resource-performance` | Resource Performance | report | `dea:information-class-internal` | abe_id 161; mapping doc |
+| `dea:information-asset-business-partner-bill` | Business Partner Bill | document | `dea:information-class-pci` | abe_id 182; mapping doc |
+| `dea:information-asset-business-partner-problem` | Business Partner Problem | report | `dea:information-class-internal` | abe_id 187; mapping doc |
+| `dea:information-asset-business-partner-statistic` | Business Partner Statistic | report | `dea:information-class-pci` | abe_id 190; mapping doc |
+| `dea:information-asset-ra-assessment` | RA Assessment | report | `dea:information-class-internal` | abe_id 202; mapping doc |
+| `dea:information-asset-ra-key-performance-indicator` | RA Key Performance Indicator | report | `dea:information-class-pii` | abe_id 204; mapping doc |
+| `dea:information-asset-anomaly-entity` | Anomaly Entity | report | `dea:information-class-internal` | abe_id 242; mapping doc |
+| `dea:information-asset-trouble-ticket` | Trouble Ticket | report | `dea:information-class-internal` | abe_id 252; mapping doc |
+| `dea:information-asset-performance` | Performance | report | `dea:information-class-internal` | abe_id 290; mapping doc |
+| `dea:information-asset-performance-monitoring` | Performance Monitoring | report | `dea:information-class-internal` | abe_id 291; mapping doc |
+| `dea:information-asset-performance-collection` | Performance Collection | report | `dea:information-class-internal` | abe_id 292; mapping doc |
+| `dea:information-asset-performance-production` | Performance Production | report | `dea:information-class-internal` | abe_id 293; mapping doc |
+| `dea:information-asset-performance-threshold` | Performance Threshold | report | `dea:information-class-internal` | abe_id 294; mapping doc |
+| `dea:information-asset-performance-category` | Performance Category | report | `dea:information-class-internal` | abe_id 296; mapping doc |
+| `dea:information-asset-metric-measure` | Metric Measure | report | `dea:information-class-internal` | abe_id 305; mapping doc |
+| `dea:information-asset-party-demographic` | Party Demographic | report | `dea:information-class-pii` | abe_id 326; mapping doc |
+| `dea:information-asset-party-bill` | Party Bill | document | `dea:information-class-pii` | abe_id 333; mapping doc |
+| `dea:information-asset-party-billing-statistic` | Party Billing Statistic | report | `dea:information-class-pci` | abe_id 334; mapping doc |
 
 ## 4. Classification bindings
 
