@@ -7,31 +7,65 @@
 | Field | Value |
 |---|---|
 | Id | `dea:information-asset-capability-discovery-views` |
+| Name | Capability Discovery Views |
 | Type | InformationAsset |
 | Consumption form | dashboard |
 | Version | 1.0.0 |
 | Lifecycle status | active |
 
-## Evidence
+## Definition
 
-- repository-path: `technehub-labs/dea-catalog-business-capabilities:docs/views/CAPABILITY-INDEX.md`
-- repository-path: `technehub-labs/dea-catalog-business-capabilities:docs/views/ECF-CLASSIFICATION.md`
-- repository-path: `technehub-labs/dea-catalog-business-capabilities:docs/views/OUTCOMES-OVERVIEW.md`
-- repository-path: `technehub-labs/dea-catalog-business-capabilities:docs/views/RELATED-CAPABILITIES.md`
+The blockquote above is the canonical `description` from the YAML record, quoted verbatim. Any text below is explanatory and non-canonical.
 
-The views are generated from the canonical records by a gate-checked generator (CR-DEA-BC-47) with a freshness gate in CI; identity and content live in the records. Corroborated at admission.
+## Business Relevance
 
-## Classification
+Not documented: no business or operational concern is documented beyond the canonical description.
 
-- `dea:information-class-internal` (kind `related`) — Internal: derived views over canonical records for enterprise-architecture discovery; no regulated content. Pending a metamodel `classification` mapping kind (CR-IA-CAT-02 §2).
+## Information Scope
 
-## Provenance
+Not documented: subject matter, granularity, and scope boundaries are not recorded in the canonical record or cited evidence.
 
-candidate → corroborated → reviewed → canonical, all 2026-10-29, actor Emmanuel A. Otchere (see record `provenance.ladder_passage`).
+## Consumption and Usage
 
-## Governance
+Partially documented: consumption form is declared as `dashboard`. Intended consumers, access method, and usage scenarios are not documented.
+
+## Decision Relevance
+
+Not documented: no decision, judgement, or action supported by this asset is documented.
+
+## Relationships and Dependencies
+
+The canonical record declares no produces/consumes/derived-from/represents relationship instances.
+- `maps-to` -> `dea:information-class-internal` (classification crosswalk; see Classification and Handling)
+- `derived-from` (Data Entity): pending - no canonical data-entity ids exist yet (dea-catalog-data-entities unpopulated; FOUNDATIONS D-9).
+
+## Classification and Handling
+
+- `dea:information-class-internal` (kind `related`) - Classification binding: Internal: derived views over canonical records for enterprise-architecture discovery; no regulated content. Recorded as kind related pending a metamodel classification mapping kind (CR-IA-CAT-02 §2).
+
+## Evidence and Provenance
+
+- repository-path: technehub-labs/dea-catalog-business-capabilities:docs/views/CAPABILITY-INDEX.md
+- repository-path: technehub-labs/dea-catalog-business-capabilities:docs/views/ECF-CLASSIFICATION.md
+- repository-path: technehub-labs/dea-catalog-business-capabilities:docs/views/OUTCOMES-OVERVIEW.md
+- repository-path: technehub-labs/dea-catalog-business-capabilities:docs/views/RELATED-CAPABILITIES.md
+
+Rationale: The views are generated from the canonical records by a gate-checked generator (CR-DEA-BC-47) with a freshness gate in CI; identity and content live in the records. Corroborated at admission.
+
+Admission ladder: candidate (2026-10-29, Emmanuel A. Otchere) -> corroborated (2026-10-29, Emmanuel A. Otchere) -> reviewed (2026-10-29, Emmanuel A. Otchere) -> canonical (2026-10-29, Emmanuel A. Otchere).
+
+## Quality and Limitations
+
+Not assessed: no completeness, accuracy, timeliness, or consistency characteristics have been evaluated for this asset; do not treat absence of findings as evidence of quality.
+
+## Ownership and Governance
 
 - functional_owner: Emmanuel A. Otchere
 - steward: Emmanuel A. Otchere
 - approval_status: approved (review_date 2026-10-29)
-- established_by: CR-IA-CAT-04
+
+## Lifecycle and Change
+
+- lifecycle_status: active; version 1.0.0
+- created 2026-10-29 by Emmanuel A. Otchere; updated 2026-10-29
+- refresh cadence and retirement criteria: not documented.
