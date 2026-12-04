@@ -1,0 +1,18 @@
+# Evidence: Metamodel Explorer Entity Graph
+
+Canonical entity: `dea:information-asset-metamodel-explorer-graph`. This package is navigational; the canonical YAML record and `CATALOG.yaml` remain authoritative.
+
+## Evidence sources (from the canonical record)
+
+- repository-path: technehub-labs/dea-metamodel:viewer/entity-graph.json
+- repository-path: technehub-labs/dea-metamodel:viewer/metamodel.svg
+
+Rationale: Generated from the pinned OpenDEAM root model by the entity-graph generator with a schema check and bot-committed SVG render in CI; consumed by the published viewer. Corroborated at admission.
+
+## Evidence register
+
+Not retained as a separate register: the canonical record carries the evidence sources, rationale, and verification status above; per CR-IA-CAT-14 §13.4 a standalone register is required only where evidence complexity justifies one.
+
+## Retained source material
+
+None retained locally (no `evidence/sources/`); all evidence is cited by repository-path/published-document reference, per the record standard.

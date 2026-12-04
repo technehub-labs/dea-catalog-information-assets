@@ -23,52 +23,40 @@ House lessons, gate-relevant:
 - Prose with apostrophes uses single quotes with `''` escaping, or double quotes when the prose contains a colon.
 - Ids, paths, and enums are plain scalars.
 
-## 3. Per-record README
+## 3. Per-record README (enriched 12-section contract, CR-IA-CAT-14)
 
-Each record subtree carries `README.md` with exactly these sections, in order:
+Each record subtree carries `README.md` with the title, the verbatim canonical description blockquote, and exactly these twelve sections, in order:
 
 ```markdown
 # <Name>
 
-> <definition — the record's description, quoted verbatim>
+> <the record's description, quoted verbatim — canonical; Gate 6 checks exact match>
 
 ## Identity
-
-| Field | Value |
-|---|---|
-| Id | ... |
-| Type | InformationAsset |
-| Consumption form | ... |
-| Version | ... |
-| Lifecycle status | ... |
-
-## Evidence
-
-- sources (as cited in the record)
-- rationale
-
-## Classification
-
-The maps-to bindings (class, kind, rationale), or the explicit deferral note.
-
-## Provenance
-
-The ladder passage.
-
-## Governance
-
-Owner, steward, approval status, review date.
+## Definition
+## Business Relevance
+## Information Scope
+## Consumption and Usage
+## Decision Relevance
+## Relationships and Dependencies
+## Classification and Handling
+## Evidence and Provenance
+## Quality and Limitations
+## Ownership and Governance
+## Lifecycle and Change
 ```
 
-The definition blockquote must match the record's `description` verbatim (Gate 6 checks this).
+Rules (CR-IA-CAT-14 §2/§5): the YAML record and `CATALOG.yaml` remain canonical — READMEs are explanatory and must never introduce alternative canonical values. Relationship sections must preserve predicate, source, target, and direction exactly as declared in the YAML. Every section communicates its evidence state using the status vocabulary: **Documented** / **Partially documented** / **Pending validation** / **Not documented** / **Not assessed** / **Not applicable** (the latter requires a rationale). Missing information is stated as such; it is never replaced by an assumption. Classification deferrals remain visible and are not silently resolved. A worked example traceable to a canonical record lives in `docs/RECORD-TEMPLATE.md`.
 
 ## 4. Machine checks (Gate 6)
 
 1. Every canonical record has a sibling `README.md`.
-2. The README carries the six required section headings.
+2. The README carries the twelve required section headings, in the prescribed order (CR-IA-CAT-14).
 3. The definition blockquote equals the record's `description` (first blockquote in the file).
 4. The record has non-empty `evidence.rationale` and at least one source of a known `kind`.
-5. Either a `maps-to` instance exists or the README's Classification section contains a deferral marker (`Deferred:` prefix line).
+5. Either a `maps-to` instance exists or the README's Classification and Handling section contains a deferral marker (`Deferred:` prefix line).
+6. README Identity carries the canonical id, name, and declared consumption form, matching the YAML record.
+7. Every declared relationship (predicate and target id) is preserved in the Relationships and Dependencies section.
 
 ## 5. Change discipline
 

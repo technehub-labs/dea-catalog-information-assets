@@ -7,35 +7,62 @@
 | Field | Value |
 |---|---|
 | Id | `dea:information-asset-sd-information-deliverable` |
+| Name | Strategy & Direction Information Deliverables |
 | Type | InformationAsset |
 | Consumption form | report |
 | Version | 1.0.0 |
 | Lifecycle status | active |
 
-## Evidence
+## Definition
 
-- repository-path: `dea-catalog-business-processes` (4 process records)
+The blockquote above is the canonical `description` from the YAML record, quoted verbatim. Any text below is explanatory and non-canonical.
 
-Derived from 4 L2 process records declaring information-typed outputs under EXT-12 (CR-BP-220 complete backfill).
+## Business Relevance
 
-## Classification
+Not documented: no business or operational concern is documented beyond the canonical description.
 
-- Deferred: `dea:maps-to` classification binding pending a classification review tranche.
+## Information Scope
 
-## Classification-or-relationships
+Not documented: subject matter, granularity, and scope boundaries are not recorded in the canonical record or cited evidence.
 
-- `processes:process-sd-design-ed7jd5` --produces--> this asset.
-- `processes:process-sd-improve-9wgvaf` --produces--> this asset.
-- `processes:process-sd-improve-duwd64` --produces--> this asset.
-- `processes:process-sd-operate-ucxpz4` --produces--> this asset.
+## Consumption and Usage
 
-## Provenance
+Partially documented: consumption form is declared as `report`. Intended consumers, access method, and usage scenarios are not documented.
 
-candidate -> corroborated -> reviewed -> canonical, all 2026-11-02, actor Emmanuel A. Otchere.
+## Decision Relevance
 
-## Governance
+Partially documented: the canonical description indicates a review/decision-supporting purpose. No decision context, audience, or boundary is separately evidenced.
+
+## Relationships and Dependencies
+
+Declared in the canonical record (predicate, direction source-to-target, target):
+- `produces` -> `dea:information-asset-sd-information-deliverable` (x4)
+- `derived-from` (Data Entity): pending - no canonical data-entity ids exist yet (dea-catalog-data-entities unpopulated; FOUNDATIONS D-9).
+
+## Classification and Handling
+
+Deferred: no maps-to classification binding; deferral recorded per the record standard.
+
+## Evidence and Provenance
+
+- repository-path: dea-catalog-business-processes (4 process records; see relationships)
+
+Rationale: Derived from 4 L2 process records declaring information-typed outputs under EXT-12 (CR-BP-220 complete backfill). The declaring process records are the producing sources; this asset aggregates the domain-level deliverable class.
+
+Admission ladder: candidate (2026-11-02, Emmanuel A. Otchere) -> corroborated (2026-11-02, Emmanuel A. Otchere) -> reviewed (2026-11-02, Emmanuel A. Otchere) -> canonical (2026-11-02, Emmanuel A. Otchere).
+
+## Quality and Limitations
+
+Not assessed: no completeness, accuracy, timeliness, or consistency characteristics have been evaluated for this asset; do not treat absence of findings as evidence of quality.
+
+## Ownership and Governance
 
 - functional_owner: Emmanuel A. Otchere
 - steward: Emmanuel A. Otchere
 - approval_status: approved (review_date 2026-11-02)
-- established_by: CR-IA-CAT-06
+
+## Lifecycle and Change
+
+- lifecycle_status: active; version 1.0.0
+- created 2026-11-02 by Emmanuel A. Otchere; updated 2026-11-02
+- refresh cadence and retirement criteria: not documented.

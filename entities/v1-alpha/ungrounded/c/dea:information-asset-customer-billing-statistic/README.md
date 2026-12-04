@@ -7,28 +7,62 @@
 | Field | Value |
 |---|---|
 | Id | `dea:information-asset-customer-billing-statistic` |
+| Name | Customer Billing Statistic |
 | Type | InformationAsset |
 | Consumption form | report |
 | Version | 1.0.0 |
 | Lifecycle status | active |
 
-## Evidence
+## Definition
 
-- published-document: `ABE_to_Entity_Mapping.md` (abe_id 26)
+The blockquote above is the canonical `description` from the YAML record, quoted verbatim. Any text below is explanatory and non-canonical.
 
-ABE 26 ("Customer Billing Statistic") is mapped to entity entry(ies) in the ABE-to-Entity mapping document; producing source corroborated at admission per FOUNDATIONS D-9. Gated through the CR-IA-CAT-07 admission analysis.
+## Business Relevance
 
-## Classification
+Not documented: no business or operational concern is documented beyond the canonical description.
 
-- `dea:information-class-pci` (kind `related`) — proposed by CR-IA-CAT-07 gating; steward-confirmed. Pending a metamodel `classification` mapping kind (CR-IA-CAT-02 §2).
+## Information Scope
 
-## Provenance
+Not documented: subject matter, granularity, and scope boundaries are not recorded in the canonical record or cited evidence.
 
-candidate → corroborated → reviewed → canonical, all 2026-12-01, actor Emmanuel A. Otchere (see record `provenance.ladder_passage`).
+## Consumption and Usage
 
-## Governance
+Partially documented: consumption form is declared as `report`. Intended consumers, access method, and usage scenarios are not documented.
+
+## Decision Relevance
+
+Not documented: no decision, judgement, or action supported by this asset is documented.
+
+## Relationships and Dependencies
+
+The canonical record declares no produces/consumes/derived-from/represents relationship instances.
+- `maps-to` -> `dea:information-class-pci` (classification crosswalk; see Classification and Handling)
+- `derived-from` (Data Entity): pending - no canonical data-entity ids exist yet (dea-catalog-data-entities unpopulated; FOUNDATIONS D-9).
+
+## Classification and Handling
+
+- `dea:information-class-pci` (kind `related`) - Classification binding: proposed dea:information-class-pci per CR-IA-CAT-07 gating (party/customer-derived -> pii, billing/payment-derived -> pci, competitor/security intelligence -> confidential, else internal). Recorded as kind related pending a metamodel classification mapping kind (CR-IA-CAT-02 §2).
+
+## Evidence and Provenance
+
+- published-document: ABE_to_Entity_Mapping.md (abe_id 26)
+
+Rationale: ABE 26 ("Customer Billing Statistic") is mapped to entity entry(ies) in the ABE-to-Entity mapping document; producing source corroborated at admission per FOUNDATIONS D-9. Gated through the CR-IA-CAT-07 admission analysis.
+
+Admission ladder: candidate (2026-12-01, Emmanuel A. Otchere) -> corroborated (2026-12-01, Emmanuel A. Otchere) -> reviewed (2026-12-01, Emmanuel A. Otchere) -> canonical (2026-12-01, Emmanuel A. Otchere).
+
+## Quality and Limitations
+
+Not assessed: no completeness, accuracy, timeliness, or consistency characteristics have been evaluated for this asset; do not treat absence of findings as evidence of quality.
+
+## Ownership and Governance
 
 - functional_owner: Emmanuel A. Otchere
 - steward: Emmanuel A. Otchere
 - approval_status: approved (review_date 2026-12-01)
-- established_by: CR-IA-CAT-07
+
+## Lifecycle and Change
+
+- lifecycle_status: active; version 1.0.0
+- created 2026-12-01 by Emmanuel A. Otchere; updated 2026-12-01
+- refresh cadence and retirement criteria: not documented.
