@@ -28,6 +28,7 @@ This index tracks every change request that lands on this repository. Landed CRs
 | [CR-IA-CAT-24](CR-IA-CAT-24-tranche-10-admission.md) | Admission tranche 10: 102 process-deliverable assets, ECF cell ao-conceive (372 -> 474 canonical) | Proposed (this PR) | Same pipeline as tranches 1-9; manifest at `contributions/discovery/tranche-10-admitted-2026-12-04.yaml`; 102 internal. |
 | [CR-IA-CAT-25](CR-IA-CAT-25-tranche-11-admission.md) | Admission tranche 11: 127 process-deliverable assets, ECF cell ao-design (474 -> 601 canonical) | Proposed (this PR) | Same pipeline as tranches 1-10; manifest at `contributions/discovery/tranche-11-admitted-2026-12-04.yaml`; 127 internal. |
 | [CR-IA-CAT-26](CR-IA-CAT-26-tranche-12-admission.md) | Admission tranche 12: 127 process-deliverable assets, ECF cell ao-improve (601 -> 728 canonical) | Proposed (this PR) | Same pipeline as tranches 1-11; manifest at `contributions/discovery/tranche-12-admitted-2026-12-04.yaml`; 127 internal. |
+| [CR-IA-CAT-27](CR-IA-CAT-27-tranche-13-admission.md) | Admission tranche 13: 152 process-deliverable assets, ECF cell ao-operate (728 -> 880 canonical) | Proposed (this PR) | Same pipeline as tranches 1-12; manifest at `contributions/discovery/tranche-13-admitted-2026-12-04.yaml`; 152 internal. |
 | CR-IA-CAT-05 | Cross-catalogue coordination | Planned | Information-classes crosswalk inbox entries citing CR-IA-CAT-04; capabilities U-2 unblock note. |
 
 ## Numbering
