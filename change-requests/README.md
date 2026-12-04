@@ -33,6 +33,7 @@ This index tracks every change request that lands on this repository. Landed CRs
 | [CR-IA-CAT-29](CR-IA-CAT-29-tranche-15-admission.md) | Admission tranche 15: 27 process-deliverable assets, ECF cell eo-activate (opens eo domain; 907 -> 934 canonical) | Proposed (this PR) | Same pipeline as tranches 1-14; manifest at `contributions/discovery/tranche-15-admitted-2026-12-04.yaml`; 27 internal. |
 | [CR-IA-CAT-30](CR-IA-CAT-30-tranche-16-eo-batch.md) | Admission tranche 16 (eo batch): 743 process-deliverable assets across 6 eo cells, completes eo domain (934 -> 1677 canonical) | Proposed (this PR) | Same pipeline; manifest at `contributions/discovery/tranche-16-eo-admitted-2026-12-04.yaml`; 743 internal. |
 | [CR-IA-CAT-30](CR-IA-CAT-30-tranche-16-eo-batch.md) | Admission tranche 16 (eo batch): 743 process-deliverable assets across 6 eo cells, completes eo domain (934 -> 1677 canonical) | Proposed (this PR) | Same pipeline; manifest at `contributions/discovery/tranche-16-eo-admitted-2026-12-04.yaml`; 743 internal. |
+| [CR-IA-CAT-31](CR-IA-CAT-31-tranche-17-fa-batch.md) | Admission tranche 17 (fa batch): 564 process-deliverable assets across all 7 fa cells, completes fa domain (1677 -> 2241 canonical) | Proposed (this PR) | Same pipeline; manifest at `contributions/discovery/tranche-17-fa-admitted-2026-12-04.yaml`; 519 internal / 45 pci. |
 | CR-IA-CAT-05 | Cross-catalogue coordination | Planned | Information-classes crosswalk inbox entries citing CR-IA-CAT-04; capabilities U-2 unblock note. |
 
 ## Numbering

@@ -1,0 +1,72 @@
+id: dea:information-asset-process-deliverable-fa-build-confirm-8rkw3k
+type: InformationAsset
+name: Establish Compliance Calendar Confirmation — process deliverable
+description: 'The process deliverable produced by processes:task-fa-build-confirm-8rkw3k (processes:task-fa-build-confirm-8rkw3k
+  (entities/v1-alpha/fa-build/Financial-Build/Onboard-Tax-and-Compliance-Capability/Establish-Compliance-Calendar/Establish-Compliance-Calendar-Confirmation/processes-task-fa-build-confirm-8rkw3k.yaml)):
+  a report giving context and form to the process''s output for its consuming purpose, admitted from the CR-IA-CAT-09 discovery
+  queue.'
+version: 1.0.0
+lifecycle_status: active
+consumption_form: report
+tags:
+- process-deliverable
+- cr-ia-cat-31
+- tranche-17-fa
+evidence:
+  sources:
+  - kind: repository-path
+    reference: technehub-labs/dea-catalog-business-processes:entities/v1-alpha/fa-build/Financial-Build/Onboard-Tax-and-Compliance-Capability/Establish-Compliance-Calendar/Establish-Compliance-Calendar-Confirmation/processes-task-fa-build-confirm-8rkw3k.yaml
+  rationale: Producing source is the declaring process record processes:task-fa-build-confirm-8rkw3k in technehub-labs/dea-catalog-business-processes
+    (processes:task-fa-build-confirm-8rkw3k (entities/v1-alpha/fa-build/Financial-Build/Onboard-Tax-and-Compliance-Capability/Establish-Compliance-Calendar/Establish-Compliance-Calendar-Confirmation/processes-task-fa-build-confirm-8rkw3k.yaml));
+    corroborated against the CR-IA-CAT-09 discovery queue entry.
+provenance:
+  ladder_passage:
+  - stage: candidate
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: corroborated
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: reviewed
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: canonical
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+governance:
+  functional_owner: Emmanuel A. Otchere
+  steward: Emmanuel A. Otchere
+  approval_status: approved
+  review_date: '2026-12-04'
+  source_and_evidence: CR-IA-CAT-31 tranche-17-fa (process-deliverable, fa-build); CR-IA-CAT-09 queue entry cited under evidence.
+relationships:
+- id: dea:relationship-process-deliverable-fa-build-confirm-8rkw3k-produced-by
+  source_id: processes:task-fa-build-confirm-8rkw3k
+  target_id: dea:information-asset-process-deliverable-fa-build-confirm-8rkw3k
+  relationship_type: produces
+  direction: source-to-target
+  rationale: Produced by the declaring process record processes:task-fa-build-confirm-8rkw3k.
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+- id: dea:relationship-process-deliverable-fa-build-confirm-8rkw3k-classification
+  source_id: dea:information-asset-process-deliverable-fa-build-confirm-8rkw3k
+  target_id: dea:information-class-internal
+  relationship_type: maps-to
+  direction: source-to-target
+  mapping:
+    kind: related
+  rationale: Classification binding per CR-IA-CAT-07 gating rule; recorded as kind related pending a metamodel classification
+    mapping kind (CR-IA-CAT-02 §2).
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+metadata:
+  created_at: '2026-12-04'
+  created_by: Emmanuel A. Otchere
+  status: active
+  updated_at: '2026-12-04'
