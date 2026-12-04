@@ -15,6 +15,7 @@ fixture-side expectations and exits clean.
 from __future__ import annotations
 
 import glob
+import re
 import sys
 from pathlib import Path
 
@@ -62,11 +63,19 @@ def check_record(path: Path) -> list[str]:
 
     rels = doc.get("relationships") or []
     maps_to = [r for r in rels if r.get("relationship_type") == "maps-to"]
+    rid = str(doc.get("id") or "")
 
     readme = path.parent / "README.md"
     if not readme.exists():
         findings.append(f"{rel}: per-record README.md is missing")
         return findings
+
+    # CR-IA-CAT-14 §13.2 package baseline: evidence/ and references/ navigation.
+    for pkg in ("evidence/README.md", "references/README.md"):
+        if not (path.parent / pkg).exists():
+            findings.append(f"{rel}: package baseline missing {pkg}")
+    if path.parent.name != rid:
+        findings.append(f"{rel}: folder name {path.parent.name!r} does not match canonical id {rid!r}")
 
     text = readme.read_text(encoding="utf-8")
     positions = []
@@ -85,7 +94,6 @@ def check_record(path: Path) -> list[str]:
     elif blockquotes[0] != description:
         findings.append(f"{readme.relative_to(REPO)}: definition blockquote does not match record description verbatim")
 
-    rid = str(doc.get("id") or "")
     name = str(doc.get("name") or "")
     form = str(doc.get("consumption_form") or "")
     identity = text.split("## Identity", 1)[-1].split("##", 1)[0]
@@ -111,6 +119,13 @@ def check_record(path: Path) -> list[str]:
         cls_section = text.split("## Classification and Handling", 1)[-1].split("##", 1)[0]
         if not all(str(r.get("target_id")) in cls_section for r in maps_to):
             findings.append(f"{readme.relative_to(REPO)}: maps-to target not reflected in Classification and Handling")
+
+    # CR-IA-CAT-14 §13.7.3: package navigation links must resolve.
+    for target in re.findall(r"\]\(([^)#]+?)(?:#[^)]*)?\)", text):
+        if target.startswith(("http://", "https://")):
+            continue
+        if not (readme.parent / target).exists():
+            findings.append(f"{readme.relative_to(REPO)}: navigation link {target!r} does not resolve")
 
     return findings
 

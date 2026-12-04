@@ -36,3 +36,14 @@ Implements the CR-IA-CAT-13 findings: ratifies the 12-section per-record README 
 ## 4. Acceptance criteria
 
 All 14 criteria of the CR-IA-CAT-14 proposal are met: contract documented; template + guidance conform; existing Gate 6 behaviour preserved; validator covers all canonical records; relationship predicates/endpoints/direction preserved; worked example traceable; 58/58 migrated and passing structural + consistency validation; gaps explicit; deferrals visible; no unapproved canonical changes; migration report committed; gates green locally (CI on the PR).
+
+## 5. Extension applied before merge: §13 Information Asset Folder Scaffold and Reference Package
+
+Per the CR-14 extension (§13), every canonical Information Asset folder now carries the required baseline package:
+
+- `<canonical-id>.yaml` (canonical entity declaration, unchanged)
+- `README.md` (12-section entry point, from this CR)
+- `evidence/README.md` — evidence navigation: canonical sources, rationale, register note, retained-material status (58/58)
+- `references/README.md` — declared relationships (predicate/target/direction preserved), pending relationships, external references, optional-component status (58/58)
+
+Canonical folder paths are unchanged; no optional directories were created (none have supported material — §13.3). Gate 6 additionally enforces §13.7: baseline files exist, folder name matches the canonical id, README navigation links resolve, and relationship endpoints agree with the YAML. No `package.yaml` was introduced (optional per §13.6; canonical attributes are not duplicated). Migration report updated with package-baseline coverage: 58/58 packages compliant.
