@@ -218,35 +218,19 @@ def build_catalog_metadata(
     return metadata, warnings
 
 
-def shard_for(entity_id: str) -> str:
-    """Shard key per the dea-catalog-metrics convention (CR-MET-024):
-    first character of the id's slug (the id minus its `dea:` family
-    prefix); digit-leading slugs live in `0-9/`."""
-    slug = entity_id.split(":", 1)[1] if ":" in entity_id else entity_id
-    slug = slug.split("-", 1)[1] if "-" in slug else slug
-    first = slug[:1]
-    return first if first.isalpha() else "0-9"
-
-
 def list_subtrees(catalog_root: Path) -> list[Path]:
     """List every entity subtree under `entities/v1-alpha/`; sorted.
 
-    Sharded layout: `entities/v1-alpha/<shard>/<entity-id>/`. Legacy flat
-    layout (`entities/v1-alpha/<entity-id>/`) is still recognized: a
-    top-level directory whose name starts with `dea:` is an entity subtree
-    itself; any other top-level directory is a shard whose children are."""
+    Grounding-based layout (CR-IA-CAT-12):
+    `entities/v1-alpha/<grounding-family>/<sub-shard>/<entity-id>/`.
+    Entity subtrees are recognized at any depth by their `dea:`-prefixed
+    directory name, so families and sub-shards can nest freely."""
     entities_root = catalog_root / "entities" / "v1-alpha"
     if not entities_root.exists():
         return []
-    subtrees: list[Path] = []
-    for top in sorted(entities_root.iterdir()):
-        if not top.is_dir():
-            continue
-        if top.name.startswith("dea:"):
-            subtrees.append(top)
-        else:
-            subtrees.extend(sorted(p for p in top.iterdir() if p.is_dir()))
-    return sorted(subtrees)
+    return sorted(
+        p for p in entities_root.rglob("*") if p.is_dir() and p.name.startswith("dea:")
+    )
 
 
 def subtree_rel_path(catalog_root: Path, subtree: Path) -> str:

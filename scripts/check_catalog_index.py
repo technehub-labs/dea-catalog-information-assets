@@ -72,22 +72,16 @@ def load_yaml(path: Path) -> Any:
 def list_subtrees(catalog_root: Path) -> list[Path]:
     """List every entity subtree under `entities/v1-alpha/`; sorted.
 
-    Sharded layout (CR-IA-CAT-11): `entities/v1-alpha/<shard>/<entity-id>/`.
-    Legacy flat layout (`entities/v1-alpha/<entity-id>/`) is still recognized:
-    a top-level directory whose name starts with `dea:` is an entity subtree
-    itself; any other top-level directory is a shard whose children are."""
+    Grounding-based layout (CR-IA-CAT-12):
+    `entities/v1-alpha/<grounding-family>/<sub-shard>/<entity-id>/`.
+    Entity subtrees are recognized at any depth by their `dea:`-prefixed
+    directory name, so families and sub-shards can nest freely."""
     entities_root = catalog_root / "entities" / "v1-alpha"
     if not entities_root.exists():
         return []
-    subtrees: list[Path] = []
-    for top in sorted(entities_root.iterdir()):
-        if not top.is_dir():
-            continue
-        if top.name.startswith("dea:"):
-            subtrees.append(top)
-        else:
-            subtrees.extend(sorted(p for p in top.iterdir() if p.is_dir()))
-    return sorted(subtrees)
+    return sorted(
+        p for p in entities_root.rglob("*") if p.is_dir() and p.name.startswith("dea:")
+    )
 
 
 def schema_validate(payload: dict[str, Any], schema: dict[str, Any]) -> list[str]:
