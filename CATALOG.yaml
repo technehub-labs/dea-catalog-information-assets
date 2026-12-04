@@ -2,9 +2,9 @@ catalog:
   abbreviation: IA
   counts:
     candidates: 0
-    canonical: 880
-    entities: 880
-    open_change_requests: 16
+    canonical: 907
+    entities: 907
+    open_change_requests: 17
     research_files: 0
     retired: 0
   cross_cutting:
@@ -7248,6 +7248,303 @@ catalog:
     version: 1.0.0
   - candidate_count: 0
     canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-3kqe9c
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-3kqe9c/dea:information-asset-process-deliverable-ao-retire-3kqe9c.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-confirm-a2qkbs
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-confirm-a2qkbs/dea:information-asset-process-deliverable-ao-retire-confirm-a2qkbs.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-confirm-jh4ycx
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-confirm-jh4ycx/dea:information-asset-process-deliverable-ao-retire-confirm-jh4ycx.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-confirm-r2y6tf
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-confirm-r2y6tf/dea:information-asset-process-deliverable-ao-retire-confirm-r2y6tf.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-confirm-sva7mh
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-confirm-sva7mh/dea:information-asset-process-deliverable-ao-retire-confirm-sva7mh.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-g3eyr8
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-g3eyr8/dea:information-asset-process-deliverable-ao-retire-g3eyr8.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-herzuz
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-herzuz/dea:information-asset-process-deliverable-ao-retire-herzuz.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-intake-7cdgw2
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-intake-7cdgw2/dea:information-asset-process-deliverable-ao-retire-intake-7cdgw2.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-intake-dehp2v
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-intake-dehp2v/dea:information-asset-process-deliverable-ao-retire-intake-dehp2v.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-intake-rh2s54
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-intake-rh2s54/dea:information-asset-process-deliverable-ao-retire-intake-rh2s54.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-intake-yte23k
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-intake-yte23k/dea:information-asset-process-deliverable-ao-retire-intake-yte23k.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-jspuzz
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-jspuzz/dea:information-asset-process-deliverable-ao-retire-jspuzz.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-record-q7k64n
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-record-q7k64n/dea:information-asset-process-deliverable-ao-retire-record-q7k64n.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-record-tr3ssq
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-record-tr3ssq/dea:information-asset-process-deliverable-ao-retire-record-tr3ssq.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-record-ue2bkn
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-record-ue2bkn/dea:information-asset-process-deliverable-ao-retire-record-ue2bkn.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-record-wzx6cj
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-record-wzx6cj/dea:information-asset-process-deliverable-ao-retire-record-wzx6cj.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-sqdecn
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-sqdecn/dea:information-asset-process-deliverable-ao-retire-sqdecn.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-transform-h8d4t7
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-transform-h8d4t7/dea:information-asset-process-deliverable-ao-retire-transform-h8d4t7.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-transform-hr9295
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-transform-hr9295/dea:information-asset-process-deliverable-ao-retire-transform-hr9295.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-transform-k39qnx
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-transform-k39qnx/dea:information-asset-process-deliverable-ao-retire-transform-k39qnx.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-transform-sgsg37
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-transform-sgsg37/dea:information-asset-process-deliverable-ao-retire-transform-sgsg37.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-uqgpmh
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-uqgpmh/dea:information-asset-process-deliverable-ao-retire-uqgpmh.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-verify-49vtb9
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-verify-49vtb9/dea:information-asset-process-deliverable-ao-retire-verify-49vtb9.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-verify-6kzc36
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-verify-6kzc36/dea:information-asset-process-deliverable-ao-retire-verify-6kzc36.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-verify-bwcuuj
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-verify-bwcuuj/dea:information-asset-process-deliverable-ao-retire-verify-bwcuuj.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-verify-xtm6yb
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-verify-xtm6yb/dea:information-asset-process-deliverable-ao-retire-verify-xtm6yb.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-retire-zmc7yk
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-zmc7yk/dea:information-asset-process-deliverable-ao-retire-zmc7yk.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:information-asset-process-deliverable-pr-conceive-3tgws4
     last_modified: '2026-12-04'
     lifecycle_status: active
@@ -11676,6 +11973,87 @@ catalog:
   - entity_id: dea:information-asset-process-deliverable-ao-operate-zfevmp
     files: []
     path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-zfevmp/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-3kqe9c
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-3kqe9c/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-confirm-a2qkbs
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-confirm-a2qkbs/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-confirm-jh4ycx
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-confirm-jh4ycx/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-confirm-r2y6tf
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-confirm-r2y6tf/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-confirm-sva7mh
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-confirm-sva7mh/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-g3eyr8
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-g3eyr8/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-herzuz
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-herzuz/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-intake-7cdgw2
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-intake-7cdgw2/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-intake-dehp2v
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-intake-dehp2v/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-intake-rh2s54
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-intake-rh2s54/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-intake-yte23k
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-intake-yte23k/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-jspuzz
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-jspuzz/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-record-q7k64n
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-record-q7k64n/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-record-tr3ssq
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-record-tr3ssq/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-record-ue2bkn
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-record-ue2bkn/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-record-wzx6cj
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-record-wzx6cj/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-sqdecn
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-sqdecn/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-transform-h8d4t7
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-transform-h8d4t7/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-transform-hr9295
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-transform-hr9295/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-transform-k39qnx
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-transform-k39qnx/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-transform-sgsg37
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-transform-sgsg37/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-uqgpmh
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-uqgpmh/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-verify-49vtb9
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-verify-49vtb9/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-verify-6kzc36
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-verify-6kzc36/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-verify-bwcuuj
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-verify-bwcuuj/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-verify-xtm6yb
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-verify-xtm6yb/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-retire-zmc7yk
+    files: []
+    path: entities/v1-alpha/process/ao-retire/dea:information-asset-process-deliverable-ao-retire-zmc7yk/research/
   - entity_id: dea:information-asset-process-deliverable-pr-conceive-3tgws4
     files: []
     path: entities/v1-alpha/process/pr-conceive/dea:information-asset-process-deliverable-pr-conceive-3tgws4/research/
