@@ -218,12 +218,40 @@ def build_catalog_metadata(
     return metadata, warnings
 
 
+def shard_for(entity_id: str) -> str:
+    """Shard key per the dea-catalog-metrics convention (CR-MET-024):
+    first character of the id's slug (the id minus its `dea:` family
+    prefix); digit-leading slugs live in `0-9/`."""
+    slug = entity_id.split(":", 1)[1] if ":" in entity_id else entity_id
+    slug = slug.split("-", 1)[1] if "-" in slug else slug
+    first = slug[:1]
+    return first if first.isalpha() else "0-9"
+
+
 def list_subtrees(catalog_root: Path) -> list[Path]:
-    """List every directory under `entities/v1-alpha/`; sorted lexicographically."""
+    """List every entity subtree under `entities/v1-alpha/`; sorted.
+
+    Sharded layout: `entities/v1-alpha/<shard>/<entity-id>/`. Legacy flat
+    layout (`entities/v1-alpha/<entity-id>/`) is still recognized: a
+    top-level directory whose name starts with `dea:` is an entity subtree
+    itself; any other top-level directory is a shard whose children are."""
     entities_root = catalog_root / "entities" / "v1-alpha"
     if not entities_root.exists():
         return []
-    return sorted([p for p in entities_root.iterdir() if p.is_dir()])
+    subtrees: list[Path] = []
+    for top in sorted(entities_root.iterdir()):
+        if not top.is_dir():
+            continue
+        if top.name.startswith("dea:"):
+            subtrees.append(top)
+        else:
+            subtrees.extend(sorted(p for p in top.iterdir() if p.is_dir()))
+    return sorted(subtrees)
+
+
+def subtree_rel_path(catalog_root: Path, subtree: Path) -> str:
+    """Repo-relative POSIX path of an entity subtree (shard-aware)."""
+    return subtree.relative_to(catalog_root).as_posix()
 
 
 def entity_id_from_subtree(subtree: Path) -> str:
@@ -293,7 +321,7 @@ def state_retired_present(subtree: Path) -> bool:
     )
 
 
-def infer_state(subtree: Path, canonical: dict[str, Any] | None) -> tuple[str, str | None]:
+def infer_state(subtree: Path, canonical: dict[str, Any] | None, catalog_root: Path) -> tuple[str, str | None]:
     """Infer the entity's state per CR-CATALOG-STRUCT-06a §4.1 precedence rule.
 
     Returns `(state, canonical_path)` where canonical_path is the path
@@ -301,8 +329,9 @@ def infer_state(subtree: Path, canonical: dict[str, Any] | None) -> tuple[str, s
     """
     entity_id = entity_id_from_subtree(subtree)
     canonical_file = subtree / f"{entity_id}.yaml"
+    base = subtree_rel_path(catalog_root, subtree)
     canonical_path = (
-        f"entities/v1-alpha/{entity_id}/{entity_id}.yaml"
+        f"{base}/{entity_id}.yaml"
         if canonical_file.exists()
         else None
     )
@@ -328,7 +357,7 @@ def infer_state(subtree: Path, canonical: dict[str, Any] | None) -> tuple[str, s
                 return "retired", canonical_path
             retired_files = sorted((subtree / "retired").glob("*.yaml")) if (subtree / "retired").is_dir() else []
             if retired_files:
-                return "retired", f"entities/v1-alpha/{entity_id}/retired/{retired_files[-1].name}"
+                return "retired", f"{base}/retired/{retired_files[-1].name}"
             return "retired", canonical_path
 
     # Precedence 2: candidates/ has files but no canonical.
@@ -339,7 +368,7 @@ def infer_state(subtree: Path, canonical: dict[str, Any] | None) -> tuple[str, s
             None,
         )
         if first_candidate is not None:
-            return "candidate", f"entities/v1-alpha/{entity_id}/candidates/{first_candidate.name}"
+            return "candidate", f"{base}/candidates/{first_candidate.name}"
         return "candidate", canonical_path
 
     # Precedence 1: research/ has files only.
@@ -425,28 +454,30 @@ def git_last_commit_date(subtree: Path, repo_root: Path) -> str:
     return datetime.fromtimestamp(int(out), tz=timezone.utc).strftime("%Y-%m-%d")
 
 
-def entity_path_for(subtree: Path, state: str) -> str | None:
+def entity_path_for(subtree: Path, state: str, catalog_root: Path) -> str | None:
     """Build the repo-relative path field for the entity entry.
 
     Returns None if the subtree has no candidate file at all (empty subtree).
-    Post-migration layout: dir name is slug+hash; the canonical filename is
-    the id with colons normalized to hyphens.
+    Shard-aware: the path is derived from the subtree's actual location
+    (`entities/v1-alpha/<shard>/<entity-id>/`); legacy flat subtrees keep
+    their `entities/v1-alpha/<entity-id>/` path.
     """
     entity_id = entity_id_from_subtree(subtree)
+    base = subtree_rel_path(catalog_root, subtree)
     canonical = subtree / (entity_id.replace(":", "-").lower() + ".yaml")
     if canonical.exists():
-        return f"entities/v1-alpha/{subtree.name}/{canonical.name}"
+        return f"{base}/{canonical.name}"
     legacy = subtree / f"{entity_id}.yaml"
     if legacy.exists():
-        return f"entities/v1-alpha/{subtree.name}/{entity_id}.yaml"
+        return f"{base}/{entity_id}.yaml"
     # First candidate file
     candidates_dir = subtree / "candidates"
     if candidates_dir.is_dir():
         candidates = sorted(p for p in candidates_dir.iterdir() if p.is_file() and p.suffix in (".yaml", ".yml"))
         if candidates:
-            return f"entities/v1-alpha/{subtree.name}/candidates/{candidates[0].name}"
+            return f"{base}/candidates/{candidates[0].name}"
     # Subtree root with trailing slash
-    return f"entities/v1-alpha/{subtree.name}/"
+    return f"{base}/"
 
 
 def build_entity_entry(
@@ -461,12 +492,12 @@ def build_entity_entry(
     warnings: list[str] = []
     entity_id = entity_id_from_subtree(subtree)
     canonical = read_canonical_yaml(subtree, entity_id)
-    state, _canonical_path_from_infer = infer_state(subtree, canonical)
-    path = entity_path_for(subtree, state)
+    state, _canonical_path_from_infer = infer_state(subtree, canonical, catalog_root)
+    path = entity_path_for(subtree, state, catalog_root)
 
     if path is None:
         # Empty subtree; use the subtree root path with trailing slash.
-        path = f"entities/v1-alpha/{entity_id}/"
+        path = f"{subtree_rel_path(catalog_root, subtree)}/"
         warnings.append(f"entity {entity_id!r} has no files; emitting empty placeholder")
 
     if canonical is None:

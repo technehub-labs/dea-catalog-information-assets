@@ -33,13 +33,13 @@ This catalogue is the named unblock for the capabilities catalogue's U-2 residua
 
 | Record | Consumption form | Classification |
 |---|---|---|
-| [`dea:information-asset-capability-catalog-integrity-report`](./entities/v1-alpha/dea:information-asset-capability-catalog-integrity-report/) | report | confidential |
-| [`dea:information-asset-capability-discovery-views`](./entities/v1-alpha/dea:information-asset-capability-discovery-views/) | dashboard | internal |
-| [`dea:information-asset-capability-release-readiness-record`](./entities/v1-alpha/dea:information-asset-capability-release-readiness-record/) | document | internal |
-| [`dea:information-asset-capability-submittal-review-a001`](./entities/v1-alpha/dea:information-asset-capability-submittal-review-a001/) | document | internal |
-| [`dea:information-asset-capability-map-visuals`](./entities/v1-alpha/dea:information-asset-capability-map-visuals/) | document | internal |
-| [`dea:information-asset-metamodel-conformance-report`](./entities/v1-alpha/dea:information-asset-metamodel-conformance-report/) | report | internal |
-| [`dea:information-asset-metamodel-explorer-graph`](./entities/v1-alpha/dea:information-asset-metamodel-explorer-graph/) | dashboard | internal |
+| [`dea:information-asset-capability-catalog-integrity-report`](./entities/v1-alpha/c/dea:information-asset-capability-catalog-integrity-report/) | report | confidential |
+| [`dea:information-asset-capability-discovery-views`](./entities/v1-alpha/c/dea:information-asset-capability-discovery-views/) | dashboard | internal |
+| [`dea:information-asset-capability-release-readiness-record`](./entities/v1-alpha/c/dea:information-asset-capability-release-readiness-record/) | document | internal |
+| [`dea:information-asset-capability-submittal-review-a001`](./entities/v1-alpha/c/dea:information-asset-capability-submittal-review-a001/) | document | internal |
+| [`dea:information-asset-capability-map-visuals`](./entities/v1-alpha/c/dea:information-asset-capability-map-visuals/) | document | internal |
+| [`dea:information-asset-metamodel-conformance-report`](./entities/v1-alpha/m/dea:information-asset-metamodel-conformance-report/) | report | internal |
+| [`dea:information-asset-metamodel-explorer-graph`](./entities/v1-alpha/m/dea:information-asset-metamodel-explorer-graph/) | dashboard | internal |
 
 ## What this catalogue is
 
@@ -102,7 +102,7 @@ dea-catalog-information-assets/
 ├── classifications/                 ← classification vocabularies (empty until needed)
 ├── contributions/                   ← contribution intake queue
 ├── entities/
-│   └── v1-alpha/                    ← records go here (population gated on CR-IA-CAT-04)
+│   └── v1-alpha/                    ← sharded records: <shard>/<id>/<id>.yaml (CR-IA-CAT-11; shard = first slug char, digits in 0-9/)
 └── .github/workflows/
     ├── validate-authorship.yml      ← Authorship Cardinal Rule gate (AUT-001..003)
     ├── validate-allocation.yml      ← OpenDEAM allocation validator (root model v0.8.0)
