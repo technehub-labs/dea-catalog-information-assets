@@ -2,9 +2,9 @@ catalog:
   abbreviation: IA
   counts:
     candidates: 0
-    canonical: 372
-    entities: 372
-    open_change_requests: 12
+    canonical: 474
+    entities: 474
+    open_change_requests: 13
     research_files: 0
     retired: 0
   cross_cutting:
@@ -1653,6 +1653,1128 @@ catalog:
     last_modified: '2026-12-04'
     lifecycle_status: active
     path: entities/v1-alpha/process/ao-build/dea:information-asset-process-deliverable-ao-build-yjbucg/dea:information-asset-process-deliverable-ao-build-yjbucg.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-36aux4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-36aux4/dea:information-asset-process-deliverable-ao-conceive-36aux4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-476rpj
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-476rpj/dea:information-asset-process-deliverable-ao-conceive-476rpj.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-4tgrxr
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-4tgrxr/dea:information-asset-process-deliverable-ao-conceive-4tgrxr.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-5fytar
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-5fytar/dea:information-asset-process-deliverable-ao-conceive-5fytar.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-73s2vm
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-73s2vm/dea:information-asset-process-deliverable-ao-conceive-73s2vm.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-9mvxt3
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-9mvxt3/dea:information-asset-process-deliverable-ao-conceive-9mvxt3.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-9p2cup
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-9p2cup/dea:information-asset-process-deliverable-ao-conceive-9p2cup.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-bwjhgd
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-bwjhgd/dea:information-asset-process-deliverable-ao-conceive-bwjhgd.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-4qbj4s
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-4qbj4s/dea:information-asset-process-deliverable-ao-conceive-confirm-4qbj4s.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-d3yud2
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-d3yud2/dea:information-asset-process-deliverable-ao-conceive-confirm-d3yud2.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-fphn67
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-fphn67/dea:information-asset-process-deliverable-ao-conceive-confirm-fphn67.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-jcbwtd
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-jcbwtd/dea:information-asset-process-deliverable-ao-conceive-confirm-jcbwtd.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-kuwh5f
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-kuwh5f/dea:information-asset-process-deliverable-ao-conceive-confirm-kuwh5f.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-mk5eh3
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-mk5eh3/dea:information-asset-process-deliverable-ao-conceive-confirm-mk5eh3.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-mqn6wa
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-mqn6wa/dea:information-asset-process-deliverable-ao-conceive-confirm-mqn6wa.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-n3yt6g
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-n3yt6g/dea:information-asset-process-deliverable-ao-conceive-confirm-n3yt6g.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-nyzkbc
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-nyzkbc/dea:information-asset-process-deliverable-ao-conceive-confirm-nyzkbc.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-qswgna
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-qswgna/dea:information-asset-process-deliverable-ao-conceive-confirm-qswgna.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-rdnemf
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-rdnemf/dea:information-asset-process-deliverable-ao-conceive-confirm-rdnemf.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-umqt6v
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-umqt6v/dea:information-asset-process-deliverable-ao-conceive-confirm-umqt6v.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-uwmbev
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-uwmbev/dea:information-asset-process-deliverable-ao-conceive-confirm-uwmbev.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-x6w5je
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-x6w5je/dea:information-asset-process-deliverable-ao-conceive-confirm-x6w5je.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-xbvh32
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-xbvh32/dea:information-asset-process-deliverable-ao-conceive-confirm-xbvh32.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-confirm-zzeaqr
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-zzeaqr/dea:information-asset-process-deliverable-ao-conceive-confirm-zzeaqr.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-cqkwrm
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-cqkwrm/dea:information-asset-process-deliverable-ao-conceive-cqkwrm.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-e3u8s2
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-e3u8s2/dea:information-asset-process-deliverable-ao-conceive-e3u8s2.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-fmxtqr
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-fmxtqr/dea:information-asset-process-deliverable-ao-conceive-fmxtqr.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-fyb9vc
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-fyb9vc/dea:information-asset-process-deliverable-ao-conceive-fyb9vc.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-28bbvx
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-28bbvx/dea:information-asset-process-deliverable-ao-conceive-intake-28bbvx.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-74qbkn
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-74qbkn/dea:information-asset-process-deliverable-ao-conceive-intake-74qbkn.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-7cqf6y
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-7cqf6y/dea:information-asset-process-deliverable-ao-conceive-intake-7cqf6y.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-7mwjy4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-7mwjy4/dea:information-asset-process-deliverable-ao-conceive-intake-7mwjy4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-82prfy
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-82prfy/dea:information-asset-process-deliverable-ao-conceive-intake-82prfy.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-cp6j8p
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-cp6j8p/dea:information-asset-process-deliverable-ao-conceive-intake-cp6j8p.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-fbn9db
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-fbn9db/dea:information-asset-process-deliverable-ao-conceive-intake-fbn9db.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-hb8x2r
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-hb8x2r/dea:information-asset-process-deliverable-ao-conceive-intake-hb8x2r.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-m6n7dw
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-m6n7dw/dea:information-asset-process-deliverable-ao-conceive-intake-m6n7dw.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-n9sbp4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-n9sbp4/dea:information-asset-process-deliverable-ao-conceive-intake-n9sbp4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-nkc5qc
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-nkc5qc/dea:information-asset-process-deliverable-ao-conceive-intake-nkc5qc.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-r7mpxu
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-r7mpxu/dea:information-asset-process-deliverable-ao-conceive-intake-r7mpxu.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-w93vm2
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-w93vm2/dea:information-asset-process-deliverable-ao-conceive-intake-w93vm2.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-wkpzyw
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-wkpzyw/dea:information-asset-process-deliverable-ao-conceive-intake-wkpzyw.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-x7fvq7
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-x7fvq7/dea:information-asset-process-deliverable-ao-conceive-intake-x7fvq7.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-intake-xcxfzr
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-xcxfzr/dea:information-asset-process-deliverable-ao-conceive-intake-xcxfzr.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-m77sb9
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-m77sb9/dea:information-asset-process-deliverable-ao-conceive-m77sb9.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-njcgbs
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-njcgbs/dea:information-asset-process-deliverable-ao-conceive-njcgbs.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-pnrhem
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-pnrhem/dea:information-asset-process-deliverable-ao-conceive-pnrhem.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-rcyn7u
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-rcyn7u/dea:information-asset-process-deliverable-ao-conceive-rcyn7u.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-27fbra
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-27fbra/dea:information-asset-process-deliverable-ao-conceive-record-27fbra.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-35mq4u
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-35mq4u/dea:information-asset-process-deliverable-ao-conceive-record-35mq4u.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-4npvpq
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-4npvpq/dea:information-asset-process-deliverable-ao-conceive-record-4npvpq.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-5v86ga
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-5v86ga/dea:information-asset-process-deliverable-ao-conceive-record-5v86ga.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-64h33j
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-64h33j/dea:information-asset-process-deliverable-ao-conceive-record-64h33j.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-6v6fz2
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-6v6fz2/dea:information-asset-process-deliverable-ao-conceive-record-6v6fz2.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-6wa6x6
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-6wa6x6/dea:information-asset-process-deliverable-ao-conceive-record-6wa6x6.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-93y2fw
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-93y2fw/dea:information-asset-process-deliverable-ao-conceive-record-93y2fw.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-b5duf6
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-b5duf6/dea:information-asset-process-deliverable-ao-conceive-record-b5duf6.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-cp6w7c
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-cp6w7c/dea:information-asset-process-deliverable-ao-conceive-record-cp6w7c.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-g2vktj
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-g2vktj/dea:information-asset-process-deliverable-ao-conceive-record-g2vktj.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-gx3wmy
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-gx3wmy/dea:information-asset-process-deliverable-ao-conceive-record-gx3wmy.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-pmbcux
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-pmbcux/dea:information-asset-process-deliverable-ao-conceive-record-pmbcux.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-qcrv2x
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-qcrv2x/dea:information-asset-process-deliverable-ao-conceive-record-qcrv2x.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-v8ba6s
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-v8ba6s/dea:information-asset-process-deliverable-ao-conceive-record-v8ba6s.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-record-xemrvs
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-xemrvs/dea:information-asset-process-deliverable-ao-conceive-record-xemrvs.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-ruxjvh
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-ruxjvh/dea:information-asset-process-deliverable-ao-conceive-ruxjvh.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-6cbb24
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-6cbb24/dea:information-asset-process-deliverable-ao-conceive-transform-6cbb24.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-74yerj
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-74yerj/dea:information-asset-process-deliverable-ao-conceive-transform-74yerj.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-ak27hu
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-ak27hu/dea:information-asset-process-deliverable-ao-conceive-transform-ak27hu.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-awmvkw
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-awmvkw/dea:information-asset-process-deliverable-ao-conceive-transform-awmvkw.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-cuzg3j
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-cuzg3j/dea:information-asset-process-deliverable-ao-conceive-transform-cuzg3j.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-j6caqr
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-j6caqr/dea:information-asset-process-deliverable-ao-conceive-transform-j6caqr.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-k599zn
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-k599zn/dea:information-asset-process-deliverable-ao-conceive-transform-k599zn.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-maeaxa
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-maeaxa/dea:information-asset-process-deliverable-ao-conceive-transform-maeaxa.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-mh7pmj
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-mh7pmj/dea:information-asset-process-deliverable-ao-conceive-transform-mh7pmj.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-pp9z4f
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-pp9z4f/dea:information-asset-process-deliverable-ao-conceive-transform-pp9z4f.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-pvk8v9
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-pvk8v9/dea:information-asset-process-deliverable-ao-conceive-transform-pvk8v9.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-r7j36u
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-r7j36u/dea:information-asset-process-deliverable-ao-conceive-transform-r7j36u.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-tar56c
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-tar56c/dea:information-asset-process-deliverable-ao-conceive-transform-tar56c.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-u8de85
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-u8de85/dea:information-asset-process-deliverable-ao-conceive-transform-u8de85.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-vfnn2q
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-vfnn2q/dea:information-asset-process-deliverable-ao-conceive-transform-vfnn2q.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-transform-webqte
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-webqte/dea:information-asset-process-deliverable-ao-conceive-transform-webqte.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-v7g5se
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-v7g5se/dea:information-asset-process-deliverable-ao-conceive-v7g5se.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-2b42z3
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-2b42z3/dea:information-asset-process-deliverable-ao-conceive-verify-2b42z3.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-3xm4az
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-3xm4az/dea:information-asset-process-deliverable-ao-conceive-verify-3xm4az.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-a8sbgj
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-a8sbgj/dea:information-asset-process-deliverable-ao-conceive-verify-a8sbgj.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-ffu4cz
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-ffu4cz/dea:information-asset-process-deliverable-ao-conceive-verify-ffu4cz.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-hrrppt
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-hrrppt/dea:information-asset-process-deliverable-ao-conceive-verify-hrrppt.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-hxbqbz
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-hxbqbz/dea:information-asset-process-deliverable-ao-conceive-verify-hxbqbz.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-jd8auf
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-jd8auf/dea:information-asset-process-deliverable-ao-conceive-verify-jd8auf.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-n5bgj6
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-n5bgj6/dea:information-asset-process-deliverable-ao-conceive-verify-n5bgj6.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-penbvv
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-penbvv/dea:information-asset-process-deliverable-ao-conceive-verify-penbvv.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-skgr5k
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-skgr5k/dea:information-asset-process-deliverable-ao-conceive-verify-skgr5k.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-ut8www
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-ut8www/dea:information-asset-process-deliverable-ao-conceive-verify-ut8www.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-uut74e
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-uut74e/dea:information-asset-process-deliverable-ao-conceive-verify-uut74e.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-w6zgtk
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-w6zgtk/dea:information-asset-process-deliverable-ao-conceive-verify-w6zgtk.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-x4jqga
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-x4jqga/dea:information-asset-process-deliverable-ao-conceive-verify-x4jqga.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-y9xpgd
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-y9xpgd/dea:information-asset-process-deliverable-ao-conceive-verify-y9xpgd.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-verify-ycxcap
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-ycxcap/dea:information-asset-process-deliverable-ao-conceive-verify-ycxcap.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-vnkqzf
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-vnkqzf/dea:information-asset-process-deliverable-ao-conceive-vnkqzf.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-wtq4cr
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-wtq4cr/dea:information-asset-process-deliverable-ao-conceive-wtq4cr.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-ycwkts
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-ycwkts/dea:information-asset-process-deliverable-ao-conceive-ycwkts.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-conceive-z6m6p5
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-z6m6p5/dea:information-asset-process-deliverable-ao-conceive-z6m6p5.yaml
     research_count: 0
     retired_count: 0
     state: canonical
@@ -4564,6 +5686,312 @@ catalog:
   - entity_id: dea:information-asset-process-deliverable-ao-build-yjbucg
     files: []
     path: entities/v1-alpha/process/ao-build/dea:information-asset-process-deliverable-ao-build-yjbucg/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-36aux4
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-36aux4/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-476rpj
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-476rpj/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-4tgrxr
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-4tgrxr/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-5fytar
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-5fytar/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-73s2vm
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-73s2vm/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-9mvxt3
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-9mvxt3/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-9p2cup
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-9p2cup/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-bwjhgd
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-bwjhgd/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-4qbj4s
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-4qbj4s/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-d3yud2
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-d3yud2/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-fphn67
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-fphn67/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-jcbwtd
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-jcbwtd/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-kuwh5f
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-kuwh5f/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-mk5eh3
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-mk5eh3/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-mqn6wa
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-mqn6wa/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-n3yt6g
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-n3yt6g/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-nyzkbc
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-nyzkbc/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-qswgna
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-qswgna/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-rdnemf
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-rdnemf/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-umqt6v
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-umqt6v/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-uwmbev
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-uwmbev/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-x6w5je
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-x6w5je/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-xbvh32
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-xbvh32/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-confirm-zzeaqr
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-confirm-zzeaqr/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-cqkwrm
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-cqkwrm/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-e3u8s2
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-e3u8s2/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-fmxtqr
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-fmxtqr/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-fyb9vc
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-fyb9vc/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-28bbvx
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-28bbvx/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-74qbkn
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-74qbkn/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-7cqf6y
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-7cqf6y/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-7mwjy4
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-7mwjy4/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-82prfy
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-82prfy/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-cp6j8p
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-cp6j8p/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-fbn9db
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-fbn9db/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-hb8x2r
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-hb8x2r/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-m6n7dw
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-m6n7dw/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-n9sbp4
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-n9sbp4/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-nkc5qc
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-nkc5qc/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-r7mpxu
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-r7mpxu/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-w93vm2
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-w93vm2/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-wkpzyw
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-wkpzyw/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-x7fvq7
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-x7fvq7/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-intake-xcxfzr
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-intake-xcxfzr/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-m77sb9
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-m77sb9/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-njcgbs
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-njcgbs/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-pnrhem
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-pnrhem/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-rcyn7u
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-rcyn7u/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-27fbra
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-27fbra/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-35mq4u
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-35mq4u/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-4npvpq
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-4npvpq/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-5v86ga
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-5v86ga/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-64h33j
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-64h33j/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-6v6fz2
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-6v6fz2/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-6wa6x6
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-6wa6x6/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-93y2fw
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-93y2fw/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-b5duf6
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-b5duf6/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-cp6w7c
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-cp6w7c/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-g2vktj
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-g2vktj/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-gx3wmy
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-gx3wmy/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-pmbcux
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-pmbcux/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-qcrv2x
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-qcrv2x/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-v8ba6s
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-v8ba6s/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-record-xemrvs
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-record-xemrvs/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-ruxjvh
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-ruxjvh/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-6cbb24
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-6cbb24/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-74yerj
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-74yerj/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-ak27hu
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-ak27hu/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-awmvkw
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-awmvkw/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-cuzg3j
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-cuzg3j/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-j6caqr
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-j6caqr/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-k599zn
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-k599zn/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-maeaxa
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-maeaxa/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-mh7pmj
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-mh7pmj/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-pp9z4f
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-pp9z4f/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-pvk8v9
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-pvk8v9/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-r7j36u
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-r7j36u/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-tar56c
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-tar56c/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-u8de85
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-u8de85/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-vfnn2q
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-vfnn2q/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-transform-webqte
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-transform-webqte/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-v7g5se
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-v7g5se/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-2b42z3
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-2b42z3/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-3xm4az
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-3xm4az/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-a8sbgj
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-a8sbgj/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-ffu4cz
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-ffu4cz/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-hrrppt
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-hrrppt/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-hxbqbz
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-hxbqbz/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-jd8auf
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-jd8auf/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-n5bgj6
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-n5bgj6/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-penbvv
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-penbvv/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-skgr5k
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-skgr5k/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-ut8www
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-ut8www/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-uut74e
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-uut74e/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-w6zgtk
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-w6zgtk/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-x4jqga
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-x4jqga/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-y9xpgd
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-y9xpgd/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-verify-ycxcap
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-verify-ycxcap/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-vnkqzf
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-vnkqzf/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-wtq4cr
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-wtq4cr/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-ycwkts
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-ycwkts/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-conceive-z6m6p5
+    files: []
+    path: entities/v1-alpha/process/ao-conceive/dea:information-asset-process-deliverable-ao-conceive-z6m6p5/research/
   - entity_id: dea:information-asset-process-deliverable-pr-conceive-3tgws4
     files: []
     path: entities/v1-alpha/process/pr-conceive/dea:information-asset-process-deliverable-pr-conceive-3tgws4/research/
