@@ -14,6 +14,7 @@ This index tracks every change request that lands on this repository. Landed CRs
 | [CR-IA-CAT-08](CR-IA-CAT-08-abe-recheck.md) | ABE recheck of REVIEW/DEFER entries (2 forecasts admitted) | Landed (this PR) | 64 rechecked: 2 qualify / 13 still defer / 49 reject. Catalogue 56 -> 58 canonical. |
 | [CR-IA-CAT-09](CR-IA-CAT-09-discovery-intake.md) | Discovery intake (5,971-candidate queue in contributions/discovery/) | Landed (this PR) | Full coverage: 3,724 processes, 43 capabilities, 49 ECF cells, 2,000 data/stream/metric candidates. No records admitted. |
 | [CR-IA-CAT-10](CR-IA-CAT-10-admission-initiation.md) | Admission initiation: triage of the CR-IA-CAT-09 discovery queue (5,971 qualify / 0 reject; no admissions) | Proposed (this PR) | Machine re-validation + proposed maps-to bindings committed as `contributions/discovery/admission-triage-2026-12-04.md`; CATALOG.yaml unchanged (58 canonical). Tranche landing CRs follow. |
+| [CR-IA-CAT-11](CR-IA-CAT-11-sharded-entities-layout.md) | Sharded entities layout (`entities/v1-alpha/<shard>/<id>/`, metrics CR-MET-024 convention) | Proposed (this PR) | 58 records moved into first-char shards; regenerator shard-aware; CATALOG.yaml paths regenerated; stays under GitHub's 999-entry-per-folder rendering limit at full queue scale. |
 | CR-IA-CAT-05 | Cross-catalogue coordination | Planned | Information-classes crosswalk inbox entries citing CR-IA-CAT-04; capabilities U-2 unblock note. |
 
 ## Numbering
