@@ -1,0 +1,72 @@
+id: dea:information-asset-process-deliverable-ao-design-record-sfgczh
+type: InformationAsset
+name: Define Fitness-And-Propriety Assessment Regime Audit Record — process deliverable
+description: 'The process deliverable produced by processes:task-ao-design-record-sfgczh (processes:task-ao-design-record-sfgczh
+  (entities/v1-alpha/ao-design/Organization-and-Role-Design/Design-Regulated-Role-Architecture/Define-Fitness-And-Propriety-Assessment-Regime/Define-Fitness-And-Propriety-Assessment-Regime-Audit-Record/processes-task-ao-design-record-sfgczh.yaml)):
+  a report giving context and form to the process''s output for its consuming purpose, admitted from the CR-IA-CAT-09 discovery
+  queue.'
+version: 1.0.0
+lifecycle_status: active
+consumption_form: report
+tags:
+- process-deliverable
+- cr-ia-cat-25
+- tranche-11
+evidence:
+  sources:
+  - kind: repository-path
+    reference: technehub-labs/dea-catalog-business-processes:entities/v1-alpha/ao-design/Organization-and-Role-Design/Design-Regulated-Role-Architecture/Define-Fitness-And-Propriety-Assessment-Regime/Define-Fitness-And-Propriety-Assessment-Regime-Audit-Record/processes-task-ao-design-record-sfgczh.yaml
+  rationale: Producing source is the declaring process record processes:task-ao-design-record-sfgczh in technehub-labs/dea-catalog-business-processes
+    (processes:task-ao-design-record-sfgczh (entities/v1-alpha/ao-design/Organization-and-Role-Design/Design-Regulated-Role-Architecture/Define-Fitness-And-Propriety-Assessment-Regime/Define-Fitness-And-Propriety-Assessment-Regime-Audit-Record/processes-task-ao-design-record-sfgczh.yaml));
+    corroborated against the CR-IA-CAT-09 discovery queue entry.
+provenance:
+  ladder_passage:
+  - stage: candidate
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: corroborated
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: reviewed
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: canonical
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+governance:
+  functional_owner: Emmanuel A. Otchere
+  steward: Emmanuel A. Otchere
+  approval_status: approved
+  review_date: '2026-12-04'
+  source_and_evidence: CR-IA-CAT-25 tranche-11 (process-deliverable, ao-design); CR-IA-CAT-09 queue entry cited under evidence.
+relationships:
+- id: dea:relationship-process-deliverable-ao-design-record-sfgczh-produced-by
+  source_id: processes:task-ao-design-record-sfgczh
+  target_id: dea:information-asset-process-deliverable-ao-design-record-sfgczh
+  relationship_type: produces
+  direction: source-to-target
+  rationale: Produced by the declaring process record processes:task-ao-design-record-sfgczh.
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+- id: dea:relationship-process-deliverable-ao-design-record-sfgczh-classification
+  source_id: dea:information-asset-process-deliverable-ao-design-record-sfgczh
+  target_id: dea:information-class-internal
+  relationship_type: maps-to
+  direction: source-to-target
+  mapping:
+    kind: related
+  rationale: Classification binding per CR-IA-CAT-07 gating rule; recorded as kind related pending a metamodel classification
+    mapping kind (CR-IA-CAT-02 §2).
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+metadata:
+  created_at: '2026-12-04'
+  created_by: Emmanuel A. Otchere
+  status: active
+  updated_at: '2026-12-04'
