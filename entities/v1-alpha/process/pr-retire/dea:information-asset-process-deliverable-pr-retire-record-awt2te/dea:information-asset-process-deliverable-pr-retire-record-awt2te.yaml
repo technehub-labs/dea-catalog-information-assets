@@ -1,0 +1,72 @@
+id: dea:information-asset-process-deliverable-pr-retire-record-awt2te
+type: InformationAsset
+name: Execute Evidenced Closure Audit Record — process deliverable
+description: 'The process deliverable produced by processes:task-pr-retire-record-awt2te (processes:task-pr-retire-record-awt2te
+  (entities/v1-alpha/pr-retire/Relationship-Termination/Close-Enterprise-Relationship/Execute-Evidenced-Closure/Execute-Evidenced-Closure-Audit-Record/processes-task-pr-retire-record-awt2te.yaml)):
+  a report giving context and form to the process''s output for its consuming purpose, admitted from the CR-IA-CAT-09 discovery
+  queue.'
+version: 1.0.0
+lifecycle_status: active
+consumption_form: report
+tags:
+- process-deliverable
+- cr-ia-cat-16
+- tranche-2
+evidence:
+  sources:
+  - kind: repository-path
+    reference: technehub-labs/dea-catalog-business-processes:entities/v1-alpha/pr-retire/Relationship-Termination/Close-Enterprise-Relationship/Execute-Evidenced-Closure/Execute-Evidenced-Closure-Audit-Record/processes-task-pr-retire-record-awt2te.yaml
+  rationale: Producing source is the declaring process record processes:task-pr-retire-record-awt2te in technehub-labs/dea-catalog-business-processes
+    (processes:task-pr-retire-record-awt2te (entities/v1-alpha/pr-retire/Relationship-Termination/Close-Enterprise-Relationship/Execute-Evidenced-Closure/Execute-Evidenced-Closure-Audit-Record/processes-task-pr-retire-record-awt2te.yaml));
+    corroborated against the CR-IA-CAT-09 discovery queue entry.
+provenance:
+  ladder_passage:
+  - stage: candidate
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: corroborated
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: reviewed
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: canonical
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+governance:
+  functional_owner: Emmanuel A. Otchere
+  steward: Emmanuel A. Otchere
+  approval_status: approved
+  review_date: '2026-12-04'
+  source_and_evidence: CR-IA-CAT-16 tranche 2 (process-deliverable, pr-retire); CR-IA-CAT-09 queue entry cited under evidence.
+relationships:
+- id: dea:relationship-process-deliverable-pr-retire-record-awt2te-produced-by
+  source_id: processes:task-pr-retire-record-awt2te
+  target_id: dea:information-asset-process-deliverable-pr-retire-record-awt2te
+  relationship_type: produces
+  direction: source-to-target
+  rationale: Produced by the declaring process record processes:task-pr-retire-record-awt2te.
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+- id: dea:relationship-process-deliverable-pr-retire-record-awt2te-classification
+  source_id: dea:information-asset-process-deliverable-pr-retire-record-awt2te
+  target_id: dea:information-class-internal
+  relationship_type: maps-to
+  direction: source-to-target
+  mapping:
+    kind: related
+  rationale: 'Classification binding: party/customer/relationship-derived -> pii per CR-IA-CAT-07 gating rule; recorded as
+    kind related pending a metamodel classification mapping kind (CR-IA-CAT-02 §2).'
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+metadata:
+  created_at: '2026-12-04'
+  created_by: Emmanuel A. Otchere
+  status: active
+  updated_at: '2026-12-04'
