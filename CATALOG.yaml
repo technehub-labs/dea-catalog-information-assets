@@ -2,9 +2,9 @@ catalog:
   abbreviation: IA
   counts:
     candidates: 0
-    canonical: 728
-    entities: 728
-    open_change_requests: 15
+    canonical: 880
+    entities: 880
+    open_change_requests: 16
     research_files: 0
     retired: 0
   cross_cutting:
@@ -5576,6 +5576,1678 @@ catalog:
     version: 1.0.0
   - candidate_count: 0
     canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-35gmps
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-35gmps/dea:information-asset-process-deliverable-ao-operate-35gmps.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-38qyc6
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-38qyc6/dea:information-asset-process-deliverable-ao-operate-38qyc6.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-5myx8s
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-5myx8s/dea:information-asset-process-deliverable-ao-operate-5myx8s.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-6r6m2g
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-6r6m2g/dea:information-asset-process-deliverable-ao-operate-6r6m2g.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-7k8xwy
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-7k8xwy/dea:information-asset-process-deliverable-ao-operate-7k8xwy.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-87q5mk
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-87q5mk/dea:information-asset-process-deliverable-ao-operate-87q5mk.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-8mxujq
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-8mxujq/dea:information-asset-process-deliverable-ao-operate-8mxujq.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-8pqgha
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-8pqgha/dea:information-asset-process-deliverable-ao-operate-8pqgha.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-8sc5gr
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-8sc5gr/dea:information-asset-process-deliverable-ao-operate-8sc5gr.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-b5v2k9
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-b5v2k9/dea:information-asset-process-deliverable-ao-operate-b5v2k9.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-b6fecc
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-b6fecc/dea:information-asset-process-deliverable-ao-operate-b6fecc.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-ba8scr
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-ba8scr/dea:information-asset-process-deliverable-ao-operate-ba8scr.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-bd7mef
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-bd7mef/dea:information-asset-process-deliverable-ao-operate-bd7mef.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-c7xad6
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-c7xad6/dea:information-asset-process-deliverable-ao-operate-c7xad6.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-3hp8aa
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-3hp8aa/dea:information-asset-process-deliverable-ao-operate-confirm-3hp8aa.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-6xxcm4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-6xxcm4/dea:information-asset-process-deliverable-ao-operate-confirm-6xxcm4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-bdxg44
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-bdxg44/dea:information-asset-process-deliverable-ao-operate-confirm-bdxg44.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-bqv3n4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-bqv3n4/dea:information-asset-process-deliverable-ao-operate-confirm-bqv3n4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-cn5phw
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-cn5phw/dea:information-asset-process-deliverable-ao-operate-confirm-cn5phw.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-dfkunc
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-dfkunc/dea:information-asset-process-deliverable-ao-operate-confirm-dfkunc.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-ehxxzg
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-ehxxzg/dea:information-asset-process-deliverable-ao-operate-confirm-ehxxzg.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-ftqhus
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-ftqhus/dea:information-asset-process-deliverable-ao-operate-confirm-ftqhus.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-fxyapg
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-fxyapg/dea:information-asset-process-deliverable-ao-operate-confirm-fxyapg.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-grsjvp
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-grsjvp/dea:information-asset-process-deliverable-ao-operate-confirm-grsjvp.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-gucseg
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-gucseg/dea:information-asset-process-deliverable-ao-operate-confirm-gucseg.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-htefwz
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-htefwz/dea:information-asset-process-deliverable-ao-operate-confirm-htefwz.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-kbjya3
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-kbjya3/dea:information-asset-process-deliverable-ao-operate-confirm-kbjya3.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-kfab3w
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-kfab3w/dea:information-asset-process-deliverable-ao-operate-confirm-kfab3w.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-n33erb
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-n33erb/dea:information-asset-process-deliverable-ao-operate-confirm-n33erb.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-ntrsur
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-ntrsur/dea:information-asset-process-deliverable-ao-operate-confirm-ntrsur.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-qe5ck5
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-qe5ck5/dea:information-asset-process-deliverable-ao-operate-confirm-qe5ck5.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-quh3w4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-quh3w4/dea:information-asset-process-deliverable-ao-operate-confirm-quh3w4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-r9r893
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-r9r893/dea:information-asset-process-deliverable-ao-operate-confirm-r9r893.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-rbat9e
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-rbat9e/dea:information-asset-process-deliverable-ao-operate-confirm-rbat9e.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-rtcv3p
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-rtcv3p/dea:information-asset-process-deliverable-ao-operate-confirm-rtcv3p.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-sgez8y
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-sgez8y/dea:information-asset-process-deliverable-ao-operate-confirm-sgez8y.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-vk643b
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-vk643b/dea:information-asset-process-deliverable-ao-operate-confirm-vk643b.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-confirm-w5e9nz
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-w5e9nz/dea:information-asset-process-deliverable-ao-operate-confirm-w5e9nz.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-dg9q4h
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-dg9q4h/dea:information-asset-process-deliverable-ao-operate-dg9q4h.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-duu9yw
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-duu9yw/dea:information-asset-process-deliverable-ao-operate-duu9yw.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-f669fn
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-f669fn/dea:information-asset-process-deliverable-ao-operate-f669fn.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-g4wp63
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-g4wp63/dea:information-asset-process-deliverable-ao-operate-g4wp63.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-gxarb3
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-gxarb3/dea:information-asset-process-deliverable-ao-operate-gxarb3.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-h6hmqm
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-h6hmqm/dea:information-asset-process-deliverable-ao-operate-h6hmqm.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-2aexr6
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-2aexr6/dea:information-asset-process-deliverable-ao-operate-intake-2aexr6.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-3ns82g
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-3ns82g/dea:information-asset-process-deliverable-ao-operate-intake-3ns82g.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-a2jecs
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-a2jecs/dea:information-asset-process-deliverable-ao-operate-intake-a2jecs.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-a3r98v
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-a3r98v/dea:information-asset-process-deliverable-ao-operate-intake-a3r98v.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-ah5hgv
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-ah5hgv/dea:information-asset-process-deliverable-ao-operate-intake-ah5hgv.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-dxpemv
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-dxpemv/dea:information-asset-process-deliverable-ao-operate-intake-dxpemv.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-f7sgdj
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-f7sgdj/dea:information-asset-process-deliverable-ao-operate-intake-f7sgdj.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-fck5h3
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-fck5h3/dea:information-asset-process-deliverable-ao-operate-intake-fck5h3.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-g97rcn
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-g97rcn/dea:information-asset-process-deliverable-ao-operate-intake-g97rcn.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-hsv8h8
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-hsv8h8/dea:information-asset-process-deliverable-ao-operate-intake-hsv8h8.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-kkf6y8
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-kkf6y8/dea:information-asset-process-deliverable-ao-operate-intake-kkf6y8.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-mgzvd4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-mgzvd4/dea:information-asset-process-deliverable-ao-operate-intake-mgzvd4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-mkzye4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-mkzye4/dea:information-asset-process-deliverable-ao-operate-intake-mkzye4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-pcy54f
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-pcy54f/dea:information-asset-process-deliverable-ao-operate-intake-pcy54f.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-pp2rcr
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-pp2rcr/dea:information-asset-process-deliverable-ao-operate-intake-pp2rcr.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-prsqz4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-prsqz4/dea:information-asset-process-deliverable-ao-operate-intake-prsqz4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-qrfmjv
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-qrfmjv/dea:information-asset-process-deliverable-ao-operate-intake-qrfmjv.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-u5snh7
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-u5snh7/dea:information-asset-process-deliverable-ao-operate-intake-u5snh7.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-uanxfs
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-uanxfs/dea:information-asset-process-deliverable-ao-operate-intake-uanxfs.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-uf44dj
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-uf44dj/dea:information-asset-process-deliverable-ao-operate-intake-uf44dj.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-v8auju
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-v8auju/dea:information-asset-process-deliverable-ao-operate-intake-v8auju.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-wyecqc
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-wyecqc/dea:information-asset-process-deliverable-ao-operate-intake-wyecqc.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-z9at57
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-z9at57/dea:information-asset-process-deliverable-ao-operate-intake-z9at57.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-intake-zc5mxm
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-zc5mxm/dea:information-asset-process-deliverable-ao-operate-intake-zc5mxm.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-j8k5p7
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-j8k5p7/dea:information-asset-process-deliverable-ao-operate-j8k5p7.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-k5uvhg
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-k5uvhg/dea:information-asset-process-deliverable-ao-operate-k5uvhg.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-kyup4x
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-kyup4x/dea:information-asset-process-deliverable-ao-operate-kyup4x.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-pxxmge
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-pxxmge/dea:information-asset-process-deliverable-ao-operate-pxxmge.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-2s4xe9
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-2s4xe9/dea:information-asset-process-deliverable-ao-operate-record-2s4xe9.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-37xp45
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-37xp45/dea:information-asset-process-deliverable-ao-operate-record-37xp45.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-38e2pr
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-38e2pr/dea:information-asset-process-deliverable-ao-operate-record-38e2pr.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-4x8k94
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-4x8k94/dea:information-asset-process-deliverable-ao-operate-record-4x8k94.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-6gyw9t
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-6gyw9t/dea:information-asset-process-deliverable-ao-operate-record-6gyw9t.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-6um63p
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-6um63p/dea:information-asset-process-deliverable-ao-operate-record-6um63p.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-ayrww7
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-ayrww7/dea:information-asset-process-deliverable-ao-operate-record-ayrww7.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-c5nymu
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-c5nymu/dea:information-asset-process-deliverable-ao-operate-record-c5nymu.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-c7wyh4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-c7wyh4/dea:information-asset-process-deliverable-ao-operate-record-c7wyh4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-d5xcgd
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-d5xcgd/dea:information-asset-process-deliverable-ao-operate-record-d5xcgd.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-dgbssv
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-dgbssv/dea:information-asset-process-deliverable-ao-operate-record-dgbssv.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-evnqw5
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-evnqw5/dea:information-asset-process-deliverable-ao-operate-record-evnqw5.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-g5my4m
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-g5my4m/dea:information-asset-process-deliverable-ao-operate-record-g5my4m.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-h98p3m
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-h98p3m/dea:information-asset-process-deliverable-ao-operate-record-h98p3m.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-jf6bk7
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-jf6bk7/dea:information-asset-process-deliverable-ao-operate-record-jf6bk7.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-k2g7bk
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-k2g7bk/dea:information-asset-process-deliverable-ao-operate-record-k2g7bk.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-pwpu3k
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-pwpu3k/dea:information-asset-process-deliverable-ao-operate-record-pwpu3k.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-qwkdsz
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-qwkdsz/dea:information-asset-process-deliverable-ao-operate-record-qwkdsz.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-qx6usf
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-qx6usf/dea:information-asset-process-deliverable-ao-operate-record-qx6usf.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-r84chv
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-r84chv/dea:information-asset-process-deliverable-ao-operate-record-r84chv.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-tc6zwy
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-tc6zwy/dea:information-asset-process-deliverable-ao-operate-record-tc6zwy.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-tubnmp
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-tubnmp/dea:information-asset-process-deliverable-ao-operate-record-tubnmp.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-wekzgs
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-wekzgs/dea:information-asset-process-deliverable-ao-operate-record-wekzgs.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-record-wzy6we
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-wzy6we/dea:information-asset-process-deliverable-ao-operate-record-wzy6we.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-skjmyf
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-skjmyf/dea:information-asset-process-deliverable-ao-operate-skjmyf.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-24bsd8
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-24bsd8/dea:information-asset-process-deliverable-ao-operate-transform-24bsd8.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-4ayy2t
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-4ayy2t/dea:information-asset-process-deliverable-ao-operate-transform-4ayy2t.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-4nfah8
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-4nfah8/dea:information-asset-process-deliverable-ao-operate-transform-4nfah8.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-8yvfbt
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-8yvfbt/dea:information-asset-process-deliverable-ao-operate-transform-8yvfbt.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-ca9894
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-ca9894/dea:information-asset-process-deliverable-ao-operate-transform-ca9894.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-cdmc58
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-cdmc58/dea:information-asset-process-deliverable-ao-operate-transform-cdmc58.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-devvng
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-devvng/dea:information-asset-process-deliverable-ao-operate-transform-devvng.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-ex9jwn
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-ex9jwn/dea:information-asset-process-deliverable-ao-operate-transform-ex9jwn.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-frr4de
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-frr4de/dea:information-asset-process-deliverable-ao-operate-transform-frr4de.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-fw9kzg
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-fw9kzg/dea:information-asset-process-deliverable-ao-operate-transform-fw9kzg.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-g37952
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-g37952/dea:information-asset-process-deliverable-ao-operate-transform-g37952.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-gf4hs9
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-gf4hs9/dea:information-asset-process-deliverable-ao-operate-transform-gf4hs9.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-gzs2p5
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-gzs2p5/dea:information-asset-process-deliverable-ao-operate-transform-gzs2p5.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-nf9nrc
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-nf9nrc/dea:information-asset-process-deliverable-ao-operate-transform-nf9nrc.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-ptp9kn
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-ptp9kn/dea:information-asset-process-deliverable-ao-operate-transform-ptp9kn.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-q5dk3v
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-q5dk3v/dea:information-asset-process-deliverable-ao-operate-transform-q5dk3v.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-q9ajex
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-q9ajex/dea:information-asset-process-deliverable-ao-operate-transform-q9ajex.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-r3apff
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-r3apff/dea:information-asset-process-deliverable-ao-operate-transform-r3apff.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-rrhxq2
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-rrhxq2/dea:information-asset-process-deliverable-ao-operate-transform-rrhxq2.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-vp55tz
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-vp55tz/dea:information-asset-process-deliverable-ao-operate-transform-vp55tz.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-vpp8my
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-vpp8my/dea:information-asset-process-deliverable-ao-operate-transform-vpp8my.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-vwunqx
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-vwunqx/dea:information-asset-process-deliverable-ao-operate-transform-vwunqx.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-yexqsh
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-yexqsh/dea:information-asset-process-deliverable-ao-operate-transform-yexqsh.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-transform-yvse3j
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-yvse3j/dea:information-asset-process-deliverable-ao-operate-transform-yvse3j.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-v356a4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-v356a4/dea:information-asset-process-deliverable-ao-operate-v356a4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-3ynv3g
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-3ynv3g/dea:information-asset-process-deliverable-ao-operate-verify-3ynv3g.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-4c2ckz
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-4c2ckz/dea:information-asset-process-deliverable-ao-operate-verify-4c2ckz.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-4uvtzn
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-4uvtzn/dea:information-asset-process-deliverable-ao-operate-verify-4uvtzn.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-69265b
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-69265b/dea:information-asset-process-deliverable-ao-operate-verify-69265b.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-764wea
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-764wea/dea:information-asset-process-deliverable-ao-operate-verify-764wea.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-7zbf5u
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-7zbf5u/dea:information-asset-process-deliverable-ao-operate-verify-7zbf5u.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-92fttz
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-92fttz/dea:information-asset-process-deliverable-ao-operate-verify-92fttz.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-9e7ebu
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-9e7ebu/dea:information-asset-process-deliverable-ao-operate-verify-9e7ebu.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-bpqpx5
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-bpqpx5/dea:information-asset-process-deliverable-ao-operate-verify-bpqpx5.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-bwhbpq
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-bwhbpq/dea:information-asset-process-deliverable-ao-operate-verify-bwhbpq.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-byrz9j
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-byrz9j/dea:information-asset-process-deliverable-ao-operate-verify-byrz9j.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-cye5em
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-cye5em/dea:information-asset-process-deliverable-ao-operate-verify-cye5em.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-fbqpjt
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-fbqpjt/dea:information-asset-process-deliverable-ao-operate-verify-fbqpjt.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-hd5dbn
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-hd5dbn/dea:information-asset-process-deliverable-ao-operate-verify-hd5dbn.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-j7c39q
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-j7c39q/dea:information-asset-process-deliverable-ao-operate-verify-j7c39q.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-ja7pd3
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-ja7pd3/dea:information-asset-process-deliverable-ao-operate-verify-ja7pd3.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-jc7vg9
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-jc7vg9/dea:information-asset-process-deliverable-ao-operate-verify-jc7vg9.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-jvw62k
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-jvw62k/dea:information-asset-process-deliverable-ao-operate-verify-jvw62k.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-sygx8y
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-sygx8y/dea:information-asset-process-deliverable-ao-operate-verify-sygx8y.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-tdv92a
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-tdv92a/dea:information-asset-process-deliverable-ao-operate-verify-tdv92a.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-uwg6mj
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-uwg6mj/dea:information-asset-process-deliverable-ao-operate-verify-uwg6mj.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-whzdc9
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-whzdc9/dea:information-asset-process-deliverable-ao-operate-verify-whzdc9.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-xm7tvy
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-xm7tvy/dea:information-asset-process-deliverable-ao-operate-verify-xm7tvy.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-verify-yx6kge
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-yx6kge/dea:information-asset-process-deliverable-ao-operate-verify-yx6kge.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-vs4qaq
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-vs4qaq/dea:information-asset-process-deliverable-ao-operate-vs4qaq.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-xnd6yx
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-xnd6yx/dea:information-asset-process-deliverable-ao-operate-xnd6yx.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-yyqtzw
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-yyqtzw/dea:information-asset-process-deliverable-ao-operate-yyqtzw.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-yzn584
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-yzn584/dea:information-asset-process-deliverable-ao-operate-yzn584.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-z4n9m2
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-z4n9m2/dea:information-asset-process-deliverable-ao-operate-z4n9m2.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-ao-operate-zfevmp
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-zfevmp/dea:information-asset-process-deliverable-ao-operate-zfevmp.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:information-asset-process-deliverable-pr-conceive-3tgws4
     last_modified: '2026-12-04'
     lifecycle_status: active
@@ -9548,6 +11220,462 @@ catalog:
   - entity_id: dea:information-asset-process-deliverable-ao-improve-zzszrd
     files: []
     path: entities/v1-alpha/process/ao-improve/dea:information-asset-process-deliverable-ao-improve-zzszrd/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-35gmps
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-35gmps/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-38qyc6
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-38qyc6/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-5myx8s
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-5myx8s/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-6r6m2g
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-6r6m2g/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-7k8xwy
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-7k8xwy/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-87q5mk
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-87q5mk/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-8mxujq
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-8mxujq/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-8pqgha
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-8pqgha/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-8sc5gr
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-8sc5gr/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-b5v2k9
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-b5v2k9/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-b6fecc
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-b6fecc/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-ba8scr
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-ba8scr/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-bd7mef
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-bd7mef/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-c7xad6
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-c7xad6/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-3hp8aa
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-3hp8aa/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-6xxcm4
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-6xxcm4/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-bdxg44
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-bdxg44/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-bqv3n4
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-bqv3n4/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-cn5phw
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-cn5phw/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-dfkunc
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-dfkunc/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-ehxxzg
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-ehxxzg/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-ftqhus
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-ftqhus/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-fxyapg
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-fxyapg/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-grsjvp
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-grsjvp/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-gucseg
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-gucseg/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-htefwz
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-htefwz/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-kbjya3
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-kbjya3/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-kfab3w
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-kfab3w/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-n33erb
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-n33erb/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-ntrsur
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-ntrsur/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-qe5ck5
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-qe5ck5/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-quh3w4
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-quh3w4/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-r9r893
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-r9r893/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-rbat9e
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-rbat9e/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-rtcv3p
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-rtcv3p/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-sgez8y
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-sgez8y/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-vk643b
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-vk643b/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-confirm-w5e9nz
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-confirm-w5e9nz/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-dg9q4h
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-dg9q4h/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-duu9yw
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-duu9yw/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-f669fn
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-f669fn/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-g4wp63
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-g4wp63/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-gxarb3
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-gxarb3/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-h6hmqm
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-h6hmqm/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-2aexr6
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-2aexr6/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-3ns82g
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-3ns82g/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-a2jecs
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-a2jecs/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-a3r98v
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-a3r98v/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-ah5hgv
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-ah5hgv/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-dxpemv
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-dxpemv/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-f7sgdj
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-f7sgdj/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-fck5h3
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-fck5h3/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-g97rcn
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-g97rcn/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-hsv8h8
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-hsv8h8/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-kkf6y8
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-kkf6y8/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-mgzvd4
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-mgzvd4/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-mkzye4
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-mkzye4/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-pcy54f
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-pcy54f/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-pp2rcr
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-pp2rcr/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-prsqz4
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-prsqz4/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-qrfmjv
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-qrfmjv/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-u5snh7
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-u5snh7/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-uanxfs
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-uanxfs/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-uf44dj
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-uf44dj/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-v8auju
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-v8auju/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-wyecqc
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-wyecqc/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-z9at57
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-z9at57/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-intake-zc5mxm
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-intake-zc5mxm/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-j8k5p7
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-j8k5p7/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-k5uvhg
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-k5uvhg/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-kyup4x
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-kyup4x/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-pxxmge
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-pxxmge/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-2s4xe9
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-2s4xe9/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-37xp45
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-37xp45/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-38e2pr
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-38e2pr/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-4x8k94
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-4x8k94/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-6gyw9t
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-6gyw9t/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-6um63p
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-6um63p/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-ayrww7
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-ayrww7/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-c5nymu
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-c5nymu/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-c7wyh4
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-c7wyh4/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-d5xcgd
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-d5xcgd/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-dgbssv
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-dgbssv/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-evnqw5
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-evnqw5/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-g5my4m
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-g5my4m/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-h98p3m
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-h98p3m/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-jf6bk7
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-jf6bk7/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-k2g7bk
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-k2g7bk/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-pwpu3k
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-pwpu3k/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-qwkdsz
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-qwkdsz/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-qx6usf
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-qx6usf/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-r84chv
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-r84chv/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-tc6zwy
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-tc6zwy/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-tubnmp
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-tubnmp/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-wekzgs
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-wekzgs/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-record-wzy6we
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-record-wzy6we/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-skjmyf
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-skjmyf/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-24bsd8
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-24bsd8/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-4ayy2t
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-4ayy2t/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-4nfah8
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-4nfah8/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-8yvfbt
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-8yvfbt/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-ca9894
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-ca9894/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-cdmc58
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-cdmc58/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-devvng
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-devvng/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-ex9jwn
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-ex9jwn/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-frr4de
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-frr4de/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-fw9kzg
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-fw9kzg/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-g37952
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-g37952/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-gf4hs9
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-gf4hs9/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-gzs2p5
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-gzs2p5/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-nf9nrc
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-nf9nrc/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-ptp9kn
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-ptp9kn/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-q5dk3v
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-q5dk3v/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-q9ajex
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-q9ajex/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-r3apff
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-r3apff/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-rrhxq2
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-rrhxq2/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-vp55tz
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-vp55tz/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-vpp8my
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-vpp8my/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-vwunqx
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-vwunqx/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-yexqsh
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-yexqsh/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-transform-yvse3j
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-transform-yvse3j/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-v356a4
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-v356a4/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-3ynv3g
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-3ynv3g/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-4c2ckz
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-4c2ckz/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-4uvtzn
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-4uvtzn/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-69265b
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-69265b/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-764wea
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-764wea/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-7zbf5u
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-7zbf5u/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-92fttz
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-92fttz/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-9e7ebu
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-9e7ebu/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-bpqpx5
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-bpqpx5/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-bwhbpq
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-bwhbpq/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-byrz9j
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-byrz9j/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-cye5em
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-cye5em/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-fbqpjt
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-fbqpjt/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-hd5dbn
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-hd5dbn/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-j7c39q
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-j7c39q/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-ja7pd3
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-ja7pd3/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-jc7vg9
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-jc7vg9/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-jvw62k
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-jvw62k/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-sygx8y
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-sygx8y/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-tdv92a
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-tdv92a/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-uwg6mj
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-uwg6mj/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-whzdc9
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-whzdc9/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-xm7tvy
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-xm7tvy/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-verify-yx6kge
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-verify-yx6kge/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-vs4qaq
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-vs4qaq/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-xnd6yx
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-xnd6yx/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-yyqtzw
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-yyqtzw/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-yzn584
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-yzn584/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-z4n9m2
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-z4n9m2/research/
+  - entity_id: dea:information-asset-process-deliverable-ao-operate-zfevmp
+    files: []
+    path: entities/v1-alpha/process/ao-operate/dea:information-asset-process-deliverable-ao-operate-zfevmp/research/
   - entity_id: dea:information-asset-process-deliverable-pr-conceive-3tgws4
     files: []
     path: entities/v1-alpha/process/pr-conceive/dea:information-asset-process-deliverable-pr-conceive-3tgws4/research/
