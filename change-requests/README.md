@@ -12,6 +12,7 @@ This index tracks every change request that lands on this repository. Landed CRs
 | [CR-IA-CAT-06](CR-IA-CAT-06-io-bridge-batch.md) | Process-IO bridge batch (domain deliverables) | Landed (this PR) | 14 domain-level assets from the complete L2 backfill (60 information-typed outputs -> 14 domain/type aggregates, 60 produces edges). IA catalog 11 -> 25 canonical. Dedup by (domain, type); refinement tranches can split aggregates. |
 | [CR-IA-CAT-07](CR-IA-CAT-07-abe-derived-population.md) | ABE-derived population (31 gated candidates from the ABE-to-Entity mapping) | Landed (this PR) | Gated 357 ABEs: 31 qualify / 5 review / 59 defer / 254 reject / 8 dup. Catalogue 25 -> 56 canonical. |
 | [CR-IA-CAT-08](CR-IA-CAT-08-abe-recheck.md) | ABE recheck of REVIEW/DEFER entries (2 forecasts admitted) | Landed (this PR) | 64 rechecked: 2 qualify / 13 still defer / 49 reject. Catalogue 56 -> 58 canonical. |
+| [CR-IA-CAT-09](CR-IA-CAT-09-discovery-intake.md) | Discovery intake (5,971-candidate queue in contributions/discovery/) | Landed (this PR) | Full coverage: 3,724 processes, 43 capabilities, 49 ECF cells, 2,000 data/stream/metric candidates. No records admitted. |
 | CR-IA-CAT-05 | Cross-catalogue coordination | Planned | Information-classes crosswalk inbox entries citing CR-IA-CAT-04; capabilities U-2 unblock note. |
 
 ## Numbering
