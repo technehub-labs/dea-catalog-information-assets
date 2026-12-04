@@ -1,0 +1,72 @@
+id: dea:information-asset-process-deliverable-pv-build-intake-skvzmb
+type: InformationAsset
+name: Prepare Service Personnel Intake — process deliverable
+description: 'The process deliverable produced by processes:task-pv-build-intake-skvzmb (processes:task-pv-build-intake-skvzmb
+  (entities/v1-alpha/pv-build/Product-Development/Build-Service-Capability/Prepare-Service-Personnel/Prepare-Service-Personnel-Intake/processes-task-pv-build-intake-skvzmb.yaml)):
+  a report giving context and form to the process''s output for its consuming purpose, admitted from the CR-IA-CAT-09 discovery
+  queue.'
+version: 1.0.0
+lifecycle_status: active
+consumption_form: report
+tags:
+- process-deliverable
+- cr-ia-cat-33
+- tranche-19-pv
+evidence:
+  sources:
+  - kind: repository-path
+    reference: technehub-labs/dea-catalog-business-processes:entities/v1-alpha/pv-build/Product-Development/Build-Service-Capability/Prepare-Service-Personnel/Prepare-Service-Personnel-Intake/processes-task-pv-build-intake-skvzmb.yaml
+  rationale: Producing source is the declaring process record processes:task-pv-build-intake-skvzmb in technehub-labs/dea-catalog-business-processes
+    (processes:task-pv-build-intake-skvzmb (entities/v1-alpha/pv-build/Product-Development/Build-Service-Capability/Prepare-Service-Personnel/Prepare-Service-Personnel-Intake/processes-task-pv-build-intake-skvzmb.yaml));
+    corroborated against the CR-IA-CAT-09 discovery queue entry.
+provenance:
+  ladder_passage:
+  - stage: candidate
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: corroborated
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: reviewed
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: canonical
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+governance:
+  functional_owner: Emmanuel A. Otchere
+  steward: Emmanuel A. Otchere
+  approval_status: approved
+  review_date: '2026-12-04'
+  source_and_evidence: CR-IA-CAT-33 tranche-19-pv (process-deliverable, pv-build); CR-IA-CAT-09 queue entry cited under evidence.
+relationships:
+- id: dea:relationship-process-deliverable-pv-build-intake-skvzmb-produced-by
+  source_id: processes:task-pv-build-intake-skvzmb
+  target_id: dea:information-asset-process-deliverable-pv-build-intake-skvzmb
+  relationship_type: produces
+  direction: source-to-target
+  rationale: Produced by the declaring process record processes:task-pv-build-intake-skvzmb.
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+- id: dea:relationship-process-deliverable-pv-build-intake-skvzmb-classification
+  source_id: dea:information-asset-process-deliverable-pv-build-intake-skvzmb
+  target_id: dea:information-class-internal
+  relationship_type: maps-to
+  direction: source-to-target
+  mapping:
+    kind: related
+  rationale: Classification binding per CR-IA-CAT-07 gating rule; recorded as kind related pending a metamodel classification
+    mapping kind (CR-IA-CAT-02 §2).
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+metadata:
+  created_at: '2026-12-04'
+  created_by: Emmanuel A. Otchere
+  status: active
+  updated_at: '2026-12-04'

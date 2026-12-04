@@ -1,0 +1,73 @@
+id: dea:information-asset-process-deliverable-pv-activate-transform-gc6vvy
+type: InformationAsset
+name: Stabilize Early Operations Processing — process deliverable
+description: 'The process deliverable produced by processes:task-pv-activate-transform-gc6vvy (processes:task-pv-activate-transform-gc6vvy
+  (entities/v1-alpha/pv-activate/Service-Transition-Activation/Transition-Proposition-to-Service/Stabilize-Early-Operations/Stabilize-Early-Operations-Processing/processes-task-pv-activate-transform-gc6vvy.yaml)):
+  a report giving context and form to the process''s output for its consuming purpose, admitted from the CR-IA-CAT-09 discovery
+  queue.'
+version: 1.0.0
+lifecycle_status: active
+consumption_form: report
+tags:
+- process-deliverable
+- cr-ia-cat-33
+- tranche-19-pv
+evidence:
+  sources:
+  - kind: repository-path
+    reference: technehub-labs/dea-catalog-business-processes:entities/v1-alpha/pv-activate/Service-Transition-Activation/Transition-Proposition-to-Service/Stabilize-Early-Operations/Stabilize-Early-Operations-Processing/processes-task-pv-activate-transform-gc6vvy.yaml
+  rationale: Producing source is the declaring process record processes:task-pv-activate-transform-gc6vvy in technehub-labs/dea-catalog-business-processes
+    (processes:task-pv-activate-transform-gc6vvy (entities/v1-alpha/pv-activate/Service-Transition-Activation/Transition-Proposition-to-Service/Stabilize-Early-Operations/Stabilize-Early-Operations-Processing/processes-task-pv-activate-transform-gc6vvy.yaml));
+    corroborated against the CR-IA-CAT-09 discovery queue entry.
+provenance:
+  ladder_passage:
+  - stage: candidate
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: corroborated
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: reviewed
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: canonical
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+governance:
+  functional_owner: Emmanuel A. Otchere
+  steward: Emmanuel A. Otchere
+  approval_status: approved
+  review_date: '2026-12-04'
+  source_and_evidence: CR-IA-CAT-33 tranche-19-pv (process-deliverable, pv-activate); CR-IA-CAT-09 queue entry cited under
+    evidence.
+relationships:
+- id: dea:relationship-process-deliverable-pv-activate-transform-gc6vvy-produced-by
+  source_id: processes:task-pv-activate-transform-gc6vvy
+  target_id: dea:information-asset-process-deliverable-pv-activate-transform-gc6vvy
+  relationship_type: produces
+  direction: source-to-target
+  rationale: Produced by the declaring process record processes:task-pv-activate-transform-gc6vvy.
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+- id: dea:relationship-process-deliverable-pv-activate-transform-gc6vvy-classification
+  source_id: dea:information-asset-process-deliverable-pv-activate-transform-gc6vvy
+  target_id: dea:information-class-internal
+  relationship_type: maps-to
+  direction: source-to-target
+  mapping:
+    kind: related
+  rationale: Classification binding per CR-IA-CAT-07 gating rule; recorded as kind related pending a metamodel classification
+    mapping kind (CR-IA-CAT-02 §2).
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+metadata:
+  created_at: '2026-12-04'
+  created_by: Emmanuel A. Otchere
+  status: active
+  updated_at: '2026-12-04'
