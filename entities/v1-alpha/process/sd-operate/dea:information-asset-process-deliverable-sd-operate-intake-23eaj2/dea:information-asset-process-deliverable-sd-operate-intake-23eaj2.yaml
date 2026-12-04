@@ -1,0 +1,73 @@
+id: dea:information-asset-process-deliverable-sd-operate-intake-23eaj2
+type: InformationAsset
+name: Classify Environmental Signals Intake — process deliverable
+description: 'The process deliverable produced by processes:task-sd-operate-intake-23eaj2 (processes:task-sd-operate-intake-23eaj2
+  (entities/v1-alpha/sd-operate/Strategic-Steering-Operation/Sense-Environmental-Signals/Classify-Environmental-Signals/Classify-Environmental-Signals-Intake/processes-task-sd-operate-intake-23eaj2.yaml)):
+  a report giving context and form to the process''s output for its consuming purpose, admitted from the CR-IA-CAT-09 discovery
+  queue.'
+version: 1.0.0
+lifecycle_status: active
+consumption_form: report
+tags:
+- process-deliverable
+- cr-ia-cat-34
+- tranche-20-sd
+evidence:
+  sources:
+  - kind: repository-path
+    reference: technehub-labs/dea-catalog-business-processes:entities/v1-alpha/sd-operate/Strategic-Steering-Operation/Sense-Environmental-Signals/Classify-Environmental-Signals/Classify-Environmental-Signals-Intake/processes-task-sd-operate-intake-23eaj2.yaml
+  rationale: Producing source is the declaring process record processes:task-sd-operate-intake-23eaj2 in technehub-labs/dea-catalog-business-processes
+    (processes:task-sd-operate-intake-23eaj2 (entities/v1-alpha/sd-operate/Strategic-Steering-Operation/Sense-Environmental-Signals/Classify-Environmental-Signals/Classify-Environmental-Signals-Intake/processes-task-sd-operate-intake-23eaj2.yaml));
+    corroborated against the CR-IA-CAT-09 discovery queue entry.
+provenance:
+  ladder_passage:
+  - stage: candidate
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: corroborated
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: reviewed
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: canonical
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+governance:
+  functional_owner: Emmanuel A. Otchere
+  steward: Emmanuel A. Otchere
+  approval_status: approved
+  review_date: '2026-12-04'
+  source_and_evidence: CR-IA-CAT-34 tranche-20-sd (process-deliverable, sd-operate); CR-IA-CAT-09 queue entry cited under
+    evidence.
+relationships:
+- id: dea:relationship-process-deliverable-sd-operate-intake-23eaj2-produced-by
+  source_id: processes:task-sd-operate-intake-23eaj2
+  target_id: dea:information-asset-process-deliverable-sd-operate-intake-23eaj2
+  relationship_type: produces
+  direction: source-to-target
+  rationale: Produced by the declaring process record processes:task-sd-operate-intake-23eaj2.
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+- id: dea:relationship-process-deliverable-sd-operate-intake-23eaj2-classification
+  source_id: dea:information-asset-process-deliverable-sd-operate-intake-23eaj2
+  target_id: dea:information-class-internal
+  relationship_type: maps-to
+  direction: source-to-target
+  mapping:
+    kind: related
+  rationale: Classification binding per CR-IA-CAT-07 gating rule; recorded as kind related pending a metamodel classification
+    mapping kind (CR-IA-CAT-02 §2).
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+metadata:
+  created_at: '2026-12-04'
+  created_by: Emmanuel A. Otchere
+  status: active
+  updated_at: '2026-12-04'
