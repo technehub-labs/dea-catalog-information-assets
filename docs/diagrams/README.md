@@ -42,7 +42,7 @@ flowchart LR
     KA["Knowledge Asset\nApplied know-how"]
     BO["Business Object\nReal-world entity"]
 
-    DE -.->|"derived-from · conditional"| IA
+    IA -.->|"derived-from · conditional"| DE
     IA -->|"maps-to"| IC
     BP -->|"produces / consumes · asserted IO"| IA
     IM ---|"conceptual boundary only"| IA
@@ -53,6 +53,26 @@ flowchart LR
 Only the labelled typed relationship examples are intended as semantic assertions. Dashed peer/boundary lines are conceptual annotations, not predicates in the metamodel.
 
 ## Diagram C — Cross-catalogue repository relationship map
+
+```mermaid
+flowchart LR
+    IA["Information Asset catalogue"]
+    IC["Information Class catalogue"]
+    DE["Data Entity catalogue"]
+    BP["Business Process catalogue"]
+    BC["Business Capability catalogue"]
+    IM["Information Model catalogue"]
+    KA["Knowledge Asset catalogue"]
+
+    IA -->|"maps-to assertions"| IC
+    IA -.->|"derived-from · only if target is canonical"| DE
+    BP -->|"produces / consumes assertions"| IA
+    BC -->|"realization.information references"| IA
+    IM ---|"peer domain boundary"| IA
+    KA ---|"peer domain boundary"| IA
+```
+
+The relationship directions above reflect the canonical record pattern: the Information Asset record is the source of `maps-to` and any `derived-from` assertion; process records are the source of process-IO assertions; the capability catalogue is the consumer of Information Asset identifiers.
 
 | Repository | Relationship to this catalogue | Evidence / interpretation |
 |---|---|---|
