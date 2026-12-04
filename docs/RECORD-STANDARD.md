@@ -4,7 +4,7 @@ Every canonical Information Asset record must satisfy this standard. Gate 6 (`sc
 
 ## 1. Record file
 
-One record per subtree: `entities/v1-alpha/<shard>/<id>/<id>.yaml`, where `<id>` is the full canonical id (e.g. `dea:information-asset-capability-catalog-integrity-report`) and `<shard>` is the first character of the id's slug (digit-leading slugs live in `0-9/`), per CR-IA-CAT-11 (dea-catalog-metrics CR-MET-024 convention; keeps every directory under GitHub's 999-entry rendering limit at full discovery-queue scale). The schema (CR-IA-CAT-02) governs the field set. Standard obligations beyond the schema:
+One record per subtree: `entities/v1-alpha/<grounding-family>/<sub-shard>/<id>/<id>.yaml`, where `<id>` is the full canonical id (e.g. `dea:information-asset-capability-catalog-integrity-report`), per CR-IA-CAT-12. The family is the record's primary grounding — `process/` (sub-shard = the source process's ECF cell `<domain>-<stage>/`, the dea-catalog-business-processes convention) or `ungrounded/` (sub-shard = first slug character, digits in `0-9/`, the dea-catalog-metrics CR-MET-024 rule) until a canonical `derived-from`/`represents` target exists. Classification (`maps-to`) is never a layout basis (D-5). The layout keeps every directory under GitHub's 999-entry rendering limit at full discovery-queue scale. The schema (CR-IA-CAT-02) governs the field set. Standard obligations beyond the schema:
 
 1. `name` is the asset's real name as consumers know it (title case), not a slug expansion.
 2. `description` states what the asset gives context and form **to**, for whom, and in what consuming purpose — one to three sentences. It must not merely restate the name.
