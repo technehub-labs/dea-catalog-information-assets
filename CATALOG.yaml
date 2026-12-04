@@ -2,9 +2,9 @@ catalog:
   abbreviation: IA
   counts:
     candidates: 0
-    canonical: 164
-    entities: 164
-    open_change_requests: 8
+    canonical: 241
+    entities: 241
+    open_change_requests: 9
     research_files: 0
     retired: 0
   cross_cutting:
@@ -1088,6 +1088,853 @@ catalog:
     version: 1.0.0
   - candidate_count: 0
     canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-4as452
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-4as452/dea:information-asset-process-deliverable-pr-design-4as452.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-5vsfm6
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-5vsfm6/dea:information-asset-process-deliverable-pr-design-5vsfm6.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-9kscys
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-9kscys/dea:information-asset-process-deliverable-pr-design-9kscys.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-bp2kwt
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-bp2kwt/dea:information-asset-process-deliverable-pr-design-bp2kwt.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-confirm-3zzb7u
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-3zzb7u/dea:information-asset-process-deliverable-pr-design-confirm-3zzb7u.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-confirm-5gtde8
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-5gtde8/dea:information-asset-process-deliverable-pr-design-confirm-5gtde8.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-confirm-c2nscc
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-c2nscc/dea:information-asset-process-deliverable-pr-design-confirm-c2nscc.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-confirm-cbeyp4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-cbeyp4/dea:information-asset-process-deliverable-pr-design-confirm-cbeyp4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-confirm-d27dww
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-d27dww/dea:information-asset-process-deliverable-pr-design-confirm-d27dww.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-confirm-fcn6xq
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-fcn6xq/dea:information-asset-process-deliverable-pr-design-confirm-fcn6xq.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-confirm-gasd5z
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-gasd5z/dea:information-asset-process-deliverable-pr-design-confirm-gasd5z.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-confirm-p35ndy
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-p35ndy/dea:information-asset-process-deliverable-pr-design-confirm-p35ndy.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-confirm-s9yqn4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-s9yqn4/dea:information-asset-process-deliverable-pr-design-confirm-s9yqn4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-confirm-tcqveq
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-tcqveq/dea:information-asset-process-deliverable-pr-design-confirm-tcqveq.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-confirm-vafzny
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-vafzny/dea:information-asset-process-deliverable-pr-design-confirm-vafzny.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-confirm-x47ebn
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-x47ebn/dea:information-asset-process-deliverable-pr-design-confirm-x47ebn.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-cv6hjh
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-cv6hjh/dea:information-asset-process-deliverable-pr-design-cv6hjh.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-dakgz2
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-dakgz2/dea:information-asset-process-deliverable-pr-design-dakgz2.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-enpedx
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-enpedx/dea:information-asset-process-deliverable-pr-design-enpedx.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-ftrzgz
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-ftrzgz/dea:information-asset-process-deliverable-pr-design-ftrzgz.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-hrcdy4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-hrcdy4/dea:information-asset-process-deliverable-pr-design-hrcdy4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-intake-b422kk
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-b422kk/dea:information-asset-process-deliverable-pr-design-intake-b422kk.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-intake-cekxqc
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-cekxqc/dea:information-asset-process-deliverable-pr-design-intake-cekxqc.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-intake-dxmfbv
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-dxmfbv/dea:information-asset-process-deliverable-pr-design-intake-dxmfbv.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-intake-ems924
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-ems924/dea:information-asset-process-deliverable-pr-design-intake-ems924.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-intake-jyg7hm
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-jyg7hm/dea:information-asset-process-deliverable-pr-design-intake-jyg7hm.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-intake-p67fce
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-p67fce/dea:information-asset-process-deliverable-pr-design-intake-p67fce.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-intake-qjuqp5
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-qjuqp5/dea:information-asset-process-deliverable-pr-design-intake-qjuqp5.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-intake-rzz8sa
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-rzz8sa/dea:information-asset-process-deliverable-pr-design-intake-rzz8sa.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-intake-sc7wwg
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-sc7wwg/dea:information-asset-process-deliverable-pr-design-intake-sc7wwg.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-intake-tg4peh
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-tg4peh/dea:information-asset-process-deliverable-pr-design-intake-tg4peh.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-intake-u26p8p
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-u26p8p/dea:information-asset-process-deliverable-pr-design-intake-u26p8p.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-intake-vzpeb7
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-vzpeb7/dea:information-asset-process-deliverable-pr-design-intake-vzpeb7.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-j6fakx
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-j6fakx/dea:information-asset-process-deliverable-pr-design-j6fakx.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-j9s8mg
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-j9s8mg/dea:information-asset-process-deliverable-pr-design-j9s8mg.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-k9ehsu
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-k9ehsu/dea:information-asset-process-deliverable-pr-design-k9ehsu.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-kbkw3v
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-kbkw3v/dea:information-asset-process-deliverable-pr-design-kbkw3v.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-nw69bm
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-nw69bm/dea:information-asset-process-deliverable-pr-design-nw69bm.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-pxydu3
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-pxydu3/dea:information-asset-process-deliverable-pr-design-pxydu3.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-record-45e5rv
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-45e5rv/dea:information-asset-process-deliverable-pr-design-record-45e5rv.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-record-4rt9m6
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-4rt9m6/dea:information-asset-process-deliverable-pr-design-record-4rt9m6.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-record-7ha34w
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-7ha34w/dea:information-asset-process-deliverable-pr-design-record-7ha34w.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-record-9a72v2
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-9a72v2/dea:information-asset-process-deliverable-pr-design-record-9a72v2.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-record-a4hsqn
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-a4hsqn/dea:information-asset-process-deliverable-pr-design-record-a4hsqn.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-record-cbwe62
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-cbwe62/dea:information-asset-process-deliverable-pr-design-record-cbwe62.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-record-faxp97
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-faxp97/dea:information-asset-process-deliverable-pr-design-record-faxp97.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-record-nzju4s
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-nzju4s/dea:information-asset-process-deliverable-pr-design-record-nzju4s.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-record-rqgj7g
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-rqgj7g/dea:information-asset-process-deliverable-pr-design-record-rqgj7g.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-record-rtbc4t
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-rtbc4t/dea:information-asset-process-deliverable-pr-design-record-rtbc4t.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-record-skeyxs
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-skeyxs/dea:information-asset-process-deliverable-pr-design-record-skeyxs.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-record-vkaxk7
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-vkaxk7/dea:information-asset-process-deliverable-pr-design-record-vkaxk7.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-transform-2t47ef
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-2t47ef/dea:information-asset-process-deliverable-pr-design-transform-2t47ef.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-transform-9k5m3q
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-9k5m3q/dea:information-asset-process-deliverable-pr-design-transform-9k5m3q.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-transform-duux7t
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-duux7t/dea:information-asset-process-deliverable-pr-design-transform-duux7t.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-transform-evp42q
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-evp42q/dea:information-asset-process-deliverable-pr-design-transform-evp42q.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-transform-fyvzmd
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-fyvzmd/dea:information-asset-process-deliverable-pr-design-transform-fyvzmd.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-transform-mxxv6r
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-mxxv6r/dea:information-asset-process-deliverable-pr-design-transform-mxxv6r.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-transform-qvg3a5
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-qvg3a5/dea:information-asset-process-deliverable-pr-design-transform-qvg3a5.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-transform-ve33fx
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-ve33fx/dea:information-asset-process-deliverable-pr-design-transform-ve33fx.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-transform-wmravx
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-wmravx/dea:information-asset-process-deliverable-pr-design-transform-wmravx.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-transform-x7bvpr
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-x7bvpr/dea:information-asset-process-deliverable-pr-design-transform-x7bvpr.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-transform-y9t86s
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-y9t86s/dea:information-asset-process-deliverable-pr-design-transform-y9t86s.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-transform-z8dhzu
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-z8dhzu/dea:information-asset-process-deliverable-pr-design-transform-z8dhzu.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-vbvz6f
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-vbvz6f/dea:information-asset-process-deliverable-pr-design-vbvz6f.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-verify-9jze3t
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-9jze3t/dea:information-asset-process-deliverable-pr-design-verify-9jze3t.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-verify-bq2zjk
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-bq2zjk/dea:information-asset-process-deliverable-pr-design-verify-bq2zjk.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-verify-fduagb
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-fduagb/dea:information-asset-process-deliverable-pr-design-verify-fduagb.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-verify-gdn83u
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-gdn83u/dea:information-asset-process-deliverable-pr-design-verify-gdn83u.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-verify-gpau38
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-gpau38/dea:information-asset-process-deliverable-pr-design-verify-gpau38.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-verify-gwpsuz
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-gwpsuz/dea:information-asset-process-deliverable-pr-design-verify-gwpsuz.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-verify-jka3c3
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-jka3c3/dea:information-asset-process-deliverable-pr-design-verify-jka3c3.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-verify-k8wuzw
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-k8wuzw/dea:information-asset-process-deliverable-pr-design-verify-k8wuzw.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-verify-q27jvp
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-q27jvp/dea:information-asset-process-deliverable-pr-design-verify-q27jvp.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-verify-vmjhqx
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-vmjhqx/dea:information-asset-process-deliverable-pr-design-verify-vmjhqx.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-verify-vmxxgh
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-vmxxgh/dea:information-asset-process-deliverable-pr-design-verify-vmxxgh.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-verify-ytgscn
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-ytgscn/dea:information-asset-process-deliverable-pr-design-verify-ytgscn.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-design-zst46t
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-zst46t/dea:information-asset-process-deliverable-pr-design-zst46t.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:information-asset-process-deliverable-pr-operate-2d88cr
     last_modified: '2026-12-04'
     lifecycle_status: active
@@ -2120,6 +2967,237 @@ catalog:
   - entity_id: dea:information-asset-process-deliverable-pr-conceive-wcedtt
     files: []
     path: entities/v1-alpha/process/pr-conceive/dea:information-asset-process-deliverable-pr-conceive-wcedtt/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-4as452
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-4as452/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-5vsfm6
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-5vsfm6/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-9kscys
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-9kscys/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-bp2kwt
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-bp2kwt/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-confirm-3zzb7u
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-3zzb7u/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-confirm-5gtde8
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-5gtde8/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-confirm-c2nscc
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-c2nscc/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-confirm-cbeyp4
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-cbeyp4/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-confirm-d27dww
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-d27dww/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-confirm-fcn6xq
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-fcn6xq/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-confirm-gasd5z
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-gasd5z/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-confirm-p35ndy
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-p35ndy/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-confirm-s9yqn4
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-s9yqn4/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-confirm-tcqveq
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-tcqveq/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-confirm-vafzny
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-vafzny/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-confirm-x47ebn
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-confirm-x47ebn/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-cv6hjh
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-cv6hjh/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-dakgz2
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-dakgz2/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-enpedx
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-enpedx/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-ftrzgz
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-ftrzgz/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-hrcdy4
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-hrcdy4/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-intake-b422kk
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-b422kk/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-intake-cekxqc
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-cekxqc/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-intake-dxmfbv
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-dxmfbv/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-intake-ems924
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-ems924/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-intake-jyg7hm
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-jyg7hm/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-intake-p67fce
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-p67fce/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-intake-qjuqp5
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-qjuqp5/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-intake-rzz8sa
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-rzz8sa/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-intake-sc7wwg
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-sc7wwg/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-intake-tg4peh
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-tg4peh/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-intake-u26p8p
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-u26p8p/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-intake-vzpeb7
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-intake-vzpeb7/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-j6fakx
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-j6fakx/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-j9s8mg
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-j9s8mg/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-k9ehsu
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-k9ehsu/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-kbkw3v
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-kbkw3v/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-nw69bm
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-nw69bm/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-pxydu3
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-pxydu3/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-record-45e5rv
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-45e5rv/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-record-4rt9m6
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-4rt9m6/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-record-7ha34w
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-7ha34w/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-record-9a72v2
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-9a72v2/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-record-a4hsqn
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-a4hsqn/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-record-cbwe62
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-cbwe62/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-record-faxp97
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-faxp97/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-record-nzju4s
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-nzju4s/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-record-rqgj7g
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-rqgj7g/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-record-rtbc4t
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-rtbc4t/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-record-skeyxs
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-skeyxs/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-record-vkaxk7
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-record-vkaxk7/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-transform-2t47ef
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-2t47ef/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-transform-9k5m3q
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-9k5m3q/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-transform-duux7t
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-duux7t/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-transform-evp42q
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-evp42q/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-transform-fyvzmd
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-fyvzmd/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-transform-mxxv6r
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-mxxv6r/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-transform-qvg3a5
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-qvg3a5/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-transform-ve33fx
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-ve33fx/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-transform-wmravx
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-wmravx/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-transform-x7bvpr
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-x7bvpr/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-transform-y9t86s
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-y9t86s/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-transform-z8dhzu
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-transform-z8dhzu/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-vbvz6f
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-vbvz6f/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-verify-9jze3t
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-9jze3t/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-verify-bq2zjk
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-bq2zjk/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-verify-fduagb
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-fduagb/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-verify-gdn83u
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-gdn83u/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-verify-gpau38
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-gpau38/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-verify-gwpsuz
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-gwpsuz/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-verify-jka3c3
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-jka3c3/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-verify-k8wuzw
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-k8wuzw/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-verify-q27jvp
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-q27jvp/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-verify-vmjhqx
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-vmjhqx/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-verify-vmxxgh
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-vmxxgh/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-verify-ytgscn
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-verify-ytgscn/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-design-zst46t
+    files: []
+    path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-zst46t/research/
   - entity_id: dea:information-asset-process-deliverable-pr-operate-2d88cr
     files: []
     path: entities/v1-alpha/process/pr-operate/dea:information-asset-process-deliverable-pr-operate-2d88cr/research/
