@@ -1,0 +1,58 @@
+id: dea:information-asset-metric-measure-application-response-time-90th-percentile
+type: InformationAsset
+name: Application Response Time 90Th Percentile
+description: Application Response Time 90Th Percentile — a report derived from the CR-IA-CAT-09 discovery queue entry (origin
+  metric-measure; source dea:metric-application-response-time-90th-percentile).
+version: 1.0.0
+lifecycle_status: active
+consumption_form: report
+tags:
+- metric-measure
+- cr-ia-cat-35
+- tranche-21-mixed
+evidence:
+  sources:
+  - kind: repository-path
+    reference: dea:metric-application-response-time-90th-percentile
+  rationale: Source cited by the CR-IA-CAT-09 discovery queue entry (dea:metric-application-response-time-90th-percentile);
+    corroborated at triage per CR-IA-CAT-10.
+provenance:
+  ladder_passage:
+  - stage: candidate
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: corroborated
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: reviewed
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+  - stage: canonical
+    date: '2026-12-04'
+    actor: Emmanuel A. Otchere
+governance:
+  functional_owner: Emmanuel A. Otchere
+  steward: Emmanuel A. Otchere
+  approval_status: approved
+  review_date: '2026-12-04'
+  source_and_evidence: CR-IA-CAT-35 tranche-21-mixed (metric-measure); CR-IA-CAT-09 queue entry cited under evidence.
+relationships:
+- id: dea:relationship-metric-measure-application-response-time-90th-percentile-classification
+  source_id: dea:information-asset-metric-measure-application-response-time-90th-percentile
+  target_id: dea:information-class-internal
+  relationship_type: maps-to
+  direction: source-to-target
+  mapping:
+    kind: related
+  rationale: Classification binding per CR-IA-CAT-07 gating rule; kind related pending a metamodel classification mapping
+    kind (CR-IA-CAT-02 §2).
+  provenance:
+    type: manual
+    asserted_by: Emmanuel A. Otchere
+    asserted_at: '2026-12-04'
+    verification_status: verified
+metadata:
+  created_at: '2026-12-04'
+  created_by: Emmanuel A. Otchere
+  status: active
+  updated_at: '2026-12-04'
