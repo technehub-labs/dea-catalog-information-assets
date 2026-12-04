@@ -1,0 +1,2123 @@
+assessment: information-asset-documentation-assessment
+date: '2026-12-04'
+cr: CR-IA-CAT-13
+baseline_source: CATALOG.yaml (58 canonical entities)
+states_vocab:
+- not_documented
+- partially_documented
+- evidence_documented
+- steward_validated
+entries:
+- entity_id: dea:information-asset-acquisition-channel-design
+  record_path: entities/v1-alpha/ungrounded/a/dea:information-asset-acquisition-channel-design/dea:information-asset-acquisition-channel-design.yaml
+  readme_path: entities/v1-alpha/ungrounded/a/dea:information-asset-acquisition-channel-design/README.md
+  consumption_form: document
+  state: canonical
+  classification: deferred
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-acquisition-channel-design
+  - predicate: consumes
+    state: asserted
+    target_id: dea:information-asset-acquisition-channel-design
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-acquisition-requirements-baseline
+  record_path: entities/v1-alpha/ungrounded/a/dea:information-asset-acquisition-requirements-baseline/dea:information-asset-acquisition-requirements-baseline.yaml
+  readme_path: entities/v1-alpha/ungrounded/a/dea:information-asset-acquisition-requirements-baseline/README.md
+  consumption_form: document
+  state: canonical
+  classification: deferred
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: consumes
+    state: asserted
+    target_id: dea:information-asset-acquisition-requirements-baseline
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-ai-model
+  record_path: entities/v1-alpha/ungrounded/a/dea:information-asset-ai-model/dea:information-asset-ai-model.yaml
+  readme_path: entities/v1-alpha/ungrounded/a/dea:information-asset-ai-model/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-confidential
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: partially_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-confidential
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-anomaly-entity
+  record_path: entities/v1-alpha/ungrounded/a/dea:information-asset-anomaly-entity/dea:information-asset-anomaly-entity.yaml
+  readme_path: entities/v1-alpha/ungrounded/a/dea:information-asset-anomaly-entity/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: partially_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-ao-document-deliverable
+  record_path: entities/v1-alpha/process/ao-operate/dea:information-asset-ao-document-deliverable/dea:information-asset-ao-document-deliverable.yaml
+  readme_path: entities/v1-alpha/process/ao-operate/dea:information-asset-ao-document-deliverable/README.md
+  consumption_form: document
+  state: canonical
+  classification: deferred
+  grounding_family: process
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ao-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ao-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ao-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ao-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ao-document-deliverable
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-ao-information-deliverable
+  record_path: entities/v1-alpha/process/ao-operate/dea:information-asset-ao-information-deliverable/dea:information-asset-ao-information-deliverable.yaml
+  readme_path: entities/v1-alpha/process/ao-operate/dea:information-asset-ao-information-deliverable/README.md
+  consumption_form: report
+  state: canonical
+  classification: deferred
+  grounding_family: process
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ao-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ao-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ao-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ao-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ao-information-deliverable
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-business-partner-bill
+  record_path: entities/v1-alpha/ungrounded/b/dea:information-asset-business-partner-bill/dea:information-asset-business-partner-bill.yaml
+  readme_path: entities/v1-alpha/ungrounded/b/dea:information-asset-business-partner-bill/README.md
+  consumption_form: document
+  state: canonical
+  classification: dea:information-class-pci
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: partially_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-pci
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-business-partner-problem
+  record_path: entities/v1-alpha/ungrounded/b/dea:information-asset-business-partner-problem/dea:information-asset-business-partner-problem.yaml
+  readme_path: entities/v1-alpha/ungrounded/b/dea:information-asset-business-partner-problem/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-business-partner-statistic
+  record_path: entities/v1-alpha/ungrounded/b/dea:information-asset-business-partner-statistic/dea:information-asset-business-partner-statistic.yaml
+  readme_path: entities/v1-alpha/ungrounded/b/dea:information-asset-business-partner-statistic/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-pci
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-pci
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-capability-catalog-integrity-report
+  record_path: entities/v1-alpha/ungrounded/c/dea:information-asset-capability-catalog-integrity-report/dea:information-asset-capability-catalog-integrity-report.yaml
+  readme_path: entities/v1-alpha/ungrounded/c/dea:information-asset-capability-catalog-integrity-report/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-confidential
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-confidential
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-capability-discovery-views
+  record_path: entities/v1-alpha/ungrounded/c/dea:information-asset-capability-discovery-views/dea:information-asset-capability-discovery-views.yaml
+  readme_path: entities/v1-alpha/ungrounded/c/dea:information-asset-capability-discovery-views/README.md
+  consumption_form: dashboard
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-capability-map-visuals
+  record_path: entities/v1-alpha/ungrounded/c/dea:information-asset-capability-map-visuals/dea:information-asset-capability-map-visuals.yaml
+  readme_path: entities/v1-alpha/ungrounded/c/dea:information-asset-capability-map-visuals/README.md
+  consumption_form: document
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-capability-release-readiness-record
+  record_path: entities/v1-alpha/ungrounded/c/dea:information-asset-capability-release-readiness-record/dea:information-asset-capability-release-readiness-record.yaml
+  readme_path: entities/v1-alpha/ungrounded/c/dea:information-asset-capability-release-readiness-record/README.md
+  consumption_form: document
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-capability-submittal-review-a001
+  record_path: entities/v1-alpha/ungrounded/c/dea:information-asset-capability-submittal-review-a001/dea:information-asset-capability-submittal-review-a001.yaml
+  readme_path: entities/v1-alpha/ungrounded/c/dea:information-asset-capability-submittal-review-a001/README.md
+  consumption_form: document
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-competitor
+  record_path: entities/v1-alpha/ungrounded/c/dea:information-asset-competitor/dea:information-asset-competitor.yaml
+  readme_path: entities/v1-alpha/ungrounded/c/dea:information-asset-competitor/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-confidential
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-confidential
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-competitor-intelligence
+  record_path: entities/v1-alpha/ungrounded/c/dea:information-asset-competitor-intelligence/dea:information-asset-competitor-intelligence.yaml
+  readme_path: entities/v1-alpha/ungrounded/c/dea:information-asset-competitor-intelligence/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-confidential
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: partially_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-confidential
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-customer-bill
+  record_path: entities/v1-alpha/ungrounded/c/dea:information-asset-customer-bill/dea:information-asset-customer-bill.yaml
+  readme_path: entities/v1-alpha/ungrounded/c/dea:information-asset-customer-bill/README.md
+  consumption_form: document
+  state: canonical
+  classification: dea:information-class-pii
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-pii
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-customer-billing-statistic
+  record_path: entities/v1-alpha/ungrounded/c/dea:information-asset-customer-billing-statistic/dea:information-asset-customer-billing-statistic.yaml
+  readme_path: entities/v1-alpha/ungrounded/c/dea:information-asset-customer-billing-statistic/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-pci
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-pci
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-customer-profile-history
+  record_path: entities/v1-alpha/ungrounded/c/dea:information-asset-customer-profile-history/dea:information-asset-customer-profile-history.yaml
+  readme_path: entities/v1-alpha/ungrounded/c/dea:information-asset-customer-profile-history/README.md
+  consumption_form: feed
+  state: canonical
+  classification: deferred
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: consumes
+    state: asserted
+    target_id: dea:information-asset-customer-profile-history
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-customer-relationship-review
+  record_path: entities/v1-alpha/ungrounded/c/dea:information-asset-customer-relationship-review/dea:information-asset-customer-relationship-review.yaml
+  readme_path: entities/v1-alpha/ungrounded/c/dea:information-asset-customer-relationship-review/README.md
+  consumption_form: report
+  state: canonical
+  classification: deferred
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-customer-relationship-review
+  - predicate: consumes
+    state: asserted
+    target_id: dea:information-asset-customer-relationship-review
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-customer-statistic
+  record_path: entities/v1-alpha/ungrounded/c/dea:information-asset-customer-statistic/dea:information-asset-customer-statistic.yaml
+  readme_path: entities/v1-alpha/ungrounded/c/dea:information-asset-customer-statistic/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-pii
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-pii
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-eo-document-deliverable
+  record_path: entities/v1-alpha/process/eo-operate/dea:information-asset-eo-document-deliverable/dea:information-asset-eo-document-deliverable.yaml
+  readme_path: entities/v1-alpha/process/eo-operate/dea:information-asset-eo-document-deliverable/README.md
+  consumption_form: document
+  state: canonical
+  classification: deferred
+  grounding_family: process
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-eo-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-eo-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-eo-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-eo-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-eo-document-deliverable
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-eo-information-deliverable
+  record_path: entities/v1-alpha/process/eo-operate/dea:information-asset-eo-information-deliverable/dea:information-asset-eo-information-deliverable.yaml
+  readme_path: entities/v1-alpha/process/eo-operate/dea:information-asset-eo-information-deliverable/README.md
+  consumption_form: report
+  state: canonical
+  classification: deferred
+  grounding_family: process
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-eo-information-deliverable
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-fa-document-deliverable
+  record_path: entities/v1-alpha/process/fa-operate/dea:information-asset-fa-document-deliverable/dea:information-asset-fa-document-deliverable.yaml
+  readme_path: entities/v1-alpha/process/fa-operate/dea:information-asset-fa-document-deliverable/README.md
+  consumption_form: document
+  state: canonical
+  classification: deferred
+  grounding_family: process
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-fa-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-fa-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-fa-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-fa-document-deliverable
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-fa-information-deliverable
+  record_path: entities/v1-alpha/process/fa-operate/dea:information-asset-fa-information-deliverable/dea:information-asset-fa-information-deliverable.yaml
+  readme_path: entities/v1-alpha/process/fa-operate/dea:information-asset-fa-information-deliverable/README.md
+  consumption_form: report
+  state: canonical
+  classification: deferred
+  grounding_family: process
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-fa-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-fa-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-fa-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-fa-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-fa-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-fa-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-fa-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-fa-information-deliverable
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-ge-document-deliverable
+  record_path: entities/v1-alpha/process/ge-operate/dea:information-asset-ge-document-deliverable/dea:information-asset-ge-document-deliverable.yaml
+  readme_path: entities/v1-alpha/process/ge-operate/dea:information-asset-ge-document-deliverable/README.md
+  consumption_form: document
+  state: canonical
+  classification: deferred
+  grounding_family: process
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ge-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ge-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ge-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ge-document-deliverable
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-ge-information-deliverable
+  record_path: entities/v1-alpha/process/ge-operate/dea:information-asset-ge-information-deliverable/dea:information-asset-ge-information-deliverable.yaml
+  readme_path: entities/v1-alpha/process/ge-operate/dea:information-asset-ge-information-deliverable/README.md
+  consumption_form: report
+  state: canonical
+  classification: deferred
+  grounding_family: process
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ge-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ge-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ge-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ge-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ge-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ge-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-ge-information-deliverable
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-market-forecast
+  record_path: entities/v1-alpha/ungrounded/m/dea:information-asset-market-forecast/dea:information-asset-market-forecast.yaml
+  readme_path: entities/v1-alpha/ungrounded/m/dea:information-asset-market-forecast/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-market-statistics
+  record_path: entities/v1-alpha/ungrounded/m/dea:information-asset-market-statistics/dea:information-asset-market-statistics.yaml
+  readme_path: entities/v1-alpha/ungrounded/m/dea:information-asset-market-statistics/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-marketing-performance
+  record_path: entities/v1-alpha/ungrounded/m/dea:information-asset-marketing-performance/dea:information-asset-marketing-performance.yaml
+  readme_path: entities/v1-alpha/ungrounded/m/dea:information-asset-marketing-performance/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: partially_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-metamodel-conformance-report
+  record_path: entities/v1-alpha/ungrounded/m/dea:information-asset-metamodel-conformance-report/dea:information-asset-metamodel-conformance-report.yaml
+  readme_path: entities/v1-alpha/ungrounded/m/dea:information-asset-metamodel-conformance-report/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: partially_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-metamodel-explorer-graph
+  record_path: entities/v1-alpha/ungrounded/m/dea:information-asset-metamodel-explorer-graph/dea:information-asset-metamodel-explorer-graph.yaml
+  readme_path: entities/v1-alpha/ungrounded/m/dea:information-asset-metamodel-explorer-graph/README.md
+  consumption_form: dashboard
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-metric-measure
+  record_path: entities/v1-alpha/ungrounded/m/dea:information-asset-metric-measure/dea:information-asset-metric-measure.yaml
+  readme_path: entities/v1-alpha/ungrounded/m/dea:information-asset-metric-measure/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-party-bill
+  record_path: entities/v1-alpha/ungrounded/p/dea:information-asset-party-bill/dea:information-asset-party-bill.yaml
+  readme_path: entities/v1-alpha/ungrounded/p/dea:information-asset-party-bill/README.md
+  consumption_form: document
+  state: canonical
+  classification: dea:information-class-pii
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-pii
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-party-billing-statistic
+  record_path: entities/v1-alpha/ungrounded/p/dea:information-asset-party-billing-statistic/dea:information-asset-party-billing-statistic.yaml
+  readme_path: entities/v1-alpha/ungrounded/p/dea:information-asset-party-billing-statistic/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-pci
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-pci
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-party-demographic
+  record_path: entities/v1-alpha/ungrounded/p/dea:information-asset-party-demographic/dea:information-asset-party-demographic.yaml
+  readme_path: entities/v1-alpha/ungrounded/p/dea:information-asset-party-demographic/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-pii
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-pii
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-performance
+  record_path: entities/v1-alpha/ungrounded/p/dea:information-asset-performance/dea:information-asset-performance.yaml
+  readme_path: entities/v1-alpha/ungrounded/p/dea:information-asset-performance/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-performance-category
+  record_path: entities/v1-alpha/ungrounded/p/dea:information-asset-performance-category/dea:information-asset-performance-category.yaml
+  readme_path: entities/v1-alpha/ungrounded/p/dea:information-asset-performance-category/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-performance-collection
+  record_path: entities/v1-alpha/ungrounded/p/dea:information-asset-performance-collection/dea:information-asset-performance-collection.yaml
+  readme_path: entities/v1-alpha/ungrounded/p/dea:information-asset-performance-collection/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-performance-info
+  record_path: entities/v1-alpha/ungrounded/p/dea:information-asset-performance-info/dea:information-asset-performance-info.yaml
+  readme_path: entities/v1-alpha/ungrounded/p/dea:information-asset-performance-info/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-performance-monitoring
+  record_path: entities/v1-alpha/ungrounded/p/dea:information-asset-performance-monitoring/dea:information-asset-performance-monitoring.yaml
+  readme_path: entities/v1-alpha/ungrounded/p/dea:information-asset-performance-monitoring/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-performance-production
+  record_path: entities/v1-alpha/ungrounded/p/dea:information-asset-performance-production/dea:information-asset-performance-production.yaml
+  readme_path: entities/v1-alpha/ungrounded/p/dea:information-asset-performance-production/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-performance-threshold
+  record_path: entities/v1-alpha/ungrounded/p/dea:information-asset-performance-threshold/dea:information-asset-performance-threshold.yaml
+  readme_path: entities/v1-alpha/ungrounded/p/dea:information-asset-performance-threshold/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-pr-document-deliverable
+  record_path: entities/v1-alpha/process/pr-operate/dea:information-asset-pr-document-deliverable/dea:information-asset-pr-document-deliverable.yaml
+  readme_path: entities/v1-alpha/process/pr-operate/dea:information-asset-pr-document-deliverable/README.md
+  consumption_form: document
+  state: canonical
+  classification: deferred
+  grounding_family: process
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-pr-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-pr-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-pr-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-pr-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-pr-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-pr-document-deliverable
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-pr-information-deliverable
+  record_path: entities/v1-alpha/process/pr-operate/dea:information-asset-pr-information-deliverable/dea:information-asset-pr-information-deliverable.yaml
+  readme_path: entities/v1-alpha/process/pr-operate/dea:information-asset-pr-information-deliverable/README.md
+  consumption_form: report
+  state: canonical
+  classification: deferred
+  grounding_family: process
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-pr-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-pr-information-deliverable
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-pv-document-deliverable
+  record_path: entities/v1-alpha/process/pv-operate/dea:information-asset-pv-document-deliverable/dea:information-asset-pv-document-deliverable.yaml
+  readme_path: entities/v1-alpha/process/pv-operate/dea:information-asset-pv-document-deliverable/README.md
+  consumption_form: document
+  state: canonical
+  classification: deferred
+  grounding_family: process
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-pv-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-pv-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-pv-document-deliverable
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-pv-information-deliverable
+  record_path: entities/v1-alpha/process/pv-operate/dea:information-asset-pv-information-deliverable/dea:information-asset-pv-information-deliverable.yaml
+  readme_path: entities/v1-alpha/process/pv-operate/dea:information-asset-pv-information-deliverable/README.md
+  consumption_form: report
+  state: canonical
+  classification: deferred
+  grounding_family: process
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-pv-information-deliverable
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-ra-assessment
+  record_path: entities/v1-alpha/ungrounded/r/dea:information-asset-ra-assessment/dea:information-asset-ra-assessment.yaml
+  readme_path: entities/v1-alpha/ungrounded/r/dea:information-asset-ra-assessment/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-ra-key-performance-indicator
+  record_path: entities/v1-alpha/ungrounded/r/dea:information-asset-ra-key-performance-indicator/dea:information-asset-ra-key-performance-indicator.yaml
+  readme_path: entities/v1-alpha/ungrounded/r/dea:information-asset-ra-key-performance-indicator/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-pii
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-pii
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-resource-performance
+  record_path: entities/v1-alpha/ungrounded/r/dea:information-asset-resource-performance/dea:information-asset-resource-performance.yaml
+  readme_path: entities/v1-alpha/ungrounded/r/dea:information-asset-resource-performance/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: partially_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-resource-statistical
+  record_path: entities/v1-alpha/ungrounded/r/dea:information-asset-resource-statistical/dea:information-asset-resource-statistical.yaml
+  readme_path: entities/v1-alpha/ungrounded/r/dea:information-asset-resource-statistical/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-sales-forecast
+  record_path: entities/v1-alpha/ungrounded/s/dea:information-asset-sales-forecast/dea:information-asset-sales-forecast.yaml
+  readme_path: entities/v1-alpha/ungrounded/s/dea:information-asset-sales-forecast/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-confidential
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-confidential
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-sd-document-deliverable
+  record_path: entities/v1-alpha/process/sd-operate/dea:information-asset-sd-document-deliverable/dea:information-asset-sd-document-deliverable.yaml
+  readme_path: entities/v1-alpha/process/sd-operate/dea:information-asset-sd-document-deliverable/README.md
+  consumption_form: document
+  state: canonical
+  classification: deferred
+  grounding_family: process
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: partially_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-sd-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-sd-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-sd-document-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-sd-document-deliverable
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: low
+- entity_id: dea:information-asset-sd-information-deliverable
+  record_path: entities/v1-alpha/process/sd-operate/dea:information-asset-sd-information-deliverable/dea:information-asset-sd-information-deliverable.yaml
+  readme_path: entities/v1-alpha/process/sd-operate/dea:information-asset-sd-information-deliverable/README.md
+  consumption_form: report
+  state: canonical
+  classification: deferred
+  grounding_family: process
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: evidence_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: partially_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-sd-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-sd-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-sd-information-deliverable
+  - predicate: produces
+    state: asserted
+    target_id: dea:information-asset-sd-information-deliverable
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - consumption_and_usage
+  - decision_relevance
+  - classification_and_handling
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-service-performance
+  record_path: entities/v1-alpha/ungrounded/s/dea:information-asset-service-performance/dea:information-asset-service-performance.yaml
+  readme_path: entities/v1-alpha/ungrounded/s/dea:information-asset-service-performance/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: partially_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: partially_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-service-statistical-info
+  record_path: entities/v1-alpha/ungrounded/s/dea:information-asset-service-statistical-info/dea:information-asset-service-statistical-info.yaml
+  readme_path: entities/v1-alpha/ungrounded/s/dea:information-asset-service-statistical-info/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-statistics
+  record_path: entities/v1-alpha/ungrounded/s/dea:information-asset-statistics/dea:information-asset-statistics.yaml
+  readme_path: entities/v1-alpha/ungrounded/s/dea:information-asset-statistics/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
+- entity_id: dea:information-asset-trouble-ticket
+  record_path: entities/v1-alpha/ungrounded/t/dea:information-asset-trouble-ticket/dea:information-asset-trouble-ticket.yaml
+  readme_path: entities/v1-alpha/ungrounded/t/dea:information-asset-trouble-ticket/README.md
+  consumption_form: report
+  state: canonical
+  classification: dea:information-class-internal
+  grounding_family: ungrounded
+  dimensions:
+    identity_and_authority: evidence_documented
+    semantic_definition: evidence_documented
+    business_relevance: not_documented
+    information_scope: not_documented
+    consumption_and_usage: partially_documented
+    decision_relevance: not_documented
+    relationships_and_dependencies: evidence_documented
+    classification_and_handling: evidence_documented
+    evidence_and_provenance: evidence_documented
+    quality_and_limitations: not_documented
+    ownership_and_governance: steward_validated
+    lifecycle_and_change: evidence_documented
+  relationship_findings:
+  - predicate: maps-to
+    state: asserted
+    target_id: dea:information-class-internal
+  - predicate: derived-from (Data Entity)
+    state: pending
+    note: dea-catalog-data-entities has no canonical ids yet; absence is honest per FOUNDATIONS D-9
+  documentation_gaps:
+  - business_relevance
+  - information_scope
+  - consumption_and_usage
+  - decision_relevance
+  - quality_and_limitations
+  remediation_priority: high
