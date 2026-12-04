@@ -42,7 +42,7 @@ flowchart LR
     BO["Business Object\nReal-world entity of interest"]
     BP["Business Process\nDeclares information inputs / outputs"]
 
-    DE -. "derived-from · conditional" .-> IA
+    IA -. "derived-from · conditional" .-> DE
     IA -->|"maps-to"| IC
     BP -->|"produces / consumes where asserted"| IA
     IM ---|"conceptual boundary only"| IA
