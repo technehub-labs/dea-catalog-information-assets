@@ -2,9 +2,9 @@ catalog:
   abbreviation: IA
   counts:
     candidates: 0
-    canonical: 241
-    entities: 241
-    open_change_requests: 9
+    canonical: 268
+    entities: 268
+    open_change_requests: 10
     research_files: 0
     retired: 0
   cross_cutting:
@@ -1935,6 +1935,303 @@ catalog:
     version: 1.0.0
   - candidate_count: 0
     canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-6atff5
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-6atff5/dea:information-asset-process-deliverable-pr-improve-6atff5.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-confirm-3zzrfc
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-confirm-3zzrfc/dea:information-asset-process-deliverable-pr-improve-confirm-3zzrfc.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-confirm-82gaet
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-confirm-82gaet/dea:information-asset-process-deliverable-pr-improve-confirm-82gaet.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-confirm-dv2jkc
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-confirm-dv2jkc/dea:information-asset-process-deliverable-pr-improve-confirm-dv2jkc.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-confirm-jxzghv
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-confirm-jxzghv/dea:information-asset-process-deliverable-pr-improve-confirm-jxzghv.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-intake-d2uj2a
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-intake-d2uj2a/dea:information-asset-process-deliverable-pr-improve-intake-d2uj2a.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-intake-fa8kpz
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-intake-fa8kpz/dea:information-asset-process-deliverable-pr-improve-intake-fa8kpz.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-intake-r4eht8
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-intake-r4eht8/dea:information-asset-process-deliverable-pr-improve-intake-r4eht8.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-intake-w8y6sv
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-intake-w8y6sv/dea:information-asset-process-deliverable-pr-improve-intake-w8y6sv.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-jg6bv4
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-jg6bv4/dea:information-asset-process-deliverable-pr-improve-jg6bv4.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-k6eb79
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-k6eb79/dea:information-asset-process-deliverable-pr-improve-k6eb79.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-k8phkn
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-k8phkn/dea:information-asset-process-deliverable-pr-improve-k8phkn.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-p988q3
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-p988q3/dea:information-asset-process-deliverable-pr-improve-p988q3.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-record-btgbbm
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-record-btgbbm/dea:information-asset-process-deliverable-pr-improve-record-btgbbm.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-record-fas3fm
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-record-fas3fm/dea:information-asset-process-deliverable-pr-improve-record-fas3fm.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-record-q6edff
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-record-q6edff/dea:information-asset-process-deliverable-pr-improve-record-q6edff.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-record-y23h5d
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-record-y23h5d/dea:information-asset-process-deliverable-pr-improve-record-y23h5d.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-t6uvan
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-t6uvan/dea:information-asset-process-deliverable-pr-improve-t6uvan.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-transform-25stkv
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-transform-25stkv/dea:information-asset-process-deliverable-pr-improve-transform-25stkv.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-transform-u2f7rw
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-transform-u2f7rw/dea:information-asset-process-deliverable-pr-improve-transform-u2f7rw.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-transform-uhh9q7
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-transform-uhh9q7/dea:information-asset-process-deliverable-pr-improve-transform-uhh9q7.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-transform-x9vkdr
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-transform-x9vkdr/dea:information-asset-process-deliverable-pr-improve-transform-x9vkdr.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-verify-4yua6g
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-verify-4yua6g/dea:information-asset-process-deliverable-pr-improve-verify-4yua6g.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-verify-hqjuue
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-verify-hqjuue/dea:information-asset-process-deliverable-pr-improve-verify-hqjuue.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-verify-mzgnam
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-verify-mzgnam/dea:information-asset-process-deliverable-pr-improve-verify-mzgnam.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-verify-wnyvwa
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-verify-wnyvwa/dea:information-asset-process-deliverable-pr-improve-verify-wnyvwa.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
+    id: dea:information-asset-process-deliverable-pr-improve-zpb8e3
+    last_modified: '2026-12-04'
+    lifecycle_status: active
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-zpb8e3/dea:information-asset-process-deliverable-pr-improve-zpb8e3.yaml
+    research_count: 0
+    retired_count: 0
+    state: canonical
+    type: InformationAsset
+    version: 1.0.0
+  - candidate_count: 0
+    canonical_count: 1
     id: dea:information-asset-process-deliverable-pr-operate-2d88cr
     last_modified: '2026-12-04'
     lifecycle_status: active
@@ -3198,6 +3495,87 @@ catalog:
   - entity_id: dea:information-asset-process-deliverable-pr-design-zst46t
     files: []
     path: entities/v1-alpha/process/pr-design/dea:information-asset-process-deliverable-pr-design-zst46t/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-6atff5
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-6atff5/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-confirm-3zzrfc
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-confirm-3zzrfc/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-confirm-82gaet
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-confirm-82gaet/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-confirm-dv2jkc
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-confirm-dv2jkc/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-confirm-jxzghv
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-confirm-jxzghv/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-intake-d2uj2a
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-intake-d2uj2a/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-intake-fa8kpz
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-intake-fa8kpz/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-intake-r4eht8
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-intake-r4eht8/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-intake-w8y6sv
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-intake-w8y6sv/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-jg6bv4
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-jg6bv4/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-k6eb79
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-k6eb79/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-k8phkn
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-k8phkn/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-p988q3
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-p988q3/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-record-btgbbm
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-record-btgbbm/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-record-fas3fm
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-record-fas3fm/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-record-q6edff
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-record-q6edff/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-record-y23h5d
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-record-y23h5d/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-t6uvan
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-t6uvan/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-transform-25stkv
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-transform-25stkv/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-transform-u2f7rw
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-transform-u2f7rw/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-transform-uhh9q7
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-transform-uhh9q7/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-transform-x9vkdr
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-transform-x9vkdr/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-verify-4yua6g
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-verify-4yua6g/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-verify-hqjuue
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-verify-hqjuue/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-verify-mzgnam
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-verify-mzgnam/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-verify-wnyvwa
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-verify-wnyvwa/research/
+  - entity_id: dea:information-asset-process-deliverable-pr-improve-zpb8e3
+    files: []
+    path: entities/v1-alpha/process/pr-improve/dea:information-asset-process-deliverable-pr-improve-zpb8e3/research/
   - entity_id: dea:information-asset-process-deliverable-pr-operate-2d88cr
     files: []
     path: entities/v1-alpha/process/pr-operate/dea:information-asset-process-deliverable-pr-operate-2d88cr/research/
