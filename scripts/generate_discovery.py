@@ -65,8 +65,9 @@ def build_projection(root: Path) -> dict[str, Any]:
         if not isinstance(inventory, dict):
             raise ValueError("CATALOG.yaml: entity entry must be a mapping")
         canonical_count = inventory.get("canonical_count", 0)
+        retired_count = inventory.get("retired_count", 0)
         state = inventory.get("state")
-        if canonical_count <= 0 or state not in {"canonical", "retired"}:
+        if (canonical_count <= 0 and retired_count <= 0) or state not in {"canonical", "retired"}:
             continue
 
         entity_id = inventory.get("id")
