@@ -1,0 +1,94 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://technehub-labs.github.io/dea-catalog-information-assets/schemas/discovery-index.schema.json",
+  "title": "Information Asset Discovery Index",
+  "description": "Generated navigation projection derived from CATALOG.yaml and canonical Information Asset YAML. Not a canonical data authority.",
+  "type": "object",
+  "required": ["schema_version", "catalog_id", "generated_from", "counts", "facets", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "catalog_id": { "type": "string", "minLength": 1 },
+    "generated_from": { "type": "string", "const": "CATALOG.yaml" },
+    "counts": {
+      "type": "object",
+      "required": ["entries", "relationships"],
+      "additionalProperties": false,
+      "properties": {
+        "entries": { "type": "integer", "minimum": 0 },
+        "relationships": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "facets": {
+      "type": "object",
+      "required": ["consumption_form", "lifecycle_status", "state", "grounding_family", "tags", "relationship_type"],
+      "additionalProperties": false,
+      "properties": {
+        "consumption_form": { "$ref": "#/definitions/facet_values" },
+        "lifecycle_status": { "$ref": "#/definitions/facet_values" },
+        "state": { "$ref": "#/definitions/facet_values" },
+        "grounding_family": { "$ref": "#/definitions/facet_values" },
+        "tags": { "$ref": "#/definitions/facet_values" },
+        "relationship_type": { "$ref": "#/definitions/facet_values" }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/discovery_entry" }
+    }
+  },
+  "definitions": {
+    "facet_values": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["value", "count"],
+        "additionalProperties": false,
+        "properties": {
+          "value": { "type": "string", "minLength": 1 },
+          "count": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "discovery_entry": {
+      "type": "object",
+      "required": ["id", "name", "type", "version", "lifecycle_status", "tags", "state", "path", "grounding_family", "evidence_source_kinds", "relationships"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^dea:information-asset-[a-z0-9-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "description": { "type": "string", "maxLength": 2000 },
+        "type": { "type": "string", "const": "InformationAsset" },
+        "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+        "lifecycle_status": { "type": "string", "enum": ["proposed", "planned", "active", "deprecated", "retired"] },
+        "consumption_form": { "type": "string", "enum": ["report", "dashboard", "document", "feed", "other"] },
+        "tags": { "type": "array", "uniqueItems": true, "items": { "type": "string" } },
+        "state": { "type": "string", "enum": ["canonical", "retired"] },
+        "path": { "type": "string", "pattern": "^entities/v1-alpha/.+\\.yaml$" },
+        "grounding_family": { "type": "string", "enum": ["process", "capability", "ungrounded"] },
+        "evidence_source_kinds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "enum": ["repository-path", "system-of-record", "published-document"] }
+        },
+        "admission_stage": { "type": "string", "enum": ["candidate", "corroborated", "reviewed", "canonical"] },
+        "relationships": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/discovery_relationship" }
+        }
+      }
+    },
+    "discovery_relationship": {
+      "type": "object",
+      "required": ["source_id", "target_id", "relationship_type"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string" },
+        "source_id": { "type": "string", "minLength": 1 },
+        "target_id": { "type": "string", "minLength": 1 },
+        "relationship_type": { "type": "string", "minLength": 1 },
+        "direction": { "type": "string", "enum": ["source-to-target"] }
+      }
+    }
+  }
+}
