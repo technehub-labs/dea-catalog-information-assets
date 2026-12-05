@@ -81,7 +81,7 @@ At the current committed index:
 |---|---:|
 | Canonical Information Assets | **4,198** |
 | Canonical entity entries | **4,198** |
-| Open change requests | **24** |
+| Open change requests | **25** |
 
 These values describe the committed index, not a claim that every proposed admission CR has landed. The change-request register distinguishes proposed work from merged admissions.
 
@@ -262,7 +262,7 @@ A proposed CR or discovery candidate is not canonical until its admission change
 
 The catalogue is populated and maintained through governed change requests. The committed generated index is the current inventory source; the CR register is the source for admission history and proposal status.
 
-- Current index: **4,198 canonical Information Assets** and **24 open change requests** as recorded in committed `CATALOG.yaml`.
+- Current index: **4,198 canonical Information Assets** and **25 open change requests** as recorded in committed `CATALOG.yaml`.
 - Current admission and proposal state: [change-request register](./change-requests/README.md).
 - Catalogue method: [FOUNDATIONS.md](./docs/FOUNDATIONS.md).
 - Record documentation contract: [RECORD-STANDARD.md](./docs/RECORD-STANDARD.md).
