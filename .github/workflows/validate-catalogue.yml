@@ -73,3 +73,9 @@ jobs:
         run: |
           set -euo pipefail
           python3 scripts/check_crosswalk.py
+
+      - name: "Step 8: Discovery projection freshness and fidelity"
+        run: |
+          set -euo pipefail
+          python3 scripts/generate_discovery.py --check --schema schemas/discovery-index.schema.json
+          python3 scripts/check_discovery_index.py --strict --schema schemas/discovery-index.schema.json
