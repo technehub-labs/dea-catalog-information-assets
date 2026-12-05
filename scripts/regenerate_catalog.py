@@ -543,29 +543,46 @@ def build_research_registers(entities: list[dict[str, Any]], catalog_root: Path)
 
 
 def count_open_change_requests(catalog_root: Path) -> int:
-    """Count CR-*.md files in change-requests/ whose status is not terminal.
+    """Count non-terminal CRs from the governed change-request register.
 
-    Parses the first Status line in the file head (first 30 lines); both
-    house metadata shapes parse (CR-ECF-011). Files without a parsable
-    status are conservatively counted as open.
+    The register is the current status projection. Individual CR documents
+    preserve their original proposal metadata and are not rewritten merely
+    because an implementation later lands. Only linked CR rows in the
+    register are counted; repeated rows for the same CR are deduplicated.
     """
     cr_dir = catalog_root / "change-requests"
-    if not cr_dir.is_dir():
+    register = cr_dir / "README.md"
+    if not register.is_file():
         return 0
-    open_count = 0
-    for path in sorted(cr_dir.glob("CR-*.md")):
-        try:
-            text = path.read_text(encoding="utf-8")
-        except OSError:
-            open_count += 1
+
+    statuses: dict[str, str | None] = {}
+    try:
+        lines = register.read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return 0
+
+    for line in lines:
+        if not line.lstrip().startswith("|"):
             continue
-        head = "\n".join(text.splitlines()[:30])
-        token = _cr_status_token(head)
-        if token is not None and token in CLOSED_CR_STATUSES:
+        cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+        if len(cells) < 3:
             continue
-        # Proposed, Draft, unknown token, or no status line: conservative open.
-        open_count += 1
-    return open_count
+        # Count registered CR links, not free-text cross-repository notes.
+        match = re.match(r"^\[(CR-[A-Z0-9-]+)\]\(", cells[0])
+        if not match:
+            continue
+        cr_id = match.group(1)
+        token = _cr_status_token(f"**Status**: {cells[2]}")
+        if cr_id in statuses and statuses[cr_id] != token:
+            raise ValueError(
+                f"change-request register contains conflicting statuses for {cr_id}"
+            )
+        statuses[cr_id] = token
+
+    return sum(
+        1 for token in statuses.values()
+        if token is None or token not in CLOSED_CR_STATUSES
+    )
 
 
 def build_payload(

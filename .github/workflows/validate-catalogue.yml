@@ -57,6 +57,26 @@ jobs:
           set -euo pipefail
           python3 scripts/check_record_posture.py
 
+      # CATALOG.yaml is generated. On same-repository PRs, refresh and
+      # commit it before the read-only freshness gate. The register, rather
+      # than historical CR proposal headers, supplies current CR status.
+      - name: "Materialize generated CATALOG.yaml on same-repository PRs"
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GITHUB_HEAD_REF: ${{ github.head_ref }}
+        run: |
+          set -euo pipefail
+          python3 scripts/regenerate_catalog.py --schema catalog-index-schema/catalog-index-schema.json
+          if [[ -n "$(git status --short -- CATALOG.yaml)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add CATALOG.yaml
+            git commit -m "chore(CR-IA-CAT-37): refresh structural catalogue inventory"
+            git push origin "HEAD:refs/heads/${GITHUB_HEAD_REF}"
+          else
+            echo "CATALOG.yaml is already current."
+          fi
+
       - name: "Step 4: CATALOG.yaml freshness and validation"
         run: |
           set -euo pipefail

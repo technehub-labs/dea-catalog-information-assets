@@ -4,7 +4,7 @@
 |---|---|
 | **CR** | CR-IA-CAT-37 |
 | **Title** | Establish a generated discovery projection and inventory for canonical Information Assets |
-| **Status** | Proposed |
+| **Status** | In Progress (implementation PR #42 merged; generated projection and validation follow-up pending) |
 | **Layer** | Catalogue (L4 Information & Knowledge) |
 | **Programme** | Information Asset catalogue enrichment and assurance |
 | **Repository** | `technehub-labs/dea-catalog-information-assets` |
