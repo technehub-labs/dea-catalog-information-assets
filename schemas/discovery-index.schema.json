@@ -65,7 +65,7 @@
         "tags": { "type": "array", "uniqueItems": true, "items": { "type": "string" } },
         "state": { "type": "string", "enum": ["canonical", "retired"] },
         "path": { "type": "string", "pattern": "^entities/v1-alpha/.+\\.yaml$" },
-        "grounding_family": { "type": "string", "enum": ["process", "capability", "ungrounded"] },
+        "grounding_family": { "type": "string", "enum": ["process", "capability", "metric", "ungrounded"] },
         "evidence_source_kinds": {
           "type": "array",
           "uniqueItems": true,
