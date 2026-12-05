@@ -23,7 +23,7 @@ DEFAULT_SCHEMA = "schemas/discovery-index.schema.json"
 RELATIONSHIP_FIELDS = (
     "id", "source_id", "target_id", "relationship_type", "direction"
 )
-GROUNDING_FAMILIES = {"process", "capability", "ungrounded"}
+GROUNDING_FAMILIES = {"process", "capability", "metric", "ungrounded"}
 
 
 def load_yaml(path: Path) -> dict[str, Any]:
