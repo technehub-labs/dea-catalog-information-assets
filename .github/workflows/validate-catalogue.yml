@@ -1,5 +1,8 @@
 name: validate-catalogue
 
+permissions:
+  contents: write
+
 # The catalogue gates (CR-IA-CAT-01..04): parse, pointer, posture, CATALOG
 # freshness, schema projection + record validation, record documentation,
 # classification crosswalk.
@@ -23,6 +26,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
 
       # The regenerator embeds remote.origin.url in CATALOG.yaml's
       # repository field. Canonicalize to the .git form so the committed
@@ -73,3 +77,34 @@ jobs:
         run: |
           set -euo pipefail
           python3 scripts/check_crosswalk.py
+
+      - name: "Step 8: Generate discovery projection"
+        run: |
+          set -euo pipefail
+          python3 scripts/generate_discovery.py --schema schemas/discovery-index.schema.json
+
+      # DISCOVERY.yaml is generated from canonical records and CATALOG.yaml.
+      # On same-repository PRs, commit the deterministic output to the PR
+      # branch so the projection and its source changes remain reviewable
+      # together. Fork PRs remain read-only.
+      - name: "Step 9: Commit generated discovery projection"
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GITHUB_HEAD_REF: ${{ github.head_ref }}
+        run: |
+          set -euo pipefail
+          if [[ -n "$(git status --short -- DISCOVERY.yaml)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add DISCOVERY.yaml
+            git commit -m "chore(CR-IA-CAT-37): regenerate discovery index"
+            git push origin "HEAD:refs/heads/${GITHUB_HEAD_REF}"
+          else
+            echo "DISCOVERY.yaml is already current."
+          fi
+
+      - name: "Step 10: Discovery projection freshness and fidelity"
+        run: |
+          set -euo pipefail
+          python3 scripts/generate_discovery.py --check --schema schemas/discovery-index.schema.json
+          python3 scripts/check_discovery_index.py --strict --schema schemas/discovery-index.schema.json
