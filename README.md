@@ -87,10 +87,11 @@ These values describe the committed index, not a claim that every proposed admis
 
 **Discovery routes**
 
-- **By canonical identifier:** use the entity ID and path in `CATALOG.yaml`.
-- **By grounding family:** browse `entities/v1-alpha/process/` for process-grounded assets and `entities/v1-alpha/ungrounded/` for records without an admitted canonical lineage target.
-- **By consumption form, classification or relationship:** inspect canonical YAML; the index is a navigation projection, not a replacement for the record.
-- **By governance state:** consult the [change-request register](./change-requests/README.md) and individual CRs.
+- **Structural inventory:** use [`CATALOG.yaml`](./CATALOG.yaml) for canonical IDs, record paths, structural state and catalogue counts.
+- **Discovery projection:** use [`DISCOVERY.yaml`](./DISCOVERY.yaml) to search by name and description, filter by consumption form, tags, lifecycle, grounding family and asserted relationship type, and resolve the canonical record path.
+- **Discovery guidance:** see [`docs/DISCOVERY.md`](./docs/DISCOVERY.md) for audience-specific discovery routes, local commands and projection semantics.
+- **Canonical authority:** always resolve the path and consult the canonical YAML and record README before relying on entity attributes, evidence, governance or relationship semantics. The projection is generated navigation data, not a second source of truth.
+- **Governance state:** consult the [change-request register](./change-requests/README.md) and individual CRs.
 
 ## 5. Information Asset Record
 
