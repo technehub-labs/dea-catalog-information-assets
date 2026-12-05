@@ -24,7 +24,7 @@ The generator reads each canonical/retired record path from `CATALOG.yaml` and p
 
 Each entry contains the canonical ID, name, type, version, lifecycle status, optional description and consumption form, tags, structural catalogue state, canonical record path, path-derived grounding family, evidence source kinds, latest admission-ladder stage and asserted relationship identity/direction fields.
 
-`grounding_family` is derived only from the first path segment below `entities/v1-alpha/`. It describes repository organization, not ECF coordinates, classification, semantic domain or lineage.
+`grounding_family` is derived only from the first path segment below `entities/v1-alpha/`. The current governed storage families are `process`, `capability`, `metric` and `ungrounded`. This is a path-derived navigation value, not an exhaustive semantic taxonomy; adding a new storage family requires updating the projection schema and generator together. It describes repository organization, not ECF coordinates, classification, semantic domain or lineage.
 
 `admission_stage` is the last stage recorded in `provenance.ladder_passage`. It is not lifecycle status and does not independently validate evidence. `evidence_source_kinds` identifies declared source categories; it does not prove source existence or sufficiency.
 
