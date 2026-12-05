@@ -568,7 +568,7 @@ def count_open_change_requests(catalog_root: Path) -> int:
         if len(cells) < 3:
             continue
         # Count registered CR links, not free-text cross-repository notes.
-        match = re.match(r"^\\[(CR-[A-Z0-9-]+)\\]\\(", cells[0])
+        match = re.match(r"^\[(CR-[A-Z0-9-]+)\]\(", cells[0])
         if not match:
             continue
         cr_id = match.group(1)
