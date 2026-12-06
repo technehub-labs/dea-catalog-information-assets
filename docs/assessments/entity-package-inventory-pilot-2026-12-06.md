@@ -64,6 +64,8 @@ PR #50's `validate-catalogue` run completed successfully. Its entity-package gat
 
 The four-family pilot dispositions remain: one metric source pointer admitted; process, capability and ungrounded candidates did not justify optional package components on the evidence inspected. The one-per-family sample is not a prevalence study and does not justify blanket migration.
 
+The seven-record targeted expansion and its source-verification dispositions are documented in [Targeted Entity Package Pilot Expansion](entity-package-pilot-expansion-2026-12-06.md). It supplements the four-family pilot below and does not change the census or establish population-wide prevalence.
+
 ## 3. Existing assessment evidence
 
 The prior CR-IA-CAT-13 assessment and CR-IA-CAT-14 migration report remain useful historical evidence, but their baseline was 58 records and predates the current 4,198-record population. They must not be extrapolated as if they assessed the present population.
