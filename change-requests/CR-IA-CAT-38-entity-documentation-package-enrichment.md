@@ -4,7 +4,7 @@
 |---|---|
 | **CR** | CR-IA-CAT-38 |
 | **Title** | Entity documentation package enrichment and artefact conventions |
-| **Status** | In Progress (PR #49; inventory/pilot in #47) |
+| **Status** | In Progress (PR #51; PR #50 validator baseline merged) |
 | **Layer** | Catalogue (L4 Information & Knowledge) |
 | **Programme** | Information Asset catalogue enrichment and assurance |
 | **Repository** | `technehub-labs/dea-catalog-information-assets` |
@@ -164,6 +164,6 @@ The implementation should extend, not weaken, the existing documentation validat
 
 CR-IA-CAT-38 is now In Progress. PR #47 established the package inventory and representative four-family source assessment. PR #49 integrates the metric specification-reference pilot with the package standard, template and convention decision report. This does not constitute semantic certification of the 4,198 packages or approval of a blanket migration.
 
-PR #50 implements the deterministic package validator and regression tests, and wires the new gate into the catalogue workflow after the existing CR-14 Gate 6. Its execution results are the next acceptance checkpoint. The validator is limited to structural conformance; it does not certify semantic correctness, evidence sufficiency, source currentness, rights or domain interpretation. Migration remains conditional on measured findings. Any change to canonical entity data or semantic relationships must be raised and reviewed separately.
+PR #50 is merged. Its catalogue workflow completed successfully: the entity-package validator examined 4,198 packages with zero findings, all five regression tests passed, and the existing catalogue, crosswalk and discovery checks remained green. The current-main census records one optional `specification/` component (the metric source pointer from PR #49) and no other optional components. These results establish structural conformance only; they do not certify semantic correctness, evidence sufficiency, source currentness, rights or domain interpretation. The four-family pilot has one admitted pointer and three no-component dispositions. It does not establish population-wide enrichment needs or authorise blanket migration. The next work is a targeted, evidence-led expansion of the pilot and explicit disposition of unresolved source/relationship questions. Any change to canonical entity data or semantic relationships must be raised and reviewed separately.
 
 The existing package structure and canonical YAML remain authoritative under the current repository governance. CR-38 enriches how supporting information is organised and consumed; it does not create a second entity model.
