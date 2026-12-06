@@ -162,7 +162,7 @@ Extend the existing documentation gate without weakening CR-IA-CAT-14 checks. Im
 
 ### 9.1 Deterministic structural checks
 
-The validator may enforce:
+The deterministic implementation is maintained in [scripts/check_entity_packages.py](../scripts/check_entity_packages.py), invoked after Gate 6 by the catalogue workflow. Its scope and regression coverage are recorded in [the validator implementation assessment](./assessments/entity-package-validator-2026-12-06.md). It enforces:
 
 1. Every canonical package retains the four mandatory baseline files.
 2. Package directory ID, YAML ID and README identity remain consistent.
