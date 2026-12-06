@@ -9,7 +9,7 @@
 
 The repository contains **4,198 canonical YAML records in 4,198 distinct package directories**. All four storage families are present. The mandatory CR-IA-CAT-14 package baseline is complete across the census: every package contains its canonical YAML, root `README.md`, `evidence/README.md` and `references/README.md`.
 
-No package currently contains any of the CR-38 optional components inventoried below. This confirms that the next work is not a mass conversion of existing supporting artefacts. It is a targeted assessment of authoritative source availability, whether optional material would add real consumer value, and what the package conventions should require when such material exists.
+The initial pre-pilot census found no optional CR-38 components. PR #49 subsequently admitted one evidence-backed `specification/` source-pointer component for the 3 D Secure Pass Rate metric package. The current-main remeasurement and validator result are recorded in §2.1 below. This remains a targeted enrichment, not a mass conversion of existing supporting artefacts.
 
 ## 2. Structural census
 
@@ -39,9 +39,30 @@ No package currently contains any of the CR-38 optional components inventoried b
 | `governance/` | 0 |
 | `evidence/sources/` | 0 |
 
-**Interpretation:** zero optional directories is not a conformance failure. CR-IA-CAT-14 expressly treats these as optional and prohibits empty placeholders. The census does not establish that source artefacts do not exist elsewhere; that requires source-system and upstream-repository review.
+**Interpretation:** optional directories are not required for conformance. CR-IA-CAT-14 expressly treats them as optional and prohibits empty placeholders. The single `specification/` component is the metric source pointer admitted by PR #49; the other optional component families remain absent. The census does not establish that source artefacts do not exist elsewhere; that requires source-system and upstream-repository review.
 
-0 packages contain additional package-local files beyond the four baseline files. These are listed for classification in the next detailed pass; the presence of an additional file does not by itself make it a CR-38 supporting artefact.
+Exactly one package contains an additional package-local component file beyond the four baseline files: `specification/README.md` in the 3 D Secure Pass Rate package. No other package-local additions were found in the current tree.
+
+
+### Current-main remeasurement after PR #49 and PR #50
+
+The following remeasurement supersedes the pre-pilot optional-component counts above. It was taken from the merged `main` tree at commit `ba5525a9f8273407ce8a4c98e8c91580c30b9284` (PR #50 merge, 2026-12-06). The recursive tree census identified 4,198 canonical package YAML files and 4,198 distinct package roots.
+
+| Check | Result |
+|---|---:|
+| Canonical package count | 4,198 |
+| Packages with root README | 4,198 (100%) |
+| Packages with evidence README | 4,198 (100%) |
+| Packages with references README | 4,198 (100%) |
+| Packages with `specification/` | 1 |
+| Packages with `usage/`, `examples/`, `diagrams/`, `governance/` | 0 |
+| Packages with `evidence/sources/` | 0 |
+
+The metric specification pointer is the sole optional component and remains a link to the upstream canonical Metric YAML; it does not reproduce the formula or other metric semantics.
+
+PR #50's `validate-catalogue` run completed successfully. Its entity-package gate reported **4,198 packages, zero findings**; all five validator regression tests passed. The same workflow also completed the existing catalogue, schema, documentation, classification crosswalk and discovery freshness/fidelity checks successfully. Discovery validation reported 4,198 entries and 8,045 relationships. This is evidence of deterministic structural conformance on the tested PR tree, not semantic certification of all packages.
+
+The four-family pilot dispositions remain: one metric source pointer admitted; process, capability and ungrounded candidates did not justify optional package components on the evidence inspected. The one-per-family sample is not a prevalence study and does not justify blanket migration.
 
 ## 3. Existing assessment evidence
 
