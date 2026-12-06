@@ -4,7 +4,7 @@
 |---|---|
 | **CR** | CR-IA-CAT-38 |
 | **Title** | Entity documentation package enrichment and artefact conventions |
-| **Status** | In Progress (PR #51; PR #50 validator baseline merged) |
+| **Status** | In Progress (PR #52; PRs #50–#51 merged) |
 | **Layer** | Catalogue (L4 Information & Knowledge) |
 | **Programme** | Information Asset catalogue enrichment and assurance |
 | **Repository** | `technehub-labs/dea-catalog-information-assets` |
@@ -164,6 +164,10 @@ The implementation should extend, not weaken, the existing documentation validat
 
 CR-IA-CAT-38 is now In Progress. PR #47 established the package inventory and representative four-family source assessment. PR #49 integrates the metric specification-reference pilot with the package standard, template and convention decision report. This does not constitute semantic certification of the 4,198 packages or approval of a blanket migration.
 
-PR #50 is merged. Its catalogue workflow completed successfully: the entity-package validator examined 4,198 packages with zero findings, all five regression tests passed, and the existing catalogue, crosswalk and discovery checks remained green. The current-main census records one optional `specification/` component (the metric source pointer from PR #49) and no other optional components. These results establish structural conformance only; they do not certify semantic correctness, evidence sufficiency, source currentness, rights or domain interpretation. The four-family pilot has one admitted pointer and three no-component dispositions. It does not establish population-wide enrichment needs or authorise blanket migration. The next work is a targeted, evidence-led expansion of the pilot and explicit disposition of unresolved source/relationship questions. Any change to canonical entity data or semantic relationships must be raised and reviewed separately.
+PR #50 is merged. Its catalogue workflow completed successfully: the entity-package validator examined 4,198 packages with zero findings, all five regression tests passed, and the existing catalogue, crosswalk and discovery checks remained green. PR #51 is also merged and reconciles the current-main inventory baseline. The census records one optional `specification/` component (the metric source pointer from PR #49) and no other optional components. These results establish structural conformance only; they do not certify semantic correctness, evidence sufficiency, source currentness, rights or domain interpretation.
+
+PR #52 records a targeted expansion of the pilot by seven additional packages, bringing the purposive sample to 11 across the four storage families. The expanded review confirms one additional bounded `specification/` pointer candidate (30-Day Readmission Rate (Deep Dive)); it does not justify usage, examples, diagrams, governance or retained evidence components in the other reviewed cases. It also records unresolved source/relationship assurance questions: candidate Task sources for active process-deliverable assets, an unresolved ABE mapping locator for AI Model, and textual but not identifier-level corroboration for the acquisition requirements input. These questions are not resolved by package structure and must not be silently converted into canonical changes.
+
+The next implementation step is a single reviewed metric specification-pointer pilot, followed by a decision on the comparison metric. Canonical evidence-reference corrections, lifecycle reconciliation and relationship changes remain separately scoped. The expanded sample is not a prevalence study and does not authorise blanket migration.
 
 The existing package structure and canonical YAML remain authoritative under the current repository governance. CR-38 enriches how supporting information is organised and consumed; it does not create a second entity model.
