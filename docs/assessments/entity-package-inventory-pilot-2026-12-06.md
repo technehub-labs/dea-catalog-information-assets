@@ -28,7 +28,7 @@ The initial pre-pilot census found no optional CR-38 components. PR #49 subseque
 | `evidence/README.md` | 4,198 | 100% |
 | `references/README.md` | 4,198 | 100% |
 
-### Optional component directory census
+### Initial optional component directory census (before PR #49)
 
 | Optional component | Packages containing it |
 |---|---:|
@@ -39,7 +39,7 @@ The initial pre-pilot census found no optional CR-38 components. PR #49 subseque
 | `governance/` | 0 |
 | `evidence/sources/` | 0 |
 
-**Interpretation:** optional directories are not required for conformance. CR-IA-CAT-14 expressly treats them as optional and prohibits empty placeholders. The single `specification/` component is the metric source pointer admitted by PR #49; the other optional component families remain absent. The census does not establish that source artefacts do not exist elsewhere; that requires source-system and upstream-repository review.
+**Interpretation:** this is the pre-pilot snapshot, before PR #49 admitted the metric specification pointer. Zero optional directories at that point was not a conformance failure: CR-IA-CAT-14 treats optional components as optional and prohibits empty placeholders. The current-main post-pilot counts are reported in §2.1. Neither census establishes that source artefacts do not exist elsewhere; that requires source-system and upstream-repository review.
 
 Exactly one package contains an additional package-local component file beyond the four baseline files: `specification/README.md` in the 3 D Secure Pass Rate package. No other package-local additions were found in the current tree.
 
