@@ -41,7 +41,7 @@ No package currently contains any of the CR-38 optional components inventoried b
 
 **Interpretation:** zero optional directories is not a conformance failure. CR-IA-CAT-14 expressly treats these as optional and prohibits empty placeholders. The census does not establish that source artefacts do not exist elsewhere; that requires source-system and upstream-repository review.
 
-4198 packages contain additional files beyond the four baseline package files in the tree snapshot. These require a follow-up classification pass to distinguish package-local retained material, nested directory markers and other content before treating them as CR-38 supporting artefacts.
+0 packages contain additional package-local files beyond the four baseline files. These are listed for classification in the next detailed pass; the presence of an additional file does not by itself make it a CR-38 supporting artefact.
 
 ## 3. Existing assessment evidence
 
