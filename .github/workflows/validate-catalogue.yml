@@ -93,7 +93,12 @@ jobs:
           set -euo pipefail
           python3 scripts/check_record_documentation.py
 
-      - name: "Step 7: Classification crosswalk"
+      - name: "Step 7: Entity package structure and navigation (CR-IA-CAT-38)"
+        run: |
+          set -euo pipefail
+          python3 scripts/check_entity_packages.py
+
+      - name: "Step 8: Classification crosswalk"
         run: |
           set -euo pipefail
           python3 scripts/check_crosswalk.py
