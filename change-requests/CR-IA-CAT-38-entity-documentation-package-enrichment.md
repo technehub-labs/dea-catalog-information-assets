@@ -4,7 +4,7 @@
 |---|---|
 | **CR** | CR-IA-CAT-38 |
 | **Title** | Entity documentation package enrichment and artefact conventions |
-| **Status** | Proposed (this PR) |
+| **Status** | In Progress (PR #49; inventory/pilot in #47) |
 | **Layer** | Catalogue (L4 Information & Knowledge) |
 | **Programme** | Information Asset catalogue enrichment and assurance |
 | **Repository** | `technehub-labs/dea-catalog-information-assets` |
@@ -162,6 +162,8 @@ The implementation should extend, not weaken, the existing documentation validat
 
 ## 12. Governance and implementation notes
 
-CR-38 is a proposal only. Implementation should begin after approval and should be split into reviewable changes: package inventory/pilot, standard and templates, validator, then measured migration. Any change to canonical entity data or semantic relationships must be raised and reviewed separately.
+CR-IA-CAT-38 is now In Progress. PR #47 established the package inventory and representative four-family source assessment. PR #49 integrates the metric specification-reference pilot with the package standard, template and convention decision report. This does not constitute semantic certification of the 4,198 packages or approval of a blanket migration.
+
+The next implementation gate is validator engineering and fixtures, after review of the package conventions. Migration remains conditional on measured findings. Any change to canonical entity data or semantic relationships must be raised and reviewed separately.
 
 The existing package structure and canonical YAML remain authoritative under the current repository governance. CR-38 enriches how supporting information is organised and consumed; it does not create a second entity model.
