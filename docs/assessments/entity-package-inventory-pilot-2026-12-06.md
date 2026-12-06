@@ -56,16 +56,22 @@ The following four candidates provide one initial package from each storage fami
 | Family | Candidate | Declared form | Initial pattern to test |
 |---|---|---|---|
 | `process` | `dea:information-asset-process-deliverable-ao-activate-bsjbfc` | report | Process-output evidence, declared `produces` relationship, and evidence navigation |
-| `capability` | `dea:information-asset-ecf-cell-agency-organization-activate` | dashboard | Capability-catalogue source, classification assertion, no direct process/data relationship |
-| `metric` | `dea:information-asset-metric-measure-3-d-secure-pass-rate` | report | Metric-source reference, specification/measure-definition potential, source resolvability |
+| `capability` | `dea:information-asset-capability-artifact-business-capability-documentation-standard` | document | Normative upstream standard as the asset's source; distinguish source document from supporting package material |
+| `metric` | `dea:information-asset-metric-measure-3-d-secure-pass-rate` | report | Resolved canonical Metric source; formula, unit, directionality and quality metadata; source-reference convention |
 | `ungrounded` | `dea:information-asset-acquisition-channel-design` | document | Process-derived evidence with explicit classification deferral and relationship interpretation requiring verification |
 
-### Candidate-specific cautions
+### Initial source-verification findings
 
-- **Process:** the source is a canonical process record in the Business Process catalogue. Inspect that source and the declared process-output context before proposing a specification or usage guide.
-- **Capability:** the cited source is a capability-catalogue classification view. Determine whether it is authoritative for the dashboard's content, or merely its discovery/intake provenance.
-- **Metric:** the evidence reference currently appears as `dea:metric-3-d-secure-pass-rate` without an owner/repository/path. Treat source resolution as an explicit pilot finding; do not silently rewrite it.
-- **Ungrounded:** the current README's relationship summary appears to show `consumes` and `produces` entries whose target is the same Information Asset. Inspect canonical YAML and the source process before interpreting these assertions. Do not repair or infer relationship endpoints within this CR-38 pilot.
+The four source checks below are a first-pass pilot, not a semantic approval of the records.
+
+| Family | Source inspection | Pilot disposition |
+|---|---|---|
+| `process` | The cited Business Process source exists and resolves to `processes:activity-ao-activate-bsjbfc`. It is an L3 Activity with `lifecycle_status: candidate`; it carries `business_purpose`, `practical_context` and a `worked_example`. Its declared output is a contribution to the parent process outcome, not a separately specified report contract. | Source is useful for process context, but does not establish report structure, access method or consumer instructions. No `specification/` or `usage/` component is justified on current evidence. Preserve the source lifecycle state in any future reference metadata. |
+| `capability` | The cited `docs/BUSINESS-CAPABILITY-DOCUMENTATION-STANDARD.md` exists and identifies itself as normative under CR-DEA-BC-41. The asset is the standard document itself, not a derivative capability-map view. | The authoritative source is already the asset. A second local specification or usage document would duplicate it; no optional component is justified. |
+| `metric` | The identifier resolves to `technehub-labs/dea-catalog-metrics:entities/v1-alpha/0-9/dea:metric-3-d-secure-pass-rate/dea:metric-3-d-secure-pass-rate.yaml`. The canonical Metric is version `1.1.0`, lifecycle `admitted`, with a formula, percent unit, directionality, classifications and quality metadata. Its upstream README still labels it a “Candidate Performance Metric”, which conflicts with the canonical YAML lifecycle. | Strong candidate for a `specification/` navigation page that points to the upstream canonical YAML without copying its formula or creating a second specification. The Information Asset's current evidence reference is only the bare identifier `dea:metric-3-d-secure-pass-rate`, not the required `owner/repo:path` form. Correcting that canonical evidence reference is outside CR-38 and needs a separate change. Link directly to the upstream YAML, not the stale README, in any pilot pointer. |
+| `ungrounded` | The cited producing process exists and declares output `out-channel-design`, “Built and validated customer acquisition channel design”, with consumer “Operate-stage channel management”. The asserted consuming process `processes:process-pr-operate-bbe384` also resolves, but its current `inputs` do not name this Information Asset or the channel design; both source process records have candidate lifecycle status. | The producing source supports the output context, but the consuming assertion is not corroborated by the inspected input declaration. Do not author a usage guide that presents this consumption as confirmed. Raise the relationship/evidence question separately; no optional component is justified yet. |
+
+**Cross-cutting result:** the four samples show why the presence of a source reference is not equivalent to source sufficiency. The metric record demonstrates a concrete specification source; the other samples currently gain more from accurate source navigation and explicit gap states than from additional package files. No canonical record or relationship was changed during this assessment.
 
 ## 5. Pilot protocol
 
