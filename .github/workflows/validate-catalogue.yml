@@ -108,7 +108,7 @@ jobs:
           set -euo pipefail
           python3 scripts/check_crosswalk.py
 
-      - name: "Step 9: Generate discovery projection"
+      - name: "Step 10: Generate discovery projection"
         run: |
           set -euo pipefail
           python3 scripts/generate_discovery.py --schema schemas/discovery-index.schema.json
@@ -117,7 +117,7 @@ jobs:
       # On same-repository PRs, commit the deterministic output to the PR
       # branch so the projection and its source changes remain reviewable
       # together. Fork PRs remain read-only.
-      - name: "Step 10: Commit generated discovery projection"
+      - name: "Step 11: Commit generated discovery projection"
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
         env:
           GITHUB_HEAD_REF: ${{ github.head_ref }}
@@ -133,7 +133,7 @@ jobs:
             echo "DISCOVERY.yaml is already current."
           fi
 
-      - name: "Step 11: Discovery projection freshness and fidelity"
+      - name: "Step 12: Discovery projection freshness and fidelity"
         run: |
           set -euo pipefail
           python3 scripts/generate_discovery.py --check --schema schemas/discovery-index.schema.json
