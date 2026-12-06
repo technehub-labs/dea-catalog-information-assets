@@ -63,13 +63,13 @@ The canonical YAML and CR-14 baseline files remain mandatory. Optional component
 | `evidence/` | Existing evidence navigation; optional `sources/` for retained source material | Retain only where permitted, useful and reproducible; otherwise cite the authoritative source |
 | `references/` | Existing relationship navigation and external references | Canonical relationship instances remain in entity YAML |
 
-The package root README remains the primary entry point and retains the CR-14 12-section contract. It should include a concise package contents/navigation section or equivalent links without changing the prescribed section order unless a separate amendment is approved.
+Each **entity-package root** `README.md` remains the primary entry point for that entity and retains the CR-IA-CAT-14 12-section contract. This is distinct from the **repository-level** `README.md`, which CR-IA-CAT-36 established as a 13-section catalogue entry point. CR-38 changes neither contract. Entity-package navigation must be incorporated without changing the 12 prescribed section headings or their order unless a separate amendment is approved.
 
 No `package.yaml` or second entity manifest is proposed at this stage. A manifest should be considered only if the pilot demonstrates a concrete machine-readable need that cannot be met by the canonical record, `CATALOG.yaml`, `DISCOVERY.yaml` and deterministic directory inspection.
 
 ## 5. Evidence and artefact conventions
 
-Every supporting artefact must make its status and authority clear. The standard should define a lightweight header or companion metadata convention appropriate to the artefact type, covering where applicable:
+Every supporting artefact must make its status and authority clear. The standard should define a lightweight header or companion metadata convention appropriate to the artefact type. Metadata obligations must be classified as **required**, **conditionally required**, **optional**, or **unknown/not documented**; a field is required only when its absence would prevent safe identification, interpretation or governance of that artefact. The convention should cover, where applicable:
 
 - title and purpose;
 - associated canonical Information Asset ID;
@@ -87,7 +87,7 @@ Evidence references do not by themselves prove evidence sufficiency, accuracy or
 
 ## 6. Package navigation and consumer experience
 
-The package root README should allow a reader to answer, or explicitly discover that the package does not yet answer:
+The entity-package root `README.md` should allow a reader to answer, or explicitly discover that the package does not yet answer:
 
 - What is this asset and what business purpose does it serve?
 - What information does it contain and what are its scope boundaries?
@@ -113,7 +113,7 @@ A staged migration is preferred over generating empty directories or rewriting a
 
 ## 8. Validation requirements
 
-The implementation should extend, not weaken, the existing documentation validator. Proposed checks include:
+The implementation should extend, not weaken, the existing documentation validator. Validation must distinguish deterministic **structural checks** from **semantic assurance** that requires steward or domain review. A passing structural gate confirms package integrity and convention compliance; it does not certify that source evidence is sufficient, that an artefact is accurate/current, or that a diagram's domain interpretation is correct. Proposed checks include:
 
 - mandatory CR-14 baseline files exist for every canonical package;
 - canonical YAML identity, README identity and package folder identity remain consistent;
@@ -155,7 +155,7 @@ The implementation should extend, not weaken, the existing documentation validat
 4. No mandatory empty directories or unsupported placeholder content are introduced.
 5. A representative pilot covers all four current storage families and multiple consumption/evidence patterns.
 6. Pilot packages have working navigation and traceable supporting artefacts where such artefacts are available.
-7. Validator checks package identity, required baseline, local links and applicable artefact conventions without weakening existing gates.
+7. Validator checks package identity, required baseline, local links and applicable artefact conventions without weakening existing gates; semantic assurance obligations remain explicit for steward/domain review.
 8. Examples and diagrams preserve semantic authority and do not infer relationships or classifications.
 9. A report records coverage, exceptions, findings and recommended migration tranches.
 10. No canonical entity or metamodel changes are made by this CR.
