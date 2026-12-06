@@ -9,7 +9,7 @@ This optional component provides a stable, package-level navigation point to the
 | Canonical Information Asset ID | `dea:information-asset-metric-measure-3-d-secure-pass-rate` |
 | Component type | Specification reference |
 | Component status | Verified source pointer |
-| Authority class | Canonical source pointer |
+| Authority class | Canonical source |
 | Purpose | Resolve the authoritative definition of the measure represented by this report |
 
 ## Authoritative specification
