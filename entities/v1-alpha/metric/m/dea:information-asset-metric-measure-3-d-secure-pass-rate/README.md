@@ -17,6 +17,8 @@
 
 The blockquote above is the canonical `description` from the YAML record, quoted verbatim. Any text below is explanatory and non-canonical.
 
+**Technical specification:** [Authoritative Metric record](../../../../../../../../technehub-labs/dea-catalog-metrics) is linked from the [specification reference](./specification/README.md). The upstream canonical Metric YAML, not this Information Asset record, owns the measure formula and unit semantics.
+
 ## Business Relevance
 
 Not documented: no business or operational concern is documented beyond the canonical description.
