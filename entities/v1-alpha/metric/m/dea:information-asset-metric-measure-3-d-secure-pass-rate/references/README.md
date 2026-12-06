@@ -11,7 +11,7 @@ Canonical entity: `dea:information-asset-metric-measure-3-d-secure-pass-rate`. R
 
 ## External references
 
-- None beyond the evidence sources cited in `../evidence/README.md`.
+- **Authoritative measure specification:** [`dea:metric-3-d-secure-pass-rate`](https://github.com/technehub-labs/dea-catalog-metrics/blob/main/entities/v1-alpha/0-9/dea:metric-3-d-secure-pass-rate/dea:metric-3-d-secure-pass-rate.yaml) in `technehub-labs/dea-catalog-metrics` (version 1.1.0, lifecycle admitted). See [the local specification reference](../specification/README.md) for source metadata and the documented README/YAML status discrepancy.
 
 ## Optional package components
 
