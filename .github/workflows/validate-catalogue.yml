@@ -98,7 +98,12 @@ jobs:
           set -euo pipefail
           python3 scripts/check_entity_packages.py
 
-      - name: "Step 8: Classification crosswalk"
+      - name: "Step 8: Entity package validator regression tests"
+        run: |
+          set -euo pipefail
+          python3 -m unittest discover -s tests -p 'test_entity_package_validator.py'
+
+      - name: "Step 9: Classification crosswalk"
         run: |
           set -euo pipefail
           python3 scripts/check_crosswalk.py
