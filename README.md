@@ -223,7 +223,10 @@ python3 scripts/check_schema.py
 # 6. Validate the 12-section record documentation
 python3 scripts/check_record_documentation.py
 
-# 7. Validate the Information Class crosswalk
+# 7. Validate entity package structure and navigation (CR-38)
+python3 scripts/check_entity_packages.py
+
+# 8. Validate the Information Class crosswalk
 python3 scripts/check_crosswalk.py
 
 # 8. Validate authorship cardinal rules
