@@ -125,7 +125,7 @@ This evidence ladder is distinct from entity `lifecycle_status` (proposed, plann
 
 ## Diagram F — Information Assets mapped to the ECF
 
-Adapted from the `dea-catalog-business-processes` ECF matrix scheme (Domain × Lifecycle Stage → cell). Each cell shows the canonical Information Assets whose storage grounding places them in that cell: `process/<domain>-<stage>/` records, plus one ECF-cell capability asset per cell (49 total, shown in the row totals as `+1`). Cell values are record counts from the committed `CATALOG.yaml`; the grid is an informative navigation view, not a normative semantic.
+Adapted from the `dea-catalog-business-processes` ECF publication scheme (Domain × Lifecycle Stage → cell), delivered as a consumable, referenceable artefact rather than an inline flowchart: the generated, self-contained poster and interactive map at [`docs/ecf-map.html`](./ecf-map.html) (open in a browser; print for the A1-landscape poster). Regenerate with `python3 scripts/generate_ecf_map.py`; it reads the committed `DISCOVERY.yaml` and embeds all data — no network resources.
 
 ```text
 ECF Cell
@@ -138,36 +138,17 @@ Lifecycle Stage
 Information Asset coverage
 ```
 
-```mermaid
-flowchart TB
-    subgraph PR["pr · Party & Relationship — 225 process (+1 cell asset)"]
-        direction LR
-        PR1["conceive · 53"] --> PR2["design · 80"] --> PR3["build · 2"] --> PR4["activate · 2"] --> PR5["operate · 31"] --> PR6["improve · 29"] --> PR7["retire · 28"]
-    end
-    subgraph AO["ao · Agency & Organization — 672 process (+1 cell asset)"]
-        direction LR
-        AO1["conceive · 106"] --> AO2["design · 137"] --> AO3["build · 79"] --> AO4["activate · 28"] --> AO5["operate · 161"] --> AO6["improve · 134"] --> AO7["retire · 27"]
-    end
-    subgraph EO["eo · Enablement & Operations — 805 process (+1 cell asset)"]
-        direction LR
-        EO1["conceive · 105"] --> EO2["design · 137"] --> EO3["build · 132"] --> EO4["activate · 28"] --> EO5["operate · 245"] --> EO6["improve · 130"] --> EO7["retire · 28"]
-    end
-    subgraph FA["fa · Finance & Accounting — 586 process (+1 cell asset)"]
-        direction LR
-        FA1["conceive · 27"] --> FA2["design · 107"] --> FA3["build · 105"] --> FA4["activate · 28"] --> FA5["operate · 211"] --> FA6["improve · 80"] --> FA7["retire · 28"]
-    end
-    subgraph GE["ge · Governance & Existence — 461 process (+1 cell asset)"]
-        direction LR
-        GE1["conceive · 57"] --> GE2["design · 80"] --> GE3["build · 78"] --> GE4["activate · 27"] --> GE5["operate · 108"] --> GE6["improve · 81"] --> GE7["retire · 30"]
-    end
-    subgraph PV["pv · Product & Value — 486 process (+1 cell asset)"]
-        direction LR
-        PV1["conceive · 79"] --> PV2["design · 83"] --> PV3["build · 105"] --> PV4["activate · 27"] --> PV5["operate · 84"] --> PV6["improve · 81"] --> PV7["retire · 27"]
-    end
-    subgraph SD["sd · Strategy & Direction — 579 process (+1 cell asset)"]
-        direction LR
-        SD1["conceive · 105"] --> SD2["design · 108"] --> SD3["build · 102"] --> SD4["activate · 28"] --> SD5["operate · 110"] --> SD6["improve · 80"] --> SD7["retire · 46"]
-    end
-```
+Cell counts below are process-grounded Information Assets plus the one ECF-cell capability asset per cell (values from the committed `CATALOG.yaml`; the map is an informative navigation view, not a normative semantic):
 
-Reading the grid: rows are ECF domains, nodes within a row follow the lifecycle stage order (conceive → design → build → activate → operate → improve → retire), and values are process-grounded Information Asset counts per cell (3,814 total across the 49 cells, plus 49 ECF-cell capability assets = 3,863 of 4,198 canonical assets with an assertable ECF coordinate). The remaining 335 assets — `metric/` (200), `capability/c/` (91) and `ungrounded/` (44) — have no canonical process grounding and therefore no ECF coordinate; per `docs/RECORD-STANDARD.md` an ECF coordinate is never inferred from the path alone. `operate` is the heaviest stage (950) and `eo` the largest domain (805).
+| Domain \ Stage | conceive | design | build | activate | operate | improve | retire | Total |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| pr · Party & Relationship | 54 | 81 | 3 | 3 | 32 | 30 | 29 | 232 |
+| ao · Agency & Organization | 107 | 138 | 80 | 29 | 162 | 135 | 28 | 679 |
+| eo · Enablement & Operations | 106 | 138 | 133 | 29 | 246 | 131 | 29 | 812 |
+| fa · Finance & Accounting | 28 | 108 | 106 | 29 | 212 | 81 | 29 | 593 |
+| ge · Governance & Existence | 58 | 81 | 79 | 28 | 109 | 82 | 31 | 468 |
+| pv · Product & Value | 80 | 84 | 106 | 28 | 85 | 82 | 28 | 493 |
+| sd · Strategy & Direction | 106 | 109 | 103 | 29 | 111 | 81 | 47 | 586 |
+| **Total** | **539** | **739** | **610** | **175** | **957** | **622** | **221** | **3,863** |
+
+Reading the grid: 3,863 of 4,198 canonical assets carry an assertable ECF coordinate (3,814 `process/<domain>-<stage>/` records plus 49 ECF-cell capability assets, one per cell). The remaining 335 assets — `metric/` (200), `capability/c/` (91) and `ungrounded/` (44) — have no canonical process grounding and therefore no ECF coordinate; per `docs/RECORD-STANDARD.md` an ECF coordinate is never inferred from the path alone. `operate` is the heaviest stage (957) and `eo` the largest domain (812).
