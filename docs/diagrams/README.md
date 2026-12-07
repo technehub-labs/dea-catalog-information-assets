@@ -125,7 +125,7 @@ This evidence ladder is distinct from entity `lifecycle_status` (proposed, plann
 
 ## Diagram F — Information Assets mapped to the ECF
 
-Adapted from the `dea-catalog-business-processes` ECF publication scheme (Domain × Lifecycle Stage → cell), delivered as a consumable, referenceable artefact rather than an inline flowchart: the generated, self-contained poster and interactive map at [`docs/ecf-map.html`](./ecf-map.html) (open in a browser; print for the A1-landscape poster). Regenerate with `python3 scripts/generate_ecf_map.py`; it reads the committed `DISCOVERY.yaml` and embeds all data — no network resources.
+Adapted from the `dea-catalog-business-processes` ECF publication scheme (Domain × Lifecycle Stage → cell), delivered as a consumable, referenceable report view rather than an inline flowchart: the generated, self-contained report at [`docs/ecf-map.html`](./ecf-map.html). The grid reports numbers only; each cell count is a selectable link that opens a modal card laying out that cell's Information Assets grouped by consumption form. Printing the page yields the numbers-only A1-landscape poster. Regenerate with `python3 scripts/generate_ecf_map.py`; it reads the committed `DISCOVERY.yaml` and embeds all data — no network resources.
 
 ```text
 ECF Cell
