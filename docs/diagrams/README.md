@@ -122,3 +122,33 @@ flowchart LR
 ```
 
 This evidence ladder is distinct from entity `lifecycle_status` (proposed, planned, active, deprecated or retired). Evidence/admission history and operational lifecycle state must not be conflated.
+
+## Diagram F — Information Assets mapped to the ECF
+
+Adapted from the `dea-catalog-business-processes` ECF publication scheme (Domain × Lifecycle Stage → cell), delivered as a consumable, referenceable report view rather than an inline flowchart: the generated, self-contained report at [`docs/ecf-map.html`](./ecf-map.html). The grid reports numbers only; each cell count is a selectable link that opens a modal card laying out that cell's Information Assets grouped by consumption form. Printing the page yields the numbers-only A1-landscape poster. Regenerate with `python3 scripts/generate_ecf_map.py`; it reads the committed `DISCOVERY.yaml` and embeds all data — no network resources.
+
+```text
+ECF Cell
+
+Domain
+   ×
+Lifecycle Stage
+   │
+   ▼
+Information Asset coverage
+```
+
+Cell counts below are process-grounded Information Assets plus the one ECF-cell capability asset per cell (values from the committed `CATALOG.yaml`; the map is an informative navigation view, not a normative semantic):
+
+| Domain \ Stage | conceive | design | build | activate | operate | improve | retire | Total |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| pr · Party & Relationship | 54 | 81 | 3 | 3 | 32 | 30 | 29 | 232 |
+| ao · Agency & Organization | 107 | 138 | 80 | 29 | 162 | 135 | 28 | 679 |
+| eo · Enablement & Operations | 106 | 138 | 133 | 29 | 246 | 131 | 29 | 812 |
+| fa · Finance & Accounting | 28 | 108 | 106 | 29 | 212 | 81 | 29 | 593 |
+| ge · Governance & Existence | 58 | 81 | 79 | 28 | 109 | 82 | 31 | 468 |
+| pv · Product & Value | 80 | 84 | 106 | 28 | 85 | 82 | 28 | 493 |
+| sd · Strategy & Direction | 106 | 109 | 103 | 29 | 111 | 81 | 47 | 586 |
+| **Total** | **539** | **739** | **610** | **175** | **957** | **622** | **221** | **3,863** |
+
+Reading the grid: 3,863 of 4,198 canonical assets carry an assertable ECF coordinate (3,814 `process/<domain>-<stage>/` records plus 49 ECF-cell capability assets, one per cell). The remaining 335 assets — `metric/` (200), `capability/c/` (91) and `ungrounded/` (44) — have no canonical process grounding and therefore no ECF coordinate; per `docs/RECORD-STANDARD.md` an ECF coordinate is never inferred from the path alone. `operate` is the heaviest stage (957) and `eo` the largest domain (812).
