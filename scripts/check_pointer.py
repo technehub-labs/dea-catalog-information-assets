@@ -19,7 +19,6 @@ identity), not this file.
 
 from __future__ import annotations
 
-import re
 import sys
 from pathlib import Path
 
@@ -48,7 +47,7 @@ REQUIRED_METAMODEL_FIELDS = (
 
 EXPECTED_ID = "dea:catalog-information-assets"
 EXPECTED_ABBREVIATION = "IA"
-EXPECTED_METAMODEL_VERSION = "v0.8.0"
+EXPECTED_METAMODEL_VERSION = "v0.9.3"
 EXPECTED_ENTITY_ID = "dea:entity-information-asset"
 EXPECTED_CLASS_ALIAS = "IA"
 EXPECTED_LAYER = "L4"
@@ -91,8 +90,8 @@ def main() -> int:
             f"metamodel.building_block is {mm.get('building_block')!r}, expected {EXPECTED_BUILDING_BLOCK!r}"
         )
     version = str(mm.get("version", ""))
-    if not re.fullmatch(r"v\d+\.\d+\.\d+(-[a-z0-9.]+)?", version):
-        findings.append(f"metamodel.version {version!r} is not a well-formed pin (vX.Y.Z[-tag])")
+    if version != EXPECTED_METAMODEL_VERSION:
+        findings.append(f"metamodel.version is {version!r}, expected {EXPECTED_METAMODEL_VERSION!r}")
 
     links = doc.get("links") or {}
     for link in ("metamodel_repo", "root_model", "github"):

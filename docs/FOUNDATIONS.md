@@ -42,7 +42,7 @@ Evidence ladder (asserted in `provenance.ladder_passage`):
 
 ## 5. Allocation
 
-`dea:entity-information-asset` (alias `IA`), layer L4, building block L4-information-knowledge, pinned against OpenDEAM v0.8.0 (the allocation enters the root model at v0.6.0). The pointer is validated remotely by `validate-allocation.yml` and locally by Gate 2. Upstream pins live in `dependencies.yaml`: metamodel 1.0.0, root model v0.8.0, metaframework v2.6.0.
+`dea:entity-information-asset` (alias `IA`), layer L4, building block L4-information-knowledge, pinned against OpenDEAM v0.9.3. The pointer is validated remotely by `validate-allocation.yml` and locally by Gate 2. Upstream pins live in `dependencies.yaml`: metamodel 1.0.0, root model v0.9.3, metaframework v2.6.0.
 
 ## 6. Cross-catalogue reference policy
 
