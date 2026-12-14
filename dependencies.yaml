@@ -12,9 +12,8 @@ metamodel_pin: 1.0.0
 
 # Root-model allocation pin: the metamodel-pointer.yaml `metamodel:`
 # block is validated against this OpenDEAM ref (validate-allocation.yml).
-# v0.8.0 is the earliest release tag carrying the dea:entity-information-asset
-# allocation (it enters the model at v0.6.0).
-root_model_pin: v0.8.0
+# The catalogue allocation is pinned to the current OpenDEAM v0.9.3 release.
+root_model_pin: v0.9.3
 
 # Shared toolchain pin: regenerate_catalog.py, check_catalog_index.py,
 # check_authorship.py and the index schema are vendored from this
