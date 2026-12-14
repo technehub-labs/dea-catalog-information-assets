@@ -90,8 +90,8 @@ def main() -> int:
             f"metamodel.building_block is {mm.get('building_block')!r}, expected {EXPECTED_BUILDING_BLOCK!r}"
         )
     version = str(mm.get("version", ""))
-    if not re.fullmatch(r"v\d+\.\d+\.\d+(-[a-z0-9.]+)?", version):
-        findings.append(f"metamodel.version {version!r} is not a well-formed pin (vX.Y.Z[-tag])")
+    if version != EXPECTED_METAMODEL_VERSION:
+        findings.append(f"metamodel.version is {version!r}, expected {EXPECTED_METAMODEL_VERSION!r}")
 
     links = doc.get("links") or {}
     for link in ("metamodel_repo", "root_model", "github"):
