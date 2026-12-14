@@ -75,7 +75,7 @@ def test_rejects_foreign_entity_added_to_root_allocation():
         "model": {"version": "0.9.3"},
         "allocation": {"entities": [
             {"entity_id": "dea:entity-information-asset", "catalog_repo": "dea-catalog-information-assets"},
-            {"entity_id": "dea:entity-actor", "catalog_repo": "dea-catalog-actors"},
+            {"entity_id": "dea:entity-technology", "catalog_repo": "dea-catalog-information-assets"},
         ]},
     }
     with pytest.raises(EventError):
