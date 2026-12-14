@@ -11,7 +11,7 @@ It provides canonical identifiers, grounded records, classification crosswalks, 
 | Entity | `dea:InformationAsset` (`IA`) |
 | OpenDEAM allocation | `dea:entity-information-asset` |
 | Layer / building block | L4 / `L4-information-knowledge` |
-| Root model pin | OpenDEAM v0.8.0 |
+| Root model pin | OpenDEAM v0.9.3 |
 | Metamodel pin | 1.0.0 |
 | Shared framework pin | dea-metaframework v2.6.0 |
 | Owner | TechNeHub Labs |
